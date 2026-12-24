@@ -1,0 +1,1211 @@
+Fund,Fund ISIN,Period,Why
+Taurus Nifty 50 Index Fund-Reg(G),INF044D01948,2023-2026,LookupError: not in the NAV / flows file
+Taurus Nifty 50 Index Fund-Reg(G),INF044D01948,2023-2024,LookupError: not in the NAV / flows file
+Taurus Nifty 50 Index Fund-Reg(G),INF044D01948,2024-2025,LookupError: not in the NAV / flows file
+Taurus Nifty 50 Index Fund-Reg(G),INF044D01948,2025-2026,LookupError: not in the NAV / flows file
+Quantum Nifty 50 ETF,INF082J01499,2023-2026,LookupError: not in the NAV / flows file
+Quantum Nifty 50 ETF,INF082J01499,2023-2024,LookupError: not in the NAV / flows file
+Quantum Nifty 50 ETF,INF082J01499,2024-2025,LookupError: not in the NAV / flows file
+Quantum Nifty 50 ETF,INF082J01499,2025-2026,LookupError: not in the NAV / flows file
+Franklin India NSE Nifty 50 Index Fund(G),INF090I01890,2023-2026,LookupError: not in the NAV / flows file
+Franklin India NSE Nifty 50 Index Fund(G),INF090I01890,2023-2024,LookupError: not in the NAV / flows file
+Franklin India NSE Nifty 50 Index Fund(G),INF090I01890,2024-2025,LookupError: not in the NAV / flows file
+Franklin India NSE Nifty 50 Index Fund(G),INF090I01890,2025-2026,LookupError: not in the NAV / flows file
+Bajaj Finserv Nifty Bank ETF,INF0QA701714,2024-2025,LookupError: not in the NAV / flows file
+Bajaj Finserv Nifty Bank ETF,INF0QA701714,2025-2026,LookupError: not in the NAV / flows file
+Bajaj Finserv Nifty 50 ETF,INF0QA701722,2024-2025,LookupError: not in the NAV / flows file
+Bajaj Finserv Nifty 50 ETF,INF0QA701722,2025-2026,LookupError: not in the NAV / flows file
+Bajaj Finserv Nifty 50 Index Fund-Reg(G),INF0QA701AY1,2025-2026,LookupError: not in the NAV / flows file
+Bajaj Finserv Nifty Next 50 Index Fund-Reg(G),INF0QA701BD3,2025-2026,LookupError: not in the NAV / flows file
+Zerodha Nifty Midcap 150 ETF,INF0R8F01059,2024-2025,LookupError: not in the NAV / flows file
+Zerodha Nifty Midcap 150 ETF,INF0R8F01059,2025-2026,LookupError: not in the NAV / flows file
+Zerodha Nifty 100 ETF,INF0R8F01067,2024-2025,LookupError: not in the NAV / flows file
+Zerodha Nifty 100 ETF,INF0R8F01067,2025-2026,LookupError: not in the NAV / flows file
+Zerodha Nifty Smallcap 100 ETF,INF0R8F01141,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 50 ETF,INF109K012R6,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 50 ETF,INF109K012R6,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 50 ETF,INF109K012R6,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 50 ETF,INF109K012R6,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Next 50 Index Fund(G),INF109K01IF1,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Next 50 Index Fund(G),INF109K01IF1,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Next 50 Index Fund(G),INF109K01IF1,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Next 50 Index Fund(G),INF109K01IF1,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 50 Index Fund-Reg(G),INF109K01PI0,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 50 Index Fund-Reg(G),INF109K01PI0,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 50 Index Fund-Reg(G),INF109K01PI0,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 50 Index Fund-Reg(G),INF109K01PI0,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty EV & New Age Automotive ETF,INF109K1A153,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty200 Quality 30 Index Fund-Reg(G),INF109K1A229,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Top 15 Equal Weight Index Fund-Reg(G),INF109K1A286,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Top 15 Equal Weight ETF,INF109K1A344,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Private Bank Index Fund-Reg(G),INF109K1A351,2025-2026,LookupError: not in the NAV / flows file
+Bharat 22 ETF,INF109KB15Y7,2023-2026,LookupError: not in the NAV / flows file
+Bharat 22 ETF,INF109KB15Y7,2023-2024,LookupError: not in the NAV / flows file
+Bharat 22 ETF,INF109KB15Y7,2024-2025,LookupError: not in the NAV / flows file
+Bharat 22 ETF,INF109KB15Y7,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru BSE Sensex Index Fund(G),INF109KB17W7,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru BSE Sensex Index Fund(G),INF109KB17W7,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru BSE Sensex Index Fund(G),INF109KB17W7,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru BSE Sensex Index Fund(G),INF109KB17W7,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty IT Index Fund-Reg(G),INF109KC10E8,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty IT Index Fund-Reg(G),INF109KC10E8,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty IT Index Fund-Reg(G),INF109KC10E8,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty IT Index Fund-Reg(G),INF109KC10E8,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty PSU Bank ETF,INF109KC10S8,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty PSU Bank ETF,INF109KC10S8,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty PSU Bank ETF,INF109KC10S8,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty PSU Bank ETF,INF109KC10S8,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Auto ETF,INF109KC10V2,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Auto ETF,INF109KC10V2,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Auto ETF,INF109KC10V2,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Auto ETF,INF109KC10V2,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru BSE Midcap Select ETF,INF109KC10W0,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru BSE Midcap Select ETF,INF109KC10W0,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru BSE Midcap Select ETF,INF109KC10W0,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru BSE Midcap Select ETF,INF109KC10W0,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty200 Value 30 Index Fund-Reg(G),INF109KC10X8,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Value 20 ETF,INF109KC11V0,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Value 20 ETF,INF109KC11V0,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Value 20 ETF,INF109KC11V0,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Value 20 ETF,INF109KC11V0,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Midcap 150 ETF,INF109KC11W8,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Midcap 150 ETF,INF109KC11W8,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Midcap 150 ETF,INF109KC11W8,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Midcap 150 ETF,INF109KC11W8,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Auto Index Fund-Reg(G),INF109KC13J1,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Auto Index Fund-Reg(G),INF109KC13J1,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Auto Index Fund-Reg(G),INF109KC13J1,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Auto Index Fund-Reg(G),INF109KC13J1,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 500 Index Fund-Reg(G),INF109KC13Y0,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Bank ETF,INF109KC15I8,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Bank ETF,INF109KC15I8,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Bank ETF,INF109KC15I8,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Bank ETF,INF109KC15I8,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty LargeMidcap 250 Index Fund-Reg(G),INF109KC15U3,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty LargeMidcap 250 Index Fund-Reg(G),INF109KC15U3,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Infrastructure ETF,INF109KC16E5,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Infrastructure ETF,INF109KC16E5,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Infrastructure ETF,INF109KC16E5,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Infrastructure ETF,INF109KC16E5,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty IT ETF,INF109KC16I6,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty IT ETF,INF109KC16I6,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty IT ETF,INF109KC16I6,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty IT ETF,INF109KC16I6,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 100 ETF,INF109KC16V9,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 100 ETF,INF109KC16V9,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 100 ETF,INF109KC16V9,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 100 ETF,INF109KC16V9,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty200 Value 30 ETF,INF109KC16X5,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Momentum 30 ETF,INF109KC17C7,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Momentum 30 ETF,INF109KC17C7,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Momentum 30 ETF,INF109KC17C7,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Momentum 30 ETF,INF109KC17C7,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Equal Weight Index Fund-Reg(G),INF109KC17I4,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Equal Weight Index Fund-Reg(G),INF109KC17I4,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Equal Weight Index Fund-Reg(G),INF109KC17I4,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Equal Weight Index Fund-Reg(G),INF109KC17I4,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Financial Services Ex-Bank ETF,INF109KC17L8,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Financial Services Ex-Bank ETF,INF109KC17L8,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Financial Services Ex-Bank ETF,INF109KC17L8,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Financial Services Ex-Bank ETF,INF109KC17L8,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Alpha Low - Volatility 30 ETF,INF109KC17V7,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Alpha Low - Volatility 30 ETF,INF109KC17V7,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Alpha Low - Volatility 30 ETF,INF109KC17V7,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Alpha Low - Volatility 30 ETF,INF109KC17V7,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Momentum 30 Index Fund-Reg(G),INF109KC18C5,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Momentum 30 Index Fund-Reg(G),INF109KC18C5,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Momentum 30 Index Fund-Reg(G),INF109KC18C5,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Momentum 30 Index Fund-Reg(G),INF109KC18C5,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Pharma Index Fund-Reg(G),INF109KC18L6,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Pharma Index Fund-Reg(G),INF109KC18L6,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Pharma Index Fund-Reg(G),INF109KC18L6,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Pharma Index Fund-Reg(G),INF109KC18L6,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Private Bank ETF,INF109KC18U7,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Private Bank ETF,INF109KC18U7,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Private Bank ETF,INF109KC18U7,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Private Bank ETF,INF109KC18U7,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Quality 30 ETF,INF109KC18V5,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Quality 30 ETF,INF109KC18V5,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Quality 30 ETF,INF109KC18V5,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 200 Quality 30 ETF,INF109KC18V5,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Oil & Gas ETF,INF109KC18W3,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Oil & Gas ETF,INF109KC18W3,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Commodities ETF,INF109KC19O8,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Commodities ETF,INF109KC19O8,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Commodities ETF,INF109KC19O8,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Commodities ETF,INF109KC19O8,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Value 20 Index Fund-Reg(G),INF109KC19T7,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty50 Value 20 Index Fund-Reg(G),INF109KC19T7,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 100 Low Volatility 30 ETF,INF109KC19U5,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 100 Low Volatility 30 ETF,INF109KC19U5,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 100 Low Volatility 30 ETF,INF109KC19U5,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty 100 Low Volatility 30 ETF,INF109KC19U5,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty FMCG ETF,INF109KC19V3,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty FMCG ETF,INF109KC19V3,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty FMCG ETF,INF109KC19V3,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty FMCG ETF,INF109KC19V3,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Metal ETF,INF109KC19W1,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Metal ETF,INF109KC19W1,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Next 50 ETF,INF109KC1NS5,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Next 50 ETF,INF109KC1NS5,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Next 50 ETF,INF109KC1NS5,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Next 50 ETF,INF109KC1NS5,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Healthcare ETF,INF109KC1Q72,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Healthcare ETF,INF109KC1Q72,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Healthcare ETF,INF109KC1Q72,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Healthcare ETF,INF109KC1Q72,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru NASDAQ 100 Index Fund(G),INF109KC1U27,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru NASDAQ 100 Index Fund(G),INF109KC1U27,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru NASDAQ 100 Index Fund(G),INF109KC1U27,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru NASDAQ 100 Index Fund(G),INF109KC1U27,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Smallcap 250 Index Fund(G),INF109KC1U84,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Smallcap 250 Index Fund(G),INF109KC1U84,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Smallcap 250 Index Fund(G),INF109KC1U84,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Smallcap 250 Index Fund(G),INF109KC1U84,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty India Consumption ETF,INF109KC1V42,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty India Consumption ETF,INF109KC1V42,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty India Consumption ETF,INF109KC1V42,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty India Consumption ETF,INF109KC1V42,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru BSE 500 ETF,INF109KC1V59,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru BSE 500 ETF,INF109KC1V59,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru BSE 500 ETF,INF109KC1V59,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru BSE 500 ETF,INF109KC1V59,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Midcap 150 Index Fund-Reg(G),INF109KC1W25,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Midcap 150 Index Fund-Reg(G),INF109KC1W25,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Midcap 150 Index Fund-Reg(G),INF109KC1W25,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Midcap 150 Index Fund-Reg(G),INF109KC1W25,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Bank Index Fund-Reg(G),INF109KC1Z89,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Bank Index Fund-Reg(G),INF109KC1Z89,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Bank Index Fund-Reg(G),INF109KC1Z89,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru Nifty Bank Index Fund-Reg(G),INF109KC1Z89,2025-2026,LookupError: not in the NAV / flows file
+Sundaram Nifty 100 Equal Weight Fund(G),INF173K01AG2,2023-2026,LookupError: not in the NAV / flows file
+Sundaram Nifty 100 Equal Weight Fund(G),INF173K01AG2,2023-2024,LookupError: not in the NAV / flows file
+Sundaram Nifty 100 Equal Weight Fund(G),INF173K01AG2,2024-2025,LookupError: not in the NAV / flows file
+Sundaram Nifty 100 Equal Weight Fund(G),INF173K01AG2,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 50 ETF,INF174K014P6,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 50 ETF,INF174K014P6,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty 50 ETF,INF174K014P6,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty 50 ETF,INF174K014P6,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty PSU Bank ETF,INF174KA1A86,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty PSU Bank ETF,INF174KA1A86,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty PSU Bank ETF,INF174KA1A86,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty PSU Bank ETF,INF174KA1A86,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Next 50 Index Fund-Reg(G),INF174KA1FX3,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Next 50 Index Fund-Reg(G),INF174KA1FX3,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty Next 50 Index Fund-Reg(G),INF174KA1FX3,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty Next 50 Index Fund-Reg(G),INF174KA1FX3,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty IT ETF,INF174KA1GC5,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty IT ETF,INF174KA1GC5,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty IT ETF,INF174KA1GC5,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty IT ETF,INF174KA1GC5,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 50 Index Fund-Reg(G),INF174KA1GX1,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 50 Index Fund-Reg(G),INF174KA1GX1,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty 50 Index Fund-Reg(G),INF174KA1GX1,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty 50 Index Fund-Reg(G),INF174KA1GX1,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Alpha 50 ETF,INF174KA1IA5,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Alpha 50 ETF,INF174KA1IA5,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty Alpha 50 ETF,INF174KA1IA5,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty Alpha 50 ETF,INF174KA1IA5,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 100 Low Volatility 30 ETF,INF174KA1IY5,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 100 Low Volatility 30 ETF,INF174KA1IY5,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty 100 Low Volatility 30 ETF,INF174KA1IY5,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty 100 Low Volatility 30 ETF,INF174KA1IY5,2025-2026,LookupError: not in the NAV / flows file
+Kotak BSE Sensex ETF,INF174KA1JD7,2023-2026,LookupError: not in the NAV / flows file
+Kotak BSE Sensex ETF,INF174KA1JD7,2023-2024,LookupError: not in the NAV / flows file
+Kotak BSE Sensex ETF,INF174KA1JD7,2024-2025,LookupError: not in the NAV / flows file
+Kotak BSE Sensex ETF,INF174KA1JD7,2025-2026,LookupError: not in the NAV / flows file
+Kotak NIFTY MNC ETF,INF174KA1JF2,2023-2026,LookupError: not in the NAV / flows file
+Kotak NIFTY MNC ETF,INF174KA1JF2,2023-2024,LookupError: not in the NAV / flows file
+Kotak NIFTY MNC ETF,INF174KA1JF2,2024-2025,LookupError: not in the NAV / flows file
+Kotak NIFTY MNC ETF,INF174KA1JF2,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Smallcap 50 Index Fund-Reg(G),INF174KA1MY7,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Smallcap 50 Index Fund-Reg(G),INF174KA1MY7,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty Smallcap 50 Index Fund-Reg(G),INF174KA1MY7,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty Smallcap 50 Index Fund-Reg(G),INF174KA1MY7,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 200 Momentum 30 Index Fund-Reg(G),INF174KA1NY5,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 200 Momentum 30 Index Fund-Reg(G),INF174KA1NY5,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty 200 Momentum 30 Index Fund-Reg(G),INF174KA1NY5,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty 200 Momentum 30 Index Fund-Reg(G),INF174KA1NY5,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Financial Services Ex-Bank Index Fund-Reg(G),INF174KA1OO4,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Financial Services Ex-Bank Index Fund-Reg(G),INF174KA1OO4,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty Financial Services Ex-Bank Index Fund-Reg(G),INF174KA1OO4,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty Financial Services Ex-Bank Index Fund-Reg(G),INF174KA1OO4,2025-2026,LookupError: not in the NAV / flows file
+Kotak BSE Housing Index Fund-Reg(G),INF174KA1OU1,2023-2026,LookupError: not in the NAV / flows file
+Kotak BSE Housing Index Fund-Reg(G),INF174KA1OU1,2023-2024,LookupError: not in the NAV / flows file
+Kotak BSE Housing Index Fund-Reg(G),INF174KA1OU1,2024-2025,LookupError: not in the NAV / flows file
+Kotak BSE Housing Index Fund-Reg(G),INF174KA1OU1,2025-2026,LookupError: not in the NAV / flows file
+Kotak NIFTY 100 Low Volatility 30 Index Fund-Reg(G),INF174KA1RW0,2024-2025,LookupError: not in the NAV / flows file
+Kotak NIFTY 100 Low Volatility 30 Index Fund-Reg(G),INF174KA1RW0,2025-2026,LookupError: not in the NAV / flows file
+Kotak BSE PSU Index Fund-Reg(G),INF174KA1SI7,2024-2025,LookupError: not in the NAV / flows file
+Kotak BSE PSU Index Fund-Reg(G),INF174KA1SI7,2025-2026,LookupError: not in the NAV / flows file
+Kotak NIFTY Midcap 50 Index Fund-Reg(G),INF174KA1SO5,2024-2025,LookupError: not in the NAV / flows file
+Kotak NIFTY Midcap 50 Index Fund-Reg(G),INF174KA1SO5,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty India Tourism Index Fund-Reg(G),INF174KA1TC8,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty India Tourism Index Fund-Reg(G),INF174KA1TC8,2025-2026,LookupError: not in the NAV / flows file
+Kotak NIFTY Midcap 150 Momentum 50 Index Fund-Reg(G),INF174KA1TP0,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 100 Equal Weight Index Fund-Reg(G),INF174KA1UB8,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 50 Equal Weight Index Fund-Reg(G),INF174KA1UH5,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Smallcap 250 Index Fund-Reg(G),INF174KA1UN3,2025-2026,LookupError: not in the NAV / flows file
+Kotak BSE Sensex Index Fund-Reg(G),INF174KA1US2,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 100 Equal Weight ETF,INF174KA1UW4,2025-2026,LookupError: not in the NAV / flows file
+Kotak MSCI India ETF,INF174KA1VD2,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Commodities Index Fund-Reg(G),INF174KA1VH3,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Midcap 150 Index Fund-Reg(G),INF174KA1VT8,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Midcap 150 ETF,INF174KA1VW2,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Top 10 Equal Weight Index Fund-Reg(G),INF174KA1WG3,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty 200 Quality 30 Index Fund-Reg(G),INF174KA1WQ2,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty200 Quality 30 ETF,INF174KA1WT6,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Alpha 50 Index Fund-Reg(G),INF174KA1XJ5,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Bank ETF,INF174KA1ZB7,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Bank ETF,INF174KA1ZB7,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty Bank ETF,INF174KA1ZB7,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty Bank ETF,INF174KA1ZB7,2025-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Midcap 50 ETF,INF174KA1ZC5,2023-2026,LookupError: not in the NAV / flows file
+Kotak Nifty Midcap 50 ETF,INF174KA1ZC5,2023-2024,LookupError: not in the NAV / flows file
+Kotak Nifty Midcap 50 ETF,INF174KA1ZC5,2024-2025,LookupError: not in the NAV / flows file
+Kotak Nifty Midcap 50 ETF,INF174KA1ZC5,2025-2026,LookupError: not in the NAV / flows file
+Kotak NIFTY India Consumption ETF,INF174KA1ZF8,2023-2026,LookupError: not in the NAV / flows file
+Kotak NIFTY India Consumption ETF,INF174KA1ZF8,2023-2024,LookupError: not in the NAV / flows file
+Kotak NIFTY India Consumption ETF,INF174KA1ZF8,2024-2025,LookupError: not in the NAV / flows file
+Kotak NIFTY India Consumption ETF,INF174KA1ZF8,2025-2026,LookupError: not in the NAV / flows file
+HDFC Nifty 50 Index Fund(G),INF179K01KZ8,2023-2026,LookupError: not in the NAV / flows file
+HDFC Nifty 50 Index Fund(G),INF179K01KZ8,2023-2024,LookupError: not in the NAV / flows file
+HDFC Nifty 50 Index Fund(G),INF179K01KZ8,2024-2025,LookupError: not in the NAV / flows file
+HDFC Nifty 50 Index Fund(G),INF179K01KZ8,2025-2026,LookupError: not in the NAV / flows file
+HDFC BSE Sensex Index Fund(G),INF179K01LA9,2023-2026,LookupError: not in the NAV / flows file
+HDFC BSE Sensex Index Fund(G),INF179K01LA9,2023-2024,LookupError: not in the NAV / flows file
+HDFC BSE Sensex Index Fund(G),INF179K01LA9,2024-2025,LookupError: not in the NAV / flows file
+HDFC BSE Sensex Index Fund(G),INF179K01LA9,2025-2026,LookupError: not in the NAV / flows file
+HDFC Nifty 50 ETF,INF179KC1965,2023-2026,LookupError: not in the NAV / flows file
+HDFC Nifty 50 ETF,INF179KC1965,2023-2024,LookupError: not in the NAV / flows file
+HDFC Nifty 50 ETF,INF179KC1965,2024-2025,LookupError: not in the NAV / flows file
+HDFC Nifty 50 ETF,INF179KC1965,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY50 Equal Weight Index Fund-Reg(G),INF179KC1BN6,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY50 Equal Weight Index Fund-Reg(G),INF179KC1BN6,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY50 Equal Weight Index Fund-Reg(G),INF179KC1BN6,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY50 Equal Weight Index Fund-Reg(G),INF179KC1BN6,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Next 50 Index Fund-Reg(G),INF179KC1BR7,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Next 50 Index Fund-Reg(G),INF179KC1BR7,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY Next 50 Index Fund-Reg(G),INF179KC1BR7,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Next 50 Index Fund-Reg(G),INF179KC1BR7,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY 100 Index Fund-Reg(G),INF179KC1BZ0,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY 100 Index Fund-Reg(G),INF179KC1BZ0,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY 100 Index Fund-Reg(G),INF179KC1BZ0,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY 100 Index Fund-Reg(G),INF179KC1BZ0,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY 100 Equal Weight Index Fund-Reg(G),INF179KC1CB9,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY 100 Equal Weight Index Fund-Reg(G),INF179KC1CB9,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY 100 Equal Weight Index Fund-Reg(G),INF179KC1CB9,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY 100 Equal Weight Index Fund-Reg(G),INF179KC1CB9,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Growth Sectors 15 ETF,INF179KC1DJ0,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Growth Sectors 15 ETF,INF179KC1DJ0,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY Growth Sectors 15 ETF,INF179KC1DJ0,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Growth Sectors 15 ETF,INF179KC1DJ0,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY50 Value 20 ETF,INF179KC1DK8,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY50 Value 20 ETF,INF179KC1DK8,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY50 Value 20 ETF,INF179KC1DK8,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY50 Value 20 ETF,INF179KC1DK8,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Quality 30 ETF,INF179KC1DL6,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Quality 30 ETF,INF179KC1DL6,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Quality 30 ETF,INF179KC1DL6,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Quality 30 ETF,INF179KC1DL6,2025-2026,LookupError: not in the NAV / flows file
+HDFC BSE 500 ETF,INF179KC1EZ4,2023-2026,LookupError: not in the NAV / flows file
+HDFC BSE 500 ETF,INF179KC1EZ4,2023-2024,LookupError: not in the NAV / flows file
+HDFC BSE 500 ETF,INF179KC1EZ4,2024-2025,LookupError: not in the NAV / flows file
+HDFC BSE 500 ETF,INF179KC1EZ4,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Smallcap 250 ETF,INF179KC1FB2,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Smallcap 250 ETF,INF179KC1FB2,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY Smallcap 250 ETF,INF179KC1FB2,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Smallcap 250 ETF,INF179KC1FB2,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Midcap 150 Index Fund-Reg(G),INF179KC1GD6,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Midcap 150 Index Fund-Reg(G),INF179KC1GD6,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY Midcap 150 Index Fund-Reg(G),INF179KC1GD6,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Midcap 150 Index Fund-Reg(G),INF179KC1GD6,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Smallcap 250 Index Fund-Reg(G),INF179KC1GF1,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Smallcap 250 Index Fund-Reg(G),INF179KC1GF1,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY Smallcap 250 Index Fund-Reg(G),INF179KC1GF1,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Smallcap 250 Index Fund-Reg(G),INF179KC1GF1,2025-2026,LookupError: not in the NAV / flows file
+HDFC BSE 500 Index Fund-Reg(G),INF179KC1GH7,2023-2026,LookupError: not in the NAV / flows file
+HDFC BSE 500 Index Fund-Reg(G),INF179KC1GH7,2023-2024,LookupError: not in the NAV / flows file
+HDFC BSE 500 Index Fund-Reg(G),INF179KC1GH7,2024-2025,LookupError: not in the NAV / flows file
+HDFC BSE 500 Index Fund-Reg(G),INF179KC1GH7,2025-2026,LookupError: not in the NAV / flows file
+HDFC Nifty 100 ETF,INF179KC1HR4,2023-2026,LookupError: not in the NAV / flows file
+HDFC Nifty 100 ETF,INF179KC1HR4,2023-2024,LookupError: not in the NAV / flows file
+HDFC Nifty 100 ETF,INF179KC1HR4,2024-2025,LookupError: not in the NAV / flows file
+HDFC Nifty 100 ETF,INF179KC1HR4,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Next 50 ETF,INF179KC1HS2,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Next 50 ETF,INF179KC1HS2,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY Next 50 ETF,INF179KC1HS2,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Next 50 ETF,INF179KC1HS2,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Midcap 150 ETF,INF179KC1HT0,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Midcap 150 ETF,INF179KC1HT0,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY Midcap 150 ETF,INF179KC1HT0,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Midcap 150 ETF,INF179KC1HT0,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Low Volatility 30 ETF,INF179KC1HU8,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Low Volatility 30 ETF,INF179KC1HU8,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Low Volatility 30 ETF,INF179KC1HU8,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Low Volatility 30 ETF,INF179KC1HU8,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY200 Momentum 30 ETF,INF179KC1HV6,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY200 Momentum 30 ETF,INF179KC1HV6,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY200 Momentum 30 ETF,INF179KC1HV6,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY200 Momentum 30 ETF,INF179KC1HV6,2025-2026,LookupError: not in the NAV / flows file
+HDFC Nifty PSU Bank ETF,INF179KC1HW4,2024-2025,LookupError: not in the NAV / flows file
+HDFC Nifty PSU Bank ETF,INF179KC1HW4,2025-2026,LookupError: not in the NAV / flows file
+HDFC BSE Sensex ETF,INF179KC1HX2,2023-2026,LookupError: not in the NAV / flows file
+HDFC BSE Sensex ETF,INF179KC1HX2,2023-2024,LookupError: not in the NAV / flows file
+HDFC BSE Sensex ETF,INF179KC1HX2,2024-2025,LookupError: not in the NAV / flows file
+HDFC BSE Sensex ETF,INF179KC1HX2,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Bank ETF,INF179KC1HY0,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Bank ETF,INF179KC1HY0,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY Bank ETF,INF179KC1HY0,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Bank ETF,INF179KC1HY0,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Private Bank ETF,INF179KC1HZ7,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Private Bank ETF,INF179KC1HZ7,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY Private Bank ETF,INF179KC1HZ7,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Private Bank ETF,INF179KC1HZ7,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY IT ETF,INF179KC1IA8,2023-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY IT ETF,INF179KC1IA8,2023-2024,LookupError: not in the NAV / flows file
+HDFC NIFTY IT ETF,INF179KC1IA8,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY IT ETF,INF179KC1IA8,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY200 Momentum 30 Index Fund-Reg(G),INF179KC1IB6,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY200 Momentum 30 Index Fund-Reg(G),INF179KC1IB6,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY Realty Index Fund-Reg(G),INF179KC1ID2,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY Realty Index Fund-Reg(G),INF179KC1ID2,2025-2026,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Low Volatility 30 Index Fund-Reg(G),INF179KC1IL5,2024-2025,LookupError: not in the NAV / flows file
+HDFC NIFTY100 Low Volatility 30 Index Fund-Reg(G),INF179KC1IL5,2025-2026,LookupError: not in the NAV / flows file
+HDFC Nifty500 Multicap 50:25:25 Index Fund-Reg(G),INF179KC1IN1,2024-2025,LookupError: not in the NAV / flows file
+HDFC Nifty500 Multicap 50:25:25 Index Fund-Reg(G),INF179KC1IN1,2025-2026,LookupError: not in the NAV / flows file
+HDFC Nifty LargeMidcap 250 Index Fund-Reg(G),INF179KC1IP6,2025-2026,LookupError: not in the NAV / flows file
+HDFC Nifty India Digital Index Fund-Reg(G),INF179KC1JA6,2025-2026,LookupError: not in the NAV / flows file
+HDFC Nifty100 Quality 30 Index Fund-Reg(G),INF179KC1JE8,2025-2026,LookupError: not in the NAV / flows file
+HDFC Nifty Top 20 Equal Weight Index Fund-Reg(G),INF179KC1JH1,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty 50 Index Fund-Reg(G),INF194K01920,2023-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty 50 Index Fund-Reg(G),INF194K01920,2023-2024,LookupError: not in the NAV / flows file
+Bandhan Nifty 50 Index Fund-Reg(G),INF194K01920,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty 50 Index Fund-Reg(G),INF194K01920,2025-2026,LookupError: not in the NAV / flows file
+Bandhan BSE Sensex ETF,INF194KA1T91,2023-2026,LookupError: not in the NAV / flows file
+Bandhan BSE Sensex ETF,INF194KA1T91,2023-2024,LookupError: not in the NAV / flows file
+Bandhan BSE Sensex ETF,INF194KA1T91,2024-2025,LookupError: not in the NAV / flows file
+Bandhan BSE Sensex ETF,INF194KA1T91,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty 50 ETF,INF194KA1U07,2023-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty 50 ETF,INF194KA1U07,2023-2024,LookupError: not in the NAV / flows file
+Bandhan Nifty 50 ETF,INF194KA1U07,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty 50 ETF,INF194KA1U07,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty 100 Index Fund-Reg(G),INF194KB1CO4,2023-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty 100 Index Fund-Reg(G),INF194KB1CO4,2023-2024,LookupError: not in the NAV / flows file
+Bandhan Nifty 100 Index Fund-Reg(G),INF194KB1CO4,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty 100 Index Fund-Reg(G),INF194KB1CO4,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty200 Momentum 30 Index Fund-Reg(G),INF194KB1DS3,2023-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty200 Momentum 30 Index Fund-Reg(G),INF194KB1DS3,2023-2024,LookupError: not in the NAV / flows file
+Bandhan Nifty200 Momentum 30 Index Fund-Reg(G),INF194KB1DS3,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty200 Momentum 30 Index Fund-Reg(G),INF194KB1DS3,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty100 Low Volatility 30 Index Fund-Reg(G),INF194KB1DY1,2023-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty100 Low Volatility 30 Index Fund-Reg(G),INF194KB1DY1,2023-2024,LookupError: not in the NAV / flows file
+Bandhan Nifty100 Low Volatility 30 Index Fund-Reg(G),INF194KB1DY1,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty100 Low Volatility 30 Index Fund-Reg(G),INF194KB1DY1,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty IT Index Fund-Reg(G),INF194KB1GH9,2023-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty IT Index Fund-Reg(G),INF194KB1GH9,2023-2024,LookupError: not in the NAV / flows file
+Bandhan Nifty IT Index Fund-Reg(G),INF194KB1GH9,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty IT Index Fund-Reg(G),INF194KB1GH9,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty Alpha 50 Index Fund-Reg(G),INF194KB1GX6,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty Alpha 50 Index Fund-Reg(G),INF194KB1GX6,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty Smallcap 250 Index Fund-Reg(G),INF194KB1HD6,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty Smallcap 250 Index Fund-Reg(G),INF194KB1HD6,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty Total Market Index Fund-Reg(G),INF194KB1IH5,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty Total Market Index Fund-Reg(G),INF194KB1IH5,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty Bank Index Fund-Reg(G),INF194KB1IN3,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty Bank Index Fund-Reg(G),INF194KB1IN3,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Business Cycle Fund-Reg(G),INF194KB1IP8,2024-2025,LookupError: no NAV at the end of Sept'24
+Bandhan BSE Healthcare Index Fund-Reg(G),INF194KB1IR4,2024-2025,LookupError: not in the NAV / flows file
+Bandhan BSE Healthcare Index Fund-Reg(G),INF194KB1IR4,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty Midcap 150 Index Fund-Reg(G),INF194KB1IU8,2024-2025,LookupError: not in the NAV / flows file
+Bandhan Nifty Midcap 150 Index Fund-Reg(G),INF194KB1IU8,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty 500 Value 50 Index Fund-Reg(G),INF194KB1IV6,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty 500 Momentum 50 Index Fund-Reg(G),INF194KB1IX2,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty 200 Quality 30 Index Fund-Reg(G),INF194KB1IZ7,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty Alpha Low Volatility 30 Index Fund-Reg(G),INF194KB1JB6,2025-2026,LookupError: not in the NAV / flows file
+Bandhan Nifty Next 50 Index Fund-Reg(G),INF194KB1JJ9,2025-2026,LookupError: not in the NAV / flows file
+Bandhan BSE India Sector Leaders Index Fund-Reg(G),INF194KB1KA6,2025-2026,LookupError: not in the NAV / flows file
+Angel One Nifty Total Market ETF,INF1J2R01015,2025-2026,LookupError: not in the NAV / flows file
+Angel One Nifty Total Market Index Fund-Reg(G),INF1J2R01031,2025-2026,LookupError: not in the NAV / flows file
+Angel One Nifty 50 ETF,INF1J2R01064,2025-2026,LookupError: not in the NAV / flows file
+Angel One Nifty 50 Index Fund-Reg(G),INF1J2R01080,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty Index Fund-Reg(G),INF200K01537,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty Index Fund-Reg(G),INF200K01537,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty Index Fund-Reg(G),INF200K01537,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty Index Fund-Reg(G),INF200K01537,2025-2026,LookupError: not in the NAV / flows file
+SBI BSE Sensex ETF,INF200K01VT2,2023-2026,LookupError: not in the NAV / flows file
+SBI BSE Sensex ETF,INF200K01VT2,2023-2024,LookupError: not in the NAV / flows file
+SBI BSE Sensex ETF,INF200K01VT2,2024-2025,LookupError: not in the NAV / flows file
+SBI BSE Sensex ETF,INF200K01VT2,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty Smallcap 250 Index Fund-Reg(G),INF200KA13P9,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty Smallcap 250 Index Fund-Reg(G),INF200KA13P9,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty Smallcap 250 Index Fund-Reg(G),INF200KA13P9,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty Smallcap 250 Index Fund-Reg(G),INF200KA13P9,2025-2026,LookupError: not in the NAV / flows file
+SBI BSE Sensex Index Fund-Reg(G),INF200KA13Y1,2023-2026,LookupError: not in the NAV / flows file
+SBI BSE Sensex Index Fund-Reg(G),INF200KA13Y1,2023-2024,LookupError: not in the NAV / flows file
+SBI BSE Sensex Index Fund-Reg(G),INF200KA13Y1,2024-2025,LookupError: not in the NAV / flows file
+SBI BSE Sensex Index Fund-Reg(G),INF200KA13Y1,2025-2026,LookupError: not in the NAV / flows file
+SBI BSE 100 ETF,INF200KA1572,2023-2026,LookupError: not in the NAV / flows file
+SBI BSE 100 ETF,INF200KA1572,2023-2024,LookupError: not in the NAV / flows file
+SBI BSE 100 ETF,INF200KA1572,2024-2025,LookupError: not in the NAV / flows file
+SBI BSE 100 ETF,INF200KA1572,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty Bank ETF,INF200KA1580,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty Bank ETF,INF200KA1580,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty Bank ETF,INF200KA1580,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty Bank ETF,INF200KA1580,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty Next 50 ETF,INF200KA1598,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty Next 50 ETF,INF200KA1598,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty Next 50 ETF,INF200KA1598,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty Next 50 ETF,INF200KA1598,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty Midcap 150 Index Fund-Reg(G),INF200KA17O3,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty Midcap 150 Index Fund-Reg(G),INF200KA17O3,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty Midcap 150 Index Fund-Reg(G),INF200KA17O3,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty Midcap 150 Index Fund-Reg(G),INF200KA17O3,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty50 Equal Weight Index Fund-Reg(G),INF200KA18Z7,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty50 Equal Weight Index Fund-Reg(G),INF200KA18Z7,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty 50 ETF,INF200KA1FS1,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty 50 ETF,INF200KA1FS1,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty 50 ETF,INF200KA1FS1,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty 50 ETF,INF200KA1FS1,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty IT ETF,INF200KA1S14,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty IT ETF,INF200KA1S14,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty IT ETF,INF200KA1S14,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty IT ETF,INF200KA1S14,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty Private Bank ETF,INF200KA1S22,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty Private Bank ETF,INF200KA1S22,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty Private Bank ETF,INF200KA1S22,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty Private Bank ETF,INF200KA1S22,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty Next 50 Index Fund-Reg(G),INF200KA1V76,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty Next 50 Index Fund-Reg(G),INF200KA1V76,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty Next 50 Index Fund-Reg(G),INF200KA1V76,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty Next 50 Index Fund-Reg(G),INF200KA1V76,2025-2026,LookupError: not in the NAV / flows file
+SBI BSE Sensex Next 50 ETF,INF200KA1VQ2,2023-2026,LookupError: not in the NAV / flows file
+SBI BSE Sensex Next 50 ETF,INF200KA1VQ2,2023-2024,LookupError: not in the NAV / flows file
+SBI BSE Sensex Next 50 ETF,INF200KA1VQ2,2024-2025,LookupError: not in the NAV / flows file
+SBI BSE Sensex Next 50 ETF,INF200KA1VQ2,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty 200 Quality 30 ETF,INF200KA1WX6,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty 200 Quality 30 ETF,INF200KA1WX6,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty 200 Quality 30 ETF,INF200KA1WX6,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty 200 Quality 30 ETF,INF200KA1WX6,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty Consumption ETF,INF200KA1X17,2023-2026,LookupError: not in the NAV / flows file
+SBI Nifty Consumption ETF,INF200KA1X17,2023-2024,LookupError: not in the NAV / flows file
+SBI Nifty Consumption ETF,INF200KA1X17,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty Consumption ETF,INF200KA1X17,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty50 Equal Weight ETF,INF200KB1282,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty50 Equal Weight ETF,INF200KB1282,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty 500 Index Fund-Reg(G),INF200KB1357,2024-2025,LookupError: not in the NAV / flows file
+SBI Nifty 500 Index Fund-Reg(G),INF200KB1357,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty India Consumption Index Fund-Reg(G),INF200KB1415,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty Bank Index Fund-Reg(G),INF200KB1530,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty IT Index Fund-Reg(G),INF200KB1597,2025-2026,LookupError: not in the NAV / flows file
+SBI BSE PSU Bank Index Fund-Reg(G),INF200KB1654,2025-2026,LookupError: not in the NAV / flows file
+SBI BSE PSU Bank ETF,INF200KB1712,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty200 Quality 30 Index Fund-Reg(G),INF200KB1787,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty200 Momentum 30 Index Fund-Reg(G),INF200KB1845,2025-2026,LookupError: not in the NAV / flows file
+SBI Nifty100 Low Volatility 30 Index Fund-Reg(G),INF200KB1902,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 100,INF204K014N5,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 100,INF204K014N5,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 100,INF204K014N5,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 100,INF204K014N5,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Index Fund-Nifty 50 Plan(G),INF204K01IE3,2023-2026,LookupError: not in the NAV / flows file
+Nippon India Index Fund-Nifty 50 Plan(G),INF204K01IE3,2023-2024,LookupError: not in the NAV / flows file
+Nippon India Index Fund-Nifty 50 Plan(G),INF204K01IE3,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Index Fund-Nifty 50 Plan(G),INF204K01IE3,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Index Fund-BSE Sensex Plan(G),INF204K01IM6,2023-2026,LookupError: not in the NAV / flows file
+Nippon India Index Fund-BSE Sensex Plan(G),INF204K01IM6,2023-2024,LookupError: not in the NAV / flows file
+Nippon India Index Fund-BSE Sensex Plan(G),INF204K01IM6,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Index Fund-BSE Sensex Plan(G),INF204K01IM6,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty India Consumption,INF204KA1LD7,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty India Consumption,INF204KA1LD7,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty India Consumption,INF204KA1LD7,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty India Consumption,INF204KA1LD7,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Dividend Opportunities 50,INF204KA1MS3,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Dividend Opportunities 50,INF204KA1MS3,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Dividend Opportunities 50,INF204KA1MS3,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Dividend Opportunities 50,INF204KA1MS3,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF BSE Sensex,INF204KA1UN7,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF BSE Sensex,INF204KA1UN7,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF BSE Sensex,INF204KA1UN7,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF BSE Sensex,INF204KA1UN7,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Smallcap 250 Index Fund-Reg(G),INF204KB12W7,2023-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Smallcap 250 Index Fund-Reg(G),INF204KB12W7,2023-2024,LookupError: not in the NAV / flows file
+Nippon India Nifty Smallcap 250 Index Fund-Reg(G),INF204KB12W7,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty Smallcap 250 Index Fund-Reg(G),INF204KB12W7,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 BeES,INF204KB14I2,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 BeES,INF204KB14I2,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 BeES,INF204KB14I2,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 BeES,INF204KB14I2,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF BSE Sensex Next 50,INF204KB15D0,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF BSE Sensex Next 50,INF204KB15D0,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF BSE Sensex Next 50,INF204KB15D0,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF BSE Sensex Next 50,INF204KB15D0,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Bank BeES,INF204KB15I9,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Bank BeES,INF204KB15I9,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Bank BeES,INF204KB15I9,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Bank BeES,INF204KB15I9,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty IT,INF204KB15V2,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty IT,INF204KB15V2,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty IT,INF204KB15V2,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty IT,INF204KB15V2,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Midcap 150 Index Fund-Reg(G),INF204KB15Z3,2023-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Midcap 150 Index Fund-Reg(G),INF204KB15Z3,2023-2024,LookupError: not in the NAV / flows file
+Nippon India Nifty Midcap 150 Index Fund-Reg(G),INF204KB15Z3,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty Midcap 150 Index Fund-Reg(G),INF204KB15Z3,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty PSU Bank BeES,INF204KB16I7,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty PSU Bank BeES,INF204KB16I7,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty PSU Bank BeES,INF204KB16I7,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty PSU Bank BeES,INF204KB16I7,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 Value 20,INF204KB18I3,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 Value 20,INF204KB18I3,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 Value 20,INF204KB18I3,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 Value 20,INF204KB18I3,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty 50 Value 20 Index Fund-Reg(G),INF204KB19Y8,2023-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty 50 Value 20 Index Fund-Reg(G),INF204KB19Y8,2023-2024,LookupError: not in the NAV / flows file
+Nippon India Nifty 50 Value 20 Index Fund-Reg(G),INF204KB19Y8,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty 50 Value 20 Index Fund-Reg(G),INF204KB19Y8,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Midcap 150,INF204KB1V68,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Midcap 150,INF204KB1V68,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Midcap 150,INF204KB1V68,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Midcap 150,INF204KB1V68,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Pharma ETF,INF204KC1089,2023-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Pharma ETF,INF204KC1089,2023-2024,LookupError: not in the NAV / flows file
+Nippon India Nifty Pharma ETF,INF204KC1089,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty Pharma ETF,INF204KC1089,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Auto ETF,INF204KC1337,2023-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Auto ETF,INF204KC1337,2023-2024,LookupError: not in the NAV / flows file
+Nippon India Nifty Auto ETF,INF204KC1337,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty Auto ETF,INF204KC1337,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Alpha Low Volatility 30 Index Fund(G),INF204KC1550,2023-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Alpha Low Volatility 30 Index Fund(G),INF204KC1550,2023-2024,LookupError: not in the NAV / flows file
+Nippon India Nifty Alpha Low Volatility 30 Index Fund(G),INF204KC1550,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty Alpha Low Volatility 30 Index Fund(G),INF204KC1550,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Bank Index Fund-Reg(G),INF204KC1BV8,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty Bank Index Fund-Reg(G),INF204KC1BV8,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty IT Index Fund-Reg(G),INF204KC1CB8,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty IT Index Fund-Reg(G),INF204KC1CB8,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty 500 Equal Weight Index Fund-Reg(G),INF204KC1CX2,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty 500 Equal Weight Index Fund-Reg(G),INF204KC1CX2,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty 500 Momentum 50 Index Fund-Reg(G),INF204KC1DD2,2024-2025,LookupError: not in the NAV / flows file
+Nippon India Nifty 500 Momentum 50 Index Fund-Reg(G),INF204KC1DD2,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Realty Index Fund-Reg(G),INF204KC1DV4,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty Auto Index Fund-Reg(G),INF204KC1EB4,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty 500 Low Volatility 50 Index Fund-Reg(G),INF204KC1EN9,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty 500 Quality 50 Index Fund-Reg(G),INF204KC1ET6,2025-2026,LookupError: not in the NAV / flows file
+Nippon India BSE Sensex Next 30 ETF,INF204KC1EZ3,2025-2026,LookupError: not in the NAV / flows file
+Nippon India BSE Sensex Next 30 Index Fund-Reg(G),INF204KC1FA3,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty India Manufacturing ETF,INF204KC1GH6,2025-2026,LookupError: not in the NAV / flows file
+Nippon India Nifty India Manufacturing Index Fund-Reg(G),INF204KC1GI4,2025-2026,LookupError: not in the NAV / flows file
+Invesco India Nifty 50 ETF,INF205KA1CC7,2023-2026,LookupError: not in the NAV / flows file
+Invesco India Nifty 50 ETF,INF205KA1CC7,2023-2024,LookupError: not in the NAV / flows file
+Invesco India Nifty 50 ETF,INF205KA1CC7,2024-2025,LookupError: not in the NAV / flows file
+Invesco India Nifty 50 ETF,INF205KA1CC7,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 Index Fund-Reg(G),INF209K01LB2,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 Index Fund-Reg(G),INF209K01LB2,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 Index Fund-Reg(G),INF209K01LB2,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 Index Fund-Reg(G),INF209K01LB2,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Healthcare ETF,INF209KB10C2,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Healthcare ETF,INF209KB10C2,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Healthcare ETF,INF209KB10C2,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Healthcare ETF,INF209KB10C2,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL BSE Sensex ETF,INF209KB10E8,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL BSE Sensex ETF,INF209KB10E8,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL BSE Sensex ETF,INF209KB10E8,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL BSE Sensex ETF,INF209KB10E8,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty IT ETF,INF209KB11D8,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty IT ETF,INF209KB11D8,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty IT ETF,INF209KB11D8,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty IT ETF,INF209KB11D8,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Next 50 Index Fund-Reg(G),INF209KB12G9,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Next 50 Index Fund-Reg(G),INF209KB12G9,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Next 50 Index Fund-Reg(G),INF209KB12G9,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Next 50 Index Fund-Reg(G),INF209KB12G9,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 200 Momentum 30 ETF,INF209KB14K7,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 200 Momentum 30 ETF,INF209KB14K7,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 200 Momentum 30 ETF,INF209KB14K7,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 200 Momentum 30 ETF,INF209KB14K7,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 200 Quality 30 ETF,INF209KB15K4,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 200 Quality 30 ETF,INF209KB15K4,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 200 Quality 30 ETF,INF209KB15K4,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 200 Quality 30 ETF,INF209KB15K4,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Next 50 ETF,INF209KB16D7,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Next 50 ETF,INF209KB16D7,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Next 50 ETF,INF209KB16D7,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Next 50 ETF,INF209KB16D7,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Bank ETF,INF209KB17D5,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Bank ETF,INF209KB17D5,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Bank ETF,INF209KB17D5,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Bank ETF,INF209KB17D5,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 ETF,INF209KB19D1,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 ETF,INF209KB19D1,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 ETF,INF209KB19D1,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 ETF,INF209KB19D1,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty PSE ETF,INF209KB19Z4,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty PSE ETF,INF209KB19Z4,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Smallcap 50 Index Fund-Reg(G),INF209KB1V83,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Smallcap 50 Index Fund-Reg(G),INF209KB1V83,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Smallcap 50 Index Fund-Reg(G),INF209KB1V83,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Smallcap 50 Index Fund-Reg(G),INF209KB1V83,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Midcap 150 Index Fund-Reg(G),INF209KB1W41,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Midcap 150 Index Fund-Reg(G),INF209KB1W41,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Midcap 150 Index Fund-Reg(G),INF209KB1W41,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty Midcap 150 Index Fund-Reg(G),INF209KB1W41,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 Equal Weight Index Fund-Reg(G),INF209KB1Z48,2023-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 Equal Weight Index Fund-Reg(G),INF209KB1Z48,2023-2024,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 Equal Weight Index Fund-Reg(G),INF209KB1Z48,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty 50 Equal Weight Index Fund-Reg(G),INF209KB1Z48,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty India Defence Index Fund-Reg(G),INF209KC1159,2024-2025,LookupError: not in the NAV / flows file
+Aditya Birla SL Nifty India Defence Index Fund-Reg(G),INF209KC1159,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL BSE India Infrastructure Index Fund-Reg(G),INF209KC1357,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL BSE 500 Momentum 50 Index Fund-Reg(G),INF209KC1605,2025-2026,LookupError: not in the NAV / flows file
+Aditya Birla SL BSE 500 Quality 50 Index Fund-Reg(G),INF209KC1639,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Midcap 100 ETF,INF247L01023,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Midcap 100 ETF,INF247L01023,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Midcap 100 ETF,INF247L01023,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Midcap 100 ETF,INF247L01023,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 50 ETF,INF247L01536,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 50 ETF,INF247L01536,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 50 ETF,INF247L01536,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 50 ETF,INF247L01536,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Bank Index Fund-Reg(G),INF247L01882,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Bank Index Fund-Reg(G),INF247L01882,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Bank Index Fund-Reg(G),INF247L01882,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Bank Index Fund-Reg(G),INF247L01882,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Midcap 150 Index Fund-Reg(G),INF247L01908,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Midcap 150 Index Fund-Reg(G),INF247L01908,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Midcap 150 Index Fund-Reg(G),INF247L01908,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Midcap 150 Index Fund-Reg(G),INF247L01908,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Smallcap 250 Index Fund-Reg(G),INF247L01924,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Smallcap 250 Index Fund-Reg(G),INF247L01924,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Smallcap 250 Index Fund-Reg(G),INF247L01924,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Smallcap 250 Index Fund-Reg(G),INF247L01924,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 Index Fund-Reg(G),INF247L01940,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 Index Fund-Reg(G),INF247L01940,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 Index Fund-Reg(G),INF247L01940,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 Index Fund-Reg(G),INF247L01940,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Next 50 Index Fund-Reg(G),INF247L01AD9,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Next 50 Index Fund-Reg(G),INF247L01AD9,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Next 50 Index Fund-Reg(G),INF247L01AD9,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Next 50 Index Fund-Reg(G),INF247L01AD9,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 50 Index Fund-Reg(G),INF247L01AF4,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 50 Index Fund-Reg(G),INF247L01AF4,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 50 Index Fund-Reg(G),INF247L01AF4,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 50 Index Fund-Reg(G),INF247L01AF4,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal S&P 500 Index Fund-Reg(G),INF247L01AH0,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal S&P 500 Index Fund-Reg(G),INF247L01AH0,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal S&P 500 Index Fund-Reg(G),INF247L01AH0,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal S&P 500 Index Fund-Reg(G),INF247L01AH0,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 200 Momentum 30 Index Fund-Reg(G),INF247L01AW9,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 200 Momentum 30 Index Fund-Reg(G),INF247L01AW9,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 200 Momentum 30 Index Fund-Reg(G),INF247L01AW9,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 200 Momentum 30 Index Fund-Reg(G),INF247L01AW9,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Low Volatility Index Fund-Reg(G),INF247L01AZ2,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Low Volatility Index Fund-Reg(G),INF247L01AZ2,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Low Volatility Index Fund-Reg(G),INF247L01AZ2,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Low Volatility Index Fund-Reg(G),INF247L01AZ2,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Healthcare ETF,INF247L01BB1,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Healthcare ETF,INF247L01BB1,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Healthcare ETF,INF247L01BB1,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Healthcare ETF,INF247L01BB1,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Financials ex Bank 30 Index Fund-Reg(G),INF247L01BD7,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Financials ex Bank 30 Index Fund-Reg(G),INF247L01BD7,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Financials ex Bank 30 Index Fund-Reg(G),INF247L01BD7,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Financials ex Bank 30 Index Fund-Reg(G),INF247L01BD7,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Enhanced Value ETF,INF247L01BE5,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Enhanced Value ETF,INF247L01BE5,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Enhanced Value ETF,INF247L01BE5,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Enhanced Value ETF,INF247L01BE5,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Enhanced Value Index Fund-Reg(G),INF247L01BG0,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Enhanced Value Index Fund-Reg(G),INF247L01BG0,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Enhanced Value Index Fund-Reg(G),INF247L01BG0,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Enhanced Value Index Fund-Reg(G),INF247L01BG0,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Quality ETF,INF247L01BH8,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Quality ETF,INF247L01BH8,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Quality ETF,INF247L01BH8,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Quality ETF,INF247L01BH8,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Quality Index Fund-Reg(G),INF247L01BJ4,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Quality Index Fund-Reg(G),INF247L01BJ4,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Quality Index Fund-Reg(G),INF247L01BJ4,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Quality Index Fund-Reg(G),INF247L01BJ4,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 200 Momentum 30 ETF,INF247L01BK2,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 200 Momentum 30 ETF,INF247L01BK2,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 200 Momentum 30 ETF,INF247L01BK2,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 200 Momentum 30 ETF,INF247L01BK2,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Low Volatility ETF,INF247L01BL0,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Low Volatility ETF,INF247L01BL0,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Low Volatility ETF,INF247L01BL0,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal BSE Low Volatility ETF,INF247L01BL0,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Microcap 250 Index Fund-Reg(G),INF247L01BR7,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Microcap 250 Index Fund-Reg(G),INF247L01BR7,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Microcap 250 Index Fund-Reg(G),INF247L01BR7,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Microcap 250 Index Fund-Reg(G),INF247L01BR7,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 ETF,INF247L01BU1,2023-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 ETF,INF247L01BU1,2023-2024,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 ETF,INF247L01BU1,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 ETF,INF247L01BU1,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Smallcap 250 ETF,INF247L01CH6,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Smallcap 250 ETF,INF247L01CH6,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Realty ETF,INF247L01CI4,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Realty ETF,INF247L01CI4,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty India Defence Index Fund-Reg(G),INF247L01CV7,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty India Defence Index Fund-Reg(G),INF247L01CV7,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Manufacturing Fund-Reg(G),INF247L01CX3,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Manufacturing Fund-Reg(G),INF247L01CX3,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty India Defence ETF,INF247L01DJ0,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty India Defence ETF,INF247L01DJ0,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 Momentum 50 ETF,INF247L01DK8,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 Momentum 50 ETF,INF247L01DK8,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 Momentum 50 Index Fund-Reg(G),INF247L01DM4,2024-2025,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 500 Momentum 50 Index Fund-Reg(G),INF247L01DM4,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty MidSmall Healthcare Index Fund-Reg(G),INF247L01DT9,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty MidSmall India Consumption Index Fund-Reg(G),INF247L01DV5,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty MidSmall Financial Services Index Fund-Reg(G),INF247L01DX1,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty MidSmall IT and Telecom Index Fund-Reg(G),INF247L01DZ6,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Capital Market Index Fund-Reg(G),INF247L01EC3,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Capital Market ETF,INF247L01EV3,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty 50 Equal Weight ETF,INF247L01FC0,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Next 50 ETF,INF247L01FD8,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty India Manufacturing ETF,INF247L01FK3,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE India Infrastructure ETF,INF247L01FL1,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal BSE 1000 Index Fund-Reg(G),INF247L01FN7,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty PSE ETF,INF247L01FO5,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty India Tourism ETF,INF247L01FP2,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Midcap150 Momentum 50 ETF,INF247L01FQ0,2025-2026,LookupError: not in the NAV / flows file
+Motilal Oswal Nifty Alpha 50 ETF,INF247L01FR8,2025-2026,LookupError: not in the NAV / flows file
+Baroda BNP Paribas Nifty 50 Index Fund-Reg(G),INF251K01SV7,2024-2025,LookupError: not in the NAV / flows file
+Baroda BNP Paribas Nifty 50 Index Fund-Reg(G),INF251K01SV7,2025-2026,LookupError: not in the NAV / flows file
+Baroda BNP Paribas NIFTY Bank ETF,INF251K01TL6,2024-2025,LookupError: not in the NAV / flows file
+Baroda BNP Paribas NIFTY Bank ETF,INF251K01TL6,2025-2026,LookupError: not in the NAV / flows file
+Baroda BNP Paribas Nifty200 Momentum 30 Index Fund-Reg(G),INF251K01TZ6,2025-2026,LookupError: not in the NAV / flows file
+Baroda BNP Paribas NIFTY Midcap 150 Index Fund-Reg(G),INF251K01UB5,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty Pvt Bank ETF,INF277K010X4,2023-2026,LookupError: not in the NAV / flows file
+Tata Nifty Pvt Bank ETF,INF277K010X4,2023-2024,LookupError: not in the NAV / flows file
+Tata Nifty Pvt Bank ETF,INF277K010X4,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty Pvt Bank ETF,INF277K010X4,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty 50 ETF,INF277K015R5,2023-2026,LookupError: not in the NAV / flows file
+Tata Nifty 50 ETF,INF277K015R5,2023-2024,LookupError: not in the NAV / flows file
+Tata Nifty 50 ETF,INF277K015R5,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty 50 ETF,INF277K015R5,2025-2026,LookupError: not in the NAV / flows file
+Tata NIFTY 50 Index Fund-Reg(G),INF277K01741,2023-2026,LookupError: not in the NAV / flows file
+Tata NIFTY 50 Index Fund-Reg(G),INF277K01741,2023-2024,LookupError: not in the NAV / flows file
+Tata NIFTY 50 Index Fund-Reg(G),INF277K01741,2024-2025,LookupError: not in the NAV / flows file
+Tata NIFTY 50 Index Fund-Reg(G),INF277K01741,2025-2026,LookupError: not in the NAV / flows file
+Tata BSE Sensex Index Fund-Reg(G),INF277K01758,2023-2026,LookupError: not in the NAV / flows file
+Tata BSE Sensex Index Fund-Reg(G),INF277K01758,2023-2024,LookupError: not in the NAV / flows file
+Tata BSE Sensex Index Fund-Reg(G),INF277K01758,2024-2025,LookupError: not in the NAV / flows file
+Tata BSE Sensex Index Fund-Reg(G),INF277K01758,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty India Digital ETF,INF277KA1364,2023-2026,LookupError: not in the NAV / flows file
+Tata Nifty India Digital ETF,INF277KA1364,2023-2024,LookupError: not in the NAV / flows file
+Tata Nifty India Digital ETF,INF277KA1364,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty India Digital ETF,INF277KA1364,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty Midcap 150 Momentum 50 Index Fund-Reg(G),INF277KA1646,2023-2026,LookupError: not in the NAV / flows file
+Tata Nifty Midcap 150 Momentum 50 Index Fund-Reg(G),INF277KA1646,2023-2024,LookupError: not in the NAV / flows file
+Tata Nifty Midcap 150 Momentum 50 Index Fund-Reg(G),INF277KA1646,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty Midcap 150 Momentum 50 Index Fund-Reg(G),INF277KA1646,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty Realty Index Fund-Reg(G),INF277KA1AL5,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty Realty Index Fund-Reg(G),INF277KA1AL5,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty Auto Index Fund-Reg(G),INF277KA1AR2,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty Auto Index Fund-Reg(G),INF277KA1AR2,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty Financial Services Index Fund-Reg(G),INF277KA1AX0,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty Financial Services Index Fund-Reg(G),INF277KA1AX0,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty MidSmall Healthcare Index Fund-Reg(G),INF277KA1BD0,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty MidSmall Healthcare Index Fund-Reg(G),INF277KA1BD0,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund-Reg(G),INF277KA1BJ7,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty500 Multicap India Manufacturing 50:30:20 Index Fund-Reg(G),INF277KA1BJ7,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty500 Multicap Infrastructure 50:30:20 Index Fund-Reg(G),INF277KA1BP4,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty500 Multicap Infrastructure 50:30:20 Index Fund-Reg(G),INF277KA1BP4,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty India Tourism Index Fund-Reg(G),INF277KA1BZ3,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty India Tourism Index Fund-Reg(G),INF277KA1BZ3,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty200 Alpha 30 Index Fund-Reg(G),INF277KA1CF3,2024-2025,LookupError: not in the NAV / flows file
+Tata Nifty200 Alpha 30 Index Fund-Reg(G),INF277KA1CF3,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty Capital Markets Index Fund-Reg(G),INF277KA1CL1,2025-2026,LookupError: not in the NAV / flows file
+Tata BSE Select Business Groups Index Fund-Reg(G),INF277KA1CX6,2025-2026,LookupError: not in the NAV / flows file
+Tata BSE Quality Index Fund-Reg(G),INF277KA1DH7,2025-2026,LookupError: not in the NAV / flows file
+Tata Nifty Midcap 150 Index Fund-Reg(G),INF277KA1DW6,2025-2026,LookupError: not in the NAV / flows file
+ICICI Pru BSE Sensex ETF,INF346A01034,2023-2026,LookupError: not in the NAV / flows file
+ICICI Pru BSE Sensex ETF,INF346A01034,2023-2024,LookupError: not in the NAV / flows file
+ICICI Pru BSE Sensex ETF,INF346A01034,2024-2025,LookupError: not in the NAV / flows file
+ICICI Pru BSE Sensex ETF,INF346A01034,2025-2026,LookupError: not in the NAV / flows file
+LIC MF Nifty Next 50 Index Fund(G),INF397L01174,2023-2026,LookupError: not in the NAV / flows file
+LIC MF Nifty Next 50 Index Fund(G),INF397L01174,2023-2024,LookupError: not in the NAV / flows file
+LIC MF Nifty Next 50 Index Fund(G),INF397L01174,2024-2025,LookupError: not in the NAV / flows file
+LIC MF Nifty Next 50 Index Fund(G),INF397L01174,2025-2026,LookupError: not in the NAV / flows file
+CPSE ETF,INF457M01133,2023-2026,LookupError: not in the NAV / flows file
+CPSE ETF,INF457M01133,2023-2024,LookupError: not in the NAV / flows file
+CPSE ETF,INF457M01133,2024-2025,LookupError: not in the NAV / flows file
+CPSE ETF,INF457M01133,2025-2026,LookupError: not in the NAV / flows file
+360 ONE ELSS Tax Saver Nifty 50 Index Fund-Reg(G),INF579M01AL6,2023-2026,LookupError: not in the NAV / flows file
+360 ONE ELSS Tax Saver Nifty 50 Index Fund-Reg(G),INF579M01AL6,2023-2024,LookupError: not in the NAV / flows file
+360 ONE ELSS Tax Saver Nifty 50 Index Fund-Reg(G),INF579M01AL6,2024-2025,LookupError: not in the NAV / flows file
+360 ONE ELSS Tax Saver Nifty 50 Index Fund-Reg(G),INF579M01AL6,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty Total Market Index Fund-Reg(G),INF666M01HJ0,2024-2025,LookupError: not in the NAV / flows file
+Groww Nifty Total Market Index Fund-Reg(G),INF666M01HJ0,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty Smallcap 250 Index Fund-Reg(G),INF666M01HV5,2024-2025,LookupError: not in the NAV / flows file
+Groww Nifty Smallcap 250 Index Fund-Reg(G),INF666M01HV5,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty Non-Cyclical Consumer Index Fund-Reg(G),INF666M01IB5,2024-2025,LookupError: not in the NAV / flows file
+Groww Nifty Non-Cyclical Consumer Index Fund-Reg(G),INF666M01IB5,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty EV & New Age Automotive ETF,INF666M01IH2,2024-2025,LookupError: not in the NAV / flows file
+Groww Nifty EV & New Age Automotive ETF,INF666M01IH2,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty India Defence ETF,INF666M01IO8,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty India Railways PSU ETF,INF666M01JJ6,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty India Railways PSU Index Fund-Reg(G),INF666M01JN8,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty 200 ETF,INF666M01JV1,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty 500 Momentum 50 ETF,INF666M01KJ4,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty 50 Index Fund-Reg(G),INF666M01KW7,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty 500 Low Volatility 50 ETF,INF666M01LB9,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty India Internet ETF,INF666M01LI4,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty 50 ETF,INF666M01LL8,2025-2026,LookupError: not in the NAV / flows file
+Groww BSE Power ETF,INF666M01LM6,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty Next 50 Index Fund-Reg(G),INF666M01LW5,2025-2026,LookupError: not in the NAV / flows file
+Groww Nifty Next 50 ETF,INF666M01LZ8,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Next 50 Junior BeES,INF732E01045,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Next 50 Junior BeES,INF732E01045,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Next 50 Junior BeES,INF732E01045,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Next 50 Junior BeES,INF732E01045,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 Shariah BeES,INF732E01128,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 Shariah BeES,INF732E01128,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 Shariah BeES,INF732E01128,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty 50 Shariah BeES,INF732E01128,2025-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Infrastructure BeES,INF732E01268,2023-2026,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Infrastructure BeES,INF732E01268,2023-2024,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Infrastructure BeES,INF732E01268,2024-2025,LookupError: not in the NAV / flows file
+Nippon India ETF Nifty Infrastructure BeES,INF732E01268,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty 50 ETF,INF740KA1CL0,2023-2026,LookupError: not in the NAV / flows file
+DSP Nifty 50 ETF,INF740KA1CL0,2023-2024,LookupError: not in the NAV / flows file
+DSP Nifty 50 ETF,INF740KA1CL0,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty 50 ETF,INF740KA1CL0,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty 50 Equal Weight Index Fund-Reg(G),INF740KA1CO4,2023-2026,LookupError: not in the NAV / flows file
+DSP Nifty 50 Equal Weight Index Fund-Reg(G),INF740KA1CO4,2023-2024,LookupError: not in the NAV / flows file
+DSP Nifty 50 Equal Weight Index Fund-Reg(G),INF740KA1CO4,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty 50 Equal Weight Index Fund-Reg(G),INF740KA1CO4,2025-2026,LookupError: not in the NAV / flows file
+DSP NIFTY Next 50 Index Fund-Reg(G),INF740KA1MD6,2023-2026,LookupError: not in the NAV / flows file
+DSP NIFTY Next 50 Index Fund-Reg(G),INF740KA1MD6,2023-2024,LookupError: not in the NAV / flows file
+DSP NIFTY Next 50 Index Fund-Reg(G),INF740KA1MD6,2024-2025,LookupError: not in the NAV / flows file
+DSP NIFTY Next 50 Index Fund-Reg(G),INF740KA1MD6,2025-2026,LookupError: not in the NAV / flows file
+DSP NIFTY 50 Index Fund-Reg(G),INF740KA1MJ3,2023-2026,LookupError: not in the NAV / flows file
+DSP NIFTY 50 Index Fund-Reg(G),INF740KA1MJ3,2023-2024,LookupError: not in the NAV / flows file
+DSP NIFTY 50 Index Fund-Reg(G),INF740KA1MJ3,2024-2025,LookupError: not in the NAV / flows file
+DSP NIFTY 50 Index Fund-Reg(G),INF740KA1MJ3,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty 50 Equal Weight ETF,INF740KA1QK2,2023-2026,LookupError: not in the NAV / flows file
+DSP Nifty 50 Equal Weight ETF,INF740KA1QK2,2023-2024,LookupError: not in the NAV / flows file
+DSP Nifty 50 Equal Weight ETF,INF740KA1QK2,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty 50 Equal Weight ETF,INF740KA1QK2,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Midcap 150 Quality 50 Index Fund-Reg(G),INF740KA1QY3,2023-2026,LookupError: not in the NAV / flows file
+DSP Nifty Midcap 150 Quality 50 Index Fund-Reg(G),INF740KA1QY3,2023-2024,LookupError: not in the NAV / flows file
+DSP Nifty Midcap 150 Quality 50 Index Fund-Reg(G),INF740KA1QY3,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty Midcap 150 Quality 50 Index Fund-Reg(G),INF740KA1QY3,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Bank ETF,INF740KA1RX3,2023-2026,LookupError: not in the NAV / flows file
+DSP Nifty Bank ETF,INF740KA1RX3,2023-2024,LookupError: not in the NAV / flows file
+DSP Nifty Bank ETF,INF740KA1RX3,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty Bank ETF,INF740KA1RX3,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty IT ETF,INF740KA1SX1,2023-2026,LookupError: not in the NAV / flows file
+DSP Nifty IT ETF,INF740KA1SX1,2023-2024,LookupError: not in the NAV / flows file
+DSP Nifty IT ETF,INF740KA1SX1,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty IT ETF,INF740KA1SX1,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty PSU Bank ETF,INF740KA1SY9,2023-2026,LookupError: not in the NAV / flows file
+DSP Nifty PSU Bank ETF,INF740KA1SY9,2023-2024,LookupError: not in the NAV / flows file
+DSP Nifty PSU Bank ETF,INF740KA1SY9,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty PSU Bank ETF,INF740KA1SY9,2025-2026,LookupError: not in the NAV / flows file
+DSP BSE Sensex ETF,INF740KA1SZ6,2023-2026,LookupError: not in the NAV / flows file
+DSP BSE Sensex ETF,INF740KA1SZ6,2023-2024,LookupError: not in the NAV / flows file
+DSP BSE Sensex ETF,INF740KA1SZ6,2024-2025,LookupError: not in the NAV / flows file
+DSP BSE Sensex ETF,INF740KA1SZ6,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Private Bank ETF,INF740KA1TA7,2023-2026,LookupError: not in the NAV / flows file
+DSP Nifty Private Bank ETF,INF740KA1TA7,2023-2024,LookupError: not in the NAV / flows file
+DSP Nifty Private Bank ETF,INF740KA1TA7,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty Private Bank ETF,INF740KA1TA7,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Smallcap250 Quality 50 Index Fund-Reg(G),INF740KA1TT7,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty Smallcap250 Quality 50 Index Fund-Reg(G),INF740KA1TT7,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Bank Index Fund-Reg(G),INF740KA1UN8,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty Bank Index Fund-Reg(G),INF740KA1UN8,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Top 10 Equal Weight Index Fund-Reg(G),INF740KA1UP3,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty Top 10 Equal Weight Index Fund-Reg(G),INF740KA1UP3,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Top 10 Equal Weight ETF,INF740KA1UR9,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty Top 10 Equal Weight ETF,INF740KA1UR9,2025-2026,LookupError: not in the NAV / flows file
+DSP BSE Sensex Next 30 Index Fund-Reg(G),INF740KA1UY5,2025-2026,LookupError: not in the NAV / flows file
+DSP BSE Sensex Next 30 ETF,INF740KA1VE5,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Private Bank Index Fund-Reg(G),INF740KA1VK2,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Healthcare Index Fund-Reg(G),INF740KA1WC7,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty IT Index Fund-Reg(G),INF740KA1WI4,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty500 Flexicap Quality 30 Index Fund-Reg(G),INF740KA1WO2,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Midcap 150 Quality 50 ETF,INF740KA1ZF3,2023-2026,LookupError: not in the NAV / flows file
+DSP Nifty Midcap 150 Quality 50 ETF,INF740KA1ZF3,2023-2024,LookupError: not in the NAV / flows file
+DSP Nifty Midcap 150 Quality 50 ETF,INF740KA1ZF3,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty Midcap 150 Quality 50 ETF,INF740KA1ZF3,2025-2026,LookupError: not in the NAV / flows file
+DSP Nifty Healthcare ETF,INF740KA1ZG1,2024-2025,LookupError: not in the NAV / flows file
+DSP Nifty Healthcare ETF,INF740KA1ZG1,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund-Reg(G),INF754K01LR3,2023-2026,LookupError: not in the NAV / flows file
+Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund-Reg(G),INF754K01LR3,2023-2024,LookupError: not in the NAV / flows file
+Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund-Reg(G),INF754K01LR3,2024-2025,LookupError: not in the NAV / flows file
+Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund-Reg(G),INF754K01LR3,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty 50 Index Fund-Reg(G),INF754K01MX9,2023-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty 50 Index Fund-Reg(G),INF754K01MX9,2023-2024,LookupError: not in the NAV / flows file
+Edelweiss Nifty 50 Index Fund-Reg(G),INF754K01MX9,2024-2025,LookupError: not in the NAV / flows file
+Edelweiss Nifty 50 Index Fund-Reg(G),INF754K01MX9,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty 100 Quality 30 Index Fund-Reg(G),INF754K01NF4,2023-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty 100 Quality 30 Index Fund-Reg(G),INF754K01NF4,2023-2024,LookupError: not in the NAV / flows file
+Edelweiss Nifty 100 Quality 30 Index Fund-Reg(G),INF754K01NF4,2024-2025,LookupError: not in the NAV / flows file
+Edelweiss Nifty 100 Quality 30 Index Fund-Reg(G),INF754K01NF4,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss NIFTY Large Mid Cap 250 Index Fund-Reg(G),INF754K01NN8,2023-2026,LookupError: not in the NAV / flows file
+Edelweiss NIFTY Large Mid Cap 250 Index Fund-Reg(G),INF754K01NN8,2023-2024,LookupError: not in the NAV / flows file
+Edelweiss NIFTY Large Mid Cap 250 Index Fund-Reg(G),INF754K01NN8,2024-2025,LookupError: not in the NAV / flows file
+Edelweiss NIFTY Large Mid Cap 250 Index Fund-Reg(G),INF754K01NN8,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty Midcap150 Momentum 50 Index Fund-Reg(G),INF754K01PZ7,2023-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty Midcap150 Momentum 50 Index Fund-Reg(G),INF754K01PZ7,2023-2024,LookupError: not in the NAV / flows file
+Edelweiss Nifty Midcap150 Momentum 50 Index Fund-Reg(G),INF754K01PZ7,2024-2025,LookupError: not in the NAV / flows file
+Edelweiss Nifty Midcap150 Momentum 50 Index Fund-Reg(G),INF754K01PZ7,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty Next 50 Index Fund-Reg(G),INF754K01QH3,2023-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty Next 50 Index Fund-Reg(G),INF754K01QH3,2023-2024,LookupError: not in the NAV / flows file
+Edelweiss Nifty Next 50 Index Fund-Reg(G),INF754K01QH3,2024-2025,LookupError: not in the NAV / flows file
+Edelweiss Nifty Next 50 Index Fund-Reg(G),INF754K01QH3,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty Smallcap 250 Index Fund-Reg(G),INF754K01QP6,2023-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty Smallcap 250 Index Fund-Reg(G),INF754K01QP6,2023-2024,LookupError: not in the NAV / flows file
+Edelweiss Nifty Smallcap 250 Index Fund-Reg(G),INF754K01QP6,2024-2025,LookupError: not in the NAV / flows file
+Edelweiss Nifty Smallcap 250 Index Fund-Reg(G),INF754K01QP6,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty Alpha Low Volatility 30 Index Fund-Reg(G),INF754K01SO5,2024-2025,LookupError: not in the NAV / flows file
+Edelweiss Nifty Alpha Low Volatility 30 Index Fund-Reg(G),INF754K01SO5,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty Bank ETF,INF754K01TE4,2024-2025,LookupError: not in the NAV / flows file
+Edelweiss Nifty Bank ETF,INF754K01TE4,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty500 Multicap Momentum Quality 50 ETF,INF754K01TF1,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty500 Multicap Momentum Quality 50 Index Fund-Reg(G),INF754K01TJ3,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss BSE Capital Markets & Insurance ETF,INF754K01TX4,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss BSE Internet Economy Index Fund-Reg(G),INF754K01VB6,2025-2026,LookupError: not in the NAV / flows file
+Edelweiss Nifty LargeMidcap 250 ETF,INF754K01VV4,2025-2026,LookupError: not in the NAV / flows file
+LIC MF BSE Sensex Index Fund-Reg(G),INF767K01139,2023-2026,LookupError: not in the NAV / flows file
+LIC MF BSE Sensex Index Fund-Reg(G),INF767K01139,2023-2024,LookupError: not in the NAV / flows file
+LIC MF BSE Sensex Index Fund-Reg(G),INF767K01139,2024-2025,LookupError: not in the NAV / flows file
+LIC MF BSE Sensex Index Fund-Reg(G),INF767K01139,2025-2026,LookupError: not in the NAV / flows file
+LIC MF Nifty 50 Index Fund(G),INF767K01162,2023-2026,LookupError: not in the NAV / flows file
+LIC MF Nifty 50 Index Fund(G),INF767K01162,2023-2024,LookupError: not in the NAV / flows file
+LIC MF Nifty 50 Index Fund(G),INF767K01162,2024-2025,LookupError: not in the NAV / flows file
+LIC MF Nifty 50 Index Fund(G),INF767K01162,2025-2026,LookupError: not in the NAV / flows file
+LIC MF Nifty 50 ETF,INF767K01OS7,2023-2026,LookupError: not in the NAV / flows file
+LIC MF Nifty 50 ETF,INF767K01OS7,2023-2024,LookupError: not in the NAV / flows file
+LIC MF Nifty 50 ETF,INF767K01OS7,2024-2025,LookupError: not in the NAV / flows file
+LIC MF Nifty 50 ETF,INF767K01OS7,2025-2026,LookupError: not in the NAV / flows file
+LIC MF BSE Sensex ETF,INF767K01OT5,2023-2026,LookupError: not in the NAV / flows file
+LIC MF BSE Sensex ETF,INF767K01OT5,2023-2024,LookupError: not in the NAV / flows file
+LIC MF BSE Sensex ETF,INF767K01OT5,2024-2025,LookupError: not in the NAV / flows file
+LIC MF BSE Sensex ETF,INF767K01OT5,2025-2026,LookupError: not in the NAV / flows file
+LIC MF Nifty 100 ETF,INF767K01PC8,2023-2026,LookupError: not in the NAV / flows file
+LIC MF Nifty 100 ETF,INF767K01PC8,2023-2024,LookupError: not in the NAV / flows file
+LIC MF Nifty 100 ETF,INF767K01PC8,2024-2025,LookupError: not in the NAV / flows file
+LIC MF Nifty 100 ETF,INF767K01PC8,2025-2026,LookupError: not in the NAV / flows file
+LIC MF Nifty Midcap 100 ETF,INF767K01RN1,2024-2025,LookupError: not in the NAV / flows file
+LIC MF Nifty Midcap 100 ETF,INF767K01RN1,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 50 ETF,INF769K01EG9,2023-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 50 ETF,INF769K01EG9,2023-2024,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 50 ETF,INF769K01EG9,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 50 ETF,INF769K01EG9,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Next 50 ETF,INF769K01FN2,2023-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Next 50 ETF,INF769K01FN2,2023-2024,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Next 50 ETF,INF769K01FN2,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Next 50 ETF,INF769K01FN2,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 100 ESG Sector Leaders ETF,INF769K01GS9,2023-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 100 ESG Sector Leaders ETF,INF769K01GS9,2023-2024,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 100 ESG Sector Leaders ETF,INF769K01GS9,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 100 ESG Sector Leaders ETF,INF769K01GS9,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Financial Services ETF,INF769K01HI8,2023-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Financial Services ETF,INF769K01HI8,2023-2024,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Financial Services ETF,INF769K01HI8,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Financial Services ETF,INF769K01HI8,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty India Manufacturing ETF,INF769K01IB1,2023-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty India Manufacturing ETF,INF769K01IB1,2023-2024,LookupError: not in the NAV / flows file
+Mirae Asset Nifty India Manufacturing ETF,INF769K01IB1,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty India Manufacturing ETF,INF769K01IB1,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Midcap 150 ETF,INF769K01IC9,2023-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Midcap 150 ETF,INF769K01IC9,2023-2024,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Midcap 150 ETF,INF769K01IC9,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Midcap 150 ETF,INF769K01IC9,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 100 Low Volatility 30 ETF,INF769K01JU9,2023-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 100 Low Volatility 30 ETF,INF769K01JU9,2023-2024,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 100 Low Volatility 30 ETF,INF769K01JU9,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 100 Low Volatility 30 ETF,INF769K01JU9,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Bank ETF,INF769K01KR3,2023-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Bank ETF,INF769K01KR3,2023-2024,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Bank ETF,INF769K01KR3,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Bank ETF,INF769K01KR3,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset BSE Sensex ETF,INF769K01KT9,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset BSE Sensex ETF,INF769K01KT9,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 200 Alpha 30 ETF,INF769K01KU7,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 200 Alpha 30 ETF,INF769K01KU7,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty IT ETF,INF769K01KV5,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty IT ETF,INF769K01KV5,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF,INF769K01LC3,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Smallcap 250 Momentum Quality 100 ETF,INF769K01LC3,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF,INF769K01LJ8,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty MidSmallcap400 Momentum Quality 100 ETF,INF769K01LJ8,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty EV and New Age Automotive ETF,INF769K01LQ3,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty EV and New Age Automotive ETF,INF769K01LQ3,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty500 Multicap 50:25:25 ETF,INF769K01LX9,2024-2025,LookupError: not in the NAV / flows file
+Mirae Asset Nifty500 Multicap 50:25:25 ETF,INF769K01LX9,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Metal ETF,INF769K01LY7,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty PSU Bank ETF,INF769K01LZ4,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty Total Market Index Fund-Reg(G),INF769K01MA5,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty LargeMidcap 250 Index Fund-Reg(G),INF769K01MG2,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty 50 Index Fund-Reg(G),INF769K01MO6,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty India New Age Consumption ETF,INF769K01NS5,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset BSE 200 Equal Weight ETF,INF769K01OA1,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset BSE Select IPO ETF,INF769K01ON4,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty50 Equal Weight ETF,INF769K01OO2,2025-2026,LookupError: not in the NAV / flows file
+Mirae Asset Nifty India Internet ETF,INF769K01PB6,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty Midsmallcap 400 Momentum Quality 100 Index Fund-Reg(G),INF789F1AB06,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty India Manufacturing Index Fund-Reg(G),INF789F1AB30,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty200 Momentum 30 Index Fund-Reg(G),INF789F1AUS7,2023-2026,LookupError: not in the NAV / flows file
+UTI Nifty200 Momentum 30 Index Fund-Reg(G),INF789F1AUS7,2023-2024,LookupError: not in the NAV / flows file
+UTI Nifty200 Momentum 30 Index Fund-Reg(G),INF789F1AUS7,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty200 Momentum 30 Index Fund-Reg(G),INF789F1AUS7,2025-2026,LookupError: not in the NAV / flows file
+UTI BSE Sensex Next 50 ETF,INF789F1AUU3,2023-2026,LookupError: not in the NAV / flows file
+UTI BSE Sensex Next 50 ETF,INF789F1AUU3,2023-2024,LookupError: not in the NAV / flows file
+UTI BSE Sensex Next 50 ETF,INF789F1AUU3,2024-2025,LookupError: not in the NAV / flows file
+UTI BSE Sensex Next 50 ETF,INF789F1AUU3,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty Bank ETF,INF789F1AUV1,2023-2026,LookupError: not in the NAV / flows file
+UTI Nifty Bank ETF,INF789F1AUV1,2023-2024,LookupError: not in the NAV / flows file
+UTI Nifty Bank ETF,INF789F1AUV1,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty Bank ETF,INF789F1AUV1,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty Next 50 ETF,INF789F1AUW9,2023-2026,LookupError: not in the NAV / flows file
+UTI Nifty Next 50 ETF,INF789F1AUW9,2023-2024,LookupError: not in the NAV / flows file
+UTI Nifty Next 50 ETF,INF789F1AUW9,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty Next 50 ETF,INF789F1AUW9,2025-2026,LookupError: not in the NAV / flows file
+UTI BSE Sensex Index Fund-Reg(G),INF789F1AVC9,2023-2026,LookupError: not in the NAV / flows file
+UTI BSE Sensex Index Fund-Reg(G),INF789F1AVC9,2023-2024,LookupError: not in the NAV / flows file
+UTI BSE Sensex Index Fund-Reg(G),INF789F1AVC9,2024-2025,LookupError: not in the NAV / flows file
+UTI BSE Sensex Index Fund-Reg(G),INF789F1AVC9,2025-2026,LookupError: not in the NAV / flows file
+UTI BSE Low Volatility Index Fund-Reg(G),INF789F1AVE5,2023-2026,LookupError: not in the NAV / flows file
+UTI BSE Low Volatility Index Fund-Reg(G),INF789F1AVE5,2023-2024,LookupError: not in the NAV / flows file
+UTI BSE Low Volatility Index Fund-Reg(G),INF789F1AVE5,2024-2025,LookupError: not in the NAV / flows file
+UTI BSE Low Volatility Index Fund-Reg(G),INF789F1AVE5,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty Midcap 150 Quality 50 Index Fund-Reg(G),INF789F1AVG0,2023-2026,LookupError: not in the NAV / flows file
+UTI Nifty Midcap 150 Quality 50 Index Fund-Reg(G),INF789F1AVG0,2023-2024,LookupError: not in the NAV / flows file
+UTI Nifty Midcap 150 Quality 50 Index Fund-Reg(G),INF789F1AVG0,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty Midcap 150 Quality 50 Index Fund-Reg(G),INF789F1AVG0,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty 500 Value 50 Index Fund-Reg(G),INF789F1AYO8,2023-2026,LookupError: not in the NAV / flows file
+UTI Nifty 500 Value 50 Index Fund-Reg(G),INF789F1AYO8,2023-2024,LookupError: not in the NAV / flows file
+UTI Nifty 500 Value 50 Index Fund-Reg(G),INF789F1AYO8,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty 500 Value 50 Index Fund-Reg(G),INF789F1AYO8,2025-2026,LookupError: not in the NAV / flows file
+UTI NIFTY50 Equal Weight Index Fund-Reg(G),INF789F1AYQ3,2023-2026,LookupError: not in the NAV / flows file
+UTI NIFTY50 Equal Weight Index Fund-Reg(G),INF789F1AYQ3,2023-2024,LookupError: not in the NAV / flows file
+UTI NIFTY50 Equal Weight Index Fund-Reg(G),INF789F1AYQ3,2024-2025,LookupError: not in the NAV / flows file
+UTI NIFTY50 Equal Weight Index Fund-Reg(G),INF789F1AYQ3,2025-2026,LookupError: not in the NAV / flows file
+UTI BSE Housing Index Fund-Reg(G),INF789F1AYS9,2023-2026,LookupError: not in the NAV / flows file
+UTI BSE Housing Index Fund-Reg(G),INF789F1AYS9,2023-2024,LookupError: not in the NAV / flows file
+UTI BSE Housing Index Fund-Reg(G),INF789F1AYS9,2024-2025,LookupError: not in the NAV / flows file
+UTI BSE Housing Index Fund-Reg(G),INF789F1AYS9,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty Midcap 150 ETF,INF789F1AYX9,2023-2026,LookupError: not in the NAV / flows file
+UTI Nifty Midcap 150 ETF,INF789F1AYX9,2023-2024,LookupError: not in the NAV / flows file
+UTI Nifty Midcap 150 ETF,INF789F1AYX9,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty Midcap 150 ETF,INF789F1AYX9,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty 50 ETF,INF789F1AZC0,2023-2026,LookupError: not in the NAV / flows file
+UTI Nifty 50 ETF,INF789F1AZC0,2023-2024,LookupError: not in the NAV / flows file
+UTI Nifty 50 ETF,INF789F1AZC0,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty 50 ETF,INF789F1AZC0,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty IT ETF,INF789F1AZD8,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty IT ETF,INF789F1AZD8,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty200 Quality 30 Index Fund-Reg(G),INF789F1AZG1,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty200 Quality 30 Index Fund-Reg(G),INF789F1AZG1,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty Private Bank Index Fund-Reg(G),INF789F1AZI7,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty Private Bank Index Fund-Reg(G),INF789F1AZI7,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty Alpha Low-Volatility 30 Index Fund-Reg(G),INF789F1AZL1,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty Midcap 150 Index Fund-Reg(G),INF789F1AZN7,2025-2026,LookupError: not in the NAV / flows file
+UTI BSE Sensex ETF,INF789FB1X58,2023-2026,LookupError: not in the NAV / flows file
+UTI BSE Sensex ETF,INF789FB1X58,2023-2024,LookupError: not in the NAV / flows file
+UTI BSE Sensex ETF,INF789FB1X58,2024-2025,LookupError: not in the NAV / flows file
+UTI BSE Sensex ETF,INF789FB1X58,2025-2026,LookupError: not in the NAV / flows file
+UTI Nifty Next 50 Index Fund-Reg(G),INF789FC11T3,2023-2026,LookupError: not in the NAV / flows file
+UTI Nifty Next 50 Index Fund-Reg(G),INF789FC11T3,2023-2024,LookupError: not in the NAV / flows file
+UTI Nifty Next 50 Index Fund-Reg(G),INF789FC11T3,2024-2025,LookupError: not in the NAV / flows file
+UTI Nifty Next 50 Index Fund-Reg(G),INF789FC11T3,2025-2026,LookupError: not in the NAV / flows file
+Axis BSE Sensex ETF,INF846K010Q0,2023-2026,LookupError: not in the NAV / flows file
+Axis BSE Sensex ETF,INF846K010Q0,2023-2024,LookupError: not in the NAV / flows file
+Axis BSE Sensex ETF,INF846K010Q0,2024-2025,LookupError: not in the NAV / flows file
+Axis BSE Sensex ETF,INF846K010Q0,2025-2026,LookupError: not in the NAV / flows file
+Axis NIFTY IT Index Fund-Reg(G),INF846K010S6,2023-2026,LookupError: not in the NAV / flows file
+Axis NIFTY IT Index Fund-Reg(G),INF846K010S6,2023-2024,LookupError: not in the NAV / flows file
+Axis NIFTY IT Index Fund-Reg(G),INF846K010S6,2024-2025,LookupError: not in the NAV / flows file
+Axis NIFTY IT Index Fund-Reg(G),INF846K010S6,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty Next 50 Index Fund-Reg(G),INF846K012F9,2023-2026,LookupError: not in the NAV / flows file
+Axis Nifty Next 50 Index Fund-Reg(G),INF846K012F9,2023-2024,LookupError: not in the NAV / flows file
+Axis Nifty Next 50 Index Fund-Reg(G),INF846K012F9,2024-2025,LookupError: not in the NAV / flows file
+Axis Nifty Next 50 Index Fund-Reg(G),INF846K012F9,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty Midcap 50 Index Fund-Reg(G),INF846K012I3,2023-2026,LookupError: not in the NAV / flows file
+Axis Nifty Midcap 50 Index Fund-Reg(G),INF846K012I3,2023-2024,LookupError: not in the NAV / flows file
+Axis Nifty Midcap 50 Index Fund-Reg(G),INF846K012I3,2024-2025,LookupError: not in the NAV / flows file
+Axis Nifty Midcap 50 Index Fund-Reg(G),INF846K012I3,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty Bank Index Fund-Reg(G),INF846K012W4,2024-2025,LookupError: not in the NAV / flows file
+Axis Nifty Bank Index Fund-Reg(G),INF846K012W4,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty500 Value 50 Index Fund-Reg(G),INF846K012Y0,2025-2026,LookupError: not in the NAV / flows file
+Axis BSE Sensex Index Fund-Reg(G),INF846K014V2,2024-2025,LookupError: not in the NAV / flows file
+Axis BSE Sensex Index Fund-Reg(G),INF846K014V2,2025-2026,LookupError: not in the NAV / flows file
+Axis NIFTY India Consumption ETF,INF846K016C7,2023-2026,LookupError: not in the NAV / flows file
+Axis NIFTY India Consumption ETF,INF846K016C7,2023-2024,LookupError: not in the NAV / flows file
+Axis NIFTY India Consumption ETF,INF846K016C7,2024-2025,LookupError: not in the NAV / flows file
+Axis NIFTY India Consumption ETF,INF846K016C7,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty 50 Index Fund-Reg(G),INF846K016D5,2023-2026,LookupError: not in the NAV / flows file
+Axis Nifty 50 Index Fund-Reg(G),INF846K016D5,2023-2024,LookupError: not in the NAV / flows file
+Axis Nifty 50 Index Fund-Reg(G),INF846K016D5,2024-2025,LookupError: not in the NAV / flows file
+Axis Nifty 50 Index Fund-Reg(G),INF846K016D5,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty Smallcap 50 Index Fund-Reg(G),INF846K016H6,2023-2026,LookupError: not in the NAV / flows file
+Axis Nifty Smallcap 50 Index Fund-Reg(G),INF846K016H6,2023-2024,LookupError: not in the NAV / flows file
+Axis Nifty Smallcap 50 Index Fund-Reg(G),INF846K016H6,2024-2025,LookupError: not in the NAV / flows file
+Axis Nifty Smallcap 50 Index Fund-Reg(G),INF846K016H6,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty 500 Index Fund-Reg(G),INF846K018W1,2024-2025,LookupError: not in the NAV / flows file
+Axis Nifty 500 Index Fund-Reg(G),INF846K018W1,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty 100 Index Fund-Reg(G),INF846K01S52,2023-2026,LookupError: not in the NAV / flows file
+Axis Nifty 100 Index Fund-Reg(G),INF846K01S52,2023-2024,LookupError: not in the NAV / flows file
+Axis Nifty 100 Index Fund-Reg(G),INF846K01S52,2024-2025,LookupError: not in the NAV / flows file
+Axis Nifty 100 Index Fund-Reg(G),INF846K01S52,2025-2026,LookupError: not in the NAV / flows file
+Axis NIFTY 50 ETF,INF846K01W98,2023-2026,LookupError: not in the NAV / flows file
+Axis NIFTY 50 ETF,INF846K01W98,2023-2024,LookupError: not in the NAV / flows file
+Axis NIFTY 50 ETF,INF846K01W98,2024-2025,LookupError: not in the NAV / flows file
+Axis NIFTY 50 ETF,INF846K01W98,2025-2026,LookupError: not in the NAV / flows file
+Axis NIFTY Bank ETF,INF846K01X63,2023-2026,LookupError: not in the NAV / flows file
+Axis NIFTY Bank ETF,INF846K01X63,2023-2024,LookupError: not in the NAV / flows file
+Axis NIFTY Bank ETF,INF846K01X63,2024-2025,LookupError: not in the NAV / flows file
+Axis NIFTY Bank ETF,INF846K01X63,2025-2026,LookupError: not in the NAV / flows file
+Axis NIFTY IT ETF,INF846K01Y96,2023-2026,LookupError: not in the NAV / flows file
+Axis NIFTY IT ETF,INF846K01Y96,2023-2024,LookupError: not in the NAV / flows file
+Axis NIFTY IT ETF,INF846K01Y96,2024-2025,LookupError: not in the NAV / flows file
+Axis NIFTY IT ETF,INF846K01Y96,2025-2026,LookupError: not in the NAV / flows file
+Axis NIFTY Healthcare ETF,INF846K01Z12,2023-2026,LookupError: not in the NAV / flows file
+Axis NIFTY Healthcare ETF,INF846K01Z12,2023-2024,LookupError: not in the NAV / flows file
+Axis NIFTY Healthcare ETF,INF846K01Z12,2024-2025,LookupError: not in the NAV / flows file
+Axis NIFTY Healthcare ETF,INF846K01Z12,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty500 Momentum 50 Index Fund-Reg(G),INF846KA1036,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty500 Value 50 ETF,INF846KA1119,2025-2026,LookupError: not in the NAV / flows file
+Axis Nifty500 Quality 50 Index Fund-Reg(G),INF846KA1192,2025-2026,LookupError: not in the NAV / flows file
+HSBC Nifty 50 Index Fund-Reg(G),INF917K01D38,2023-2026,LookupError: not in the NAV / flows file
+HSBC Nifty 50 Index Fund-Reg(G),INF917K01D38,2023-2024,LookupError: not in the NAV / flows file
+HSBC Nifty 50 Index Fund-Reg(G),INF917K01D38,2024-2025,LookupError: not in the NAV / flows file
+HSBC Nifty 50 Index Fund-Reg(G),INF917K01D38,2025-2026,LookupError: not in the NAV / flows file
+HSBC Nifty Next 50 Index Fund-Reg(G),INF917K01D95,2023-2026,LookupError: not in the NAV / flows file
+HSBC Nifty Next 50 Index Fund-Reg(G),INF917K01D95,2023-2024,LookupError: not in the NAV / flows file
+HSBC Nifty Next 50 Index Fund-Reg(G),INF917K01D95,2024-2025,LookupError: not in the NAV / flows file
+HSBC Nifty Next 50 Index Fund-Reg(G),INF917K01D95,2025-2026,LookupError: not in the NAV / flows file
+Navi Nifty 50 Index Fund-Reg(G),INF959L01FQ0,2023-2026,LookupError: not in the NAV / flows file
+Navi Nifty 50 Index Fund-Reg(G),INF959L01FQ0,2023-2024,LookupError: not in the NAV / flows file
+Navi Nifty 50 Index Fund-Reg(G),INF959L01FQ0,2024-2025,LookupError: not in the NAV / flows file
+Navi Nifty 50 Index Fund-Reg(G),INF959L01FQ0,2025-2026,LookupError: not in the NAV / flows file
+Navi Nifty Next 50 Index Fund-Reg(G),INF959L01FS6,2023-2026,LookupError: not in the NAV / flows file
+Navi Nifty Next 50 Index Fund-Reg(G),INF959L01FS6,2023-2024,LookupError: not in the NAV / flows file
+Navi Nifty Next 50 Index Fund-Reg(G),INF959L01FS6,2024-2025,LookupError: not in the NAV / flows file
+Navi Nifty Next 50 Index Fund-Reg(G),INF959L01FS6,2025-2026,LookupError: not in the NAV / flows file
+Navi Nifty Bank Index Fund-Reg(G),INF959L01FU2,2023-2026,LookupError: not in the NAV / flows file
+Navi Nifty Bank Index Fund-Reg(G),INF959L01FU2,2023-2024,LookupError: not in the NAV / flows file
+Navi Nifty Bank Index Fund-Reg(G),INF959L01FU2,2024-2025,LookupError: not in the NAV / flows file
+Navi Nifty Bank Index Fund-Reg(G),INF959L01FU2,2025-2026,LookupError: not in the NAV / flows file
+Navi Nifty Midcap 150 Index Fund-Reg(G),INF959L01FY4,2023-2026,LookupError: not in the NAV / flows file
+Navi Nifty Midcap 150 Index Fund-Reg(G),INF959L01FY4,2023-2024,LookupError: not in the NAV / flows file
+Navi Nifty Midcap 150 Index Fund-Reg(G),INF959L01FY4,2024-2025,LookupError: not in the NAV / flows file
+Navi Nifty Midcap 150 Index Fund-Reg(G),INF959L01FY4,2025-2026,LookupError: not in the NAV / flows file
+Navi Nifty India Manufacturing Index Fund-Reg(G),INF959L01GE4,2023-2026,LookupError: not in the NAV / flows file
+Navi Nifty India Manufacturing Index Fund-Reg(G),INF959L01GE4,2023-2024,LookupError: not in the NAV / flows file
+Navi Nifty India Manufacturing Index Fund-Reg(G),INF959L01GE4,2024-2025,LookupError: not in the NAV / flows file
+Navi Nifty India Manufacturing Index Fund-Reg(G),INF959L01GE4,2025-2026,LookupError: not in the NAV / flows file
+Navi BSE Sensex Index Fund-Reg(G),INF959L01HJ1,2023-2026,LookupError: not in the NAV / flows file
+Navi BSE Sensex Index Fund-Reg(G),INF959L01HJ1,2023-2024,LookupError: not in the NAV / flows file
+Navi BSE Sensex Index Fund-Reg(G),INF959L01HJ1,2024-2025,LookupError: not in the NAV / flows file
+Navi BSE Sensex Index Fund-Reg(G),INF959L01HJ1,2025-2026,LookupError: not in the NAV / flows file
+Navi Nifty IT Index Fund-Reg(G),INF959L01HL7,2024-2025,LookupError: not in the NAV / flows file
+Navi Nifty IT Index Fund-Reg(G),INF959L01HL7,2025-2026,LookupError: not in the NAV / flows file
+Navi Nifty 500 Multicap 50:25:25 Index Fund-Reg(G),INF959L01HN3,2024-2025,LookupError: not in the NAV / flows file
+Navi Nifty 500 Multicap 50:25:25 Index Fund-Reg(G),INF959L01HN3,2025-2026,LookupError: not in the NAV / flows file
+Navi Nifty Smallcap250 Momentum Quality 100 Index Fund-Reg(G),INF959L01HP8,2025-2026,LookupError: not in the NAV / flows file

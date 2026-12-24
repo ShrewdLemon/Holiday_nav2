@@ -1,0 +1,27 @@
+isin,company,action,ex_date,announced,multiplier,new_isin,new_company,new_per_old,parent_close_before,parent_price_discovered,new_value_until_listing,listed
+INE001A01036,Housing Development Finance Corporation Ltd,Merger,2023-07-13,42 HDFC Bank shares for every 25 held,,INE040A01034,HDFC Bank Ltd,1.68,,,,
+INE002A01018,Reliance Industries Ltd,Demerger,2023-07-20,1 Jio Financial Services Ltd share per share held,,INE758E01017,Jio Financial Services Ltd,1.0,2841.85,2580.0,261.85,2023-08-21
+INE752E01010,Power Grid Corporation of India Ltd,Bonus,2023-09-12,Bonus 1:3,1.3333333333,,,,,,,
+INE066F01020,Hindustan Aeronautics Ltd,Split,2023-09-28,Split Rs 10 to Rs 5,2.0,,,,,,,
+INE171Z01026,Bharat Dynamics Ltd,Split,2024-05-24,Split Rs 10 to Rs 5,2.0,,,,,,,
+INE338I01027,Motilal Oswal Financial Services Ltd,Bonus,2024-06-10,Bonus 3:1,4.0,,,,,,,
+INE029A01011,Bharat Petroleum Corporation Ltd,Bonus,2024-06-21,Bonus 1:1,2.0,,,,,,,
+INE094A01015,Hindustan Petroleum Corporation Ltd,Bonus,2024-06-21,Bonus 1:2,1.5,,,,,,,
+INE736A01011,Central Depository Services (India) Ltd,Bonus,2024-08-23,Bonus 1:1,2.0,,,,,,,
+INE089A01031,Dr. Reddy's Laboratories Ltd,Split,2024-10-28,Split Rs 5 to Re 1,5.0,,,,,,,
+INE002A01018,Reliance Industries Ltd,Bonus,2024-10-28,Bonus 1:1,2.0,,,,,,,
+INE584A01023,NMDC Ltd,Bonus,2024-12-27,Bonus 2:1,3.0,,,,,,,
+INE154A01025,ITC Ltd,Demerger,2025-01-06,1 ITC Hotels Ltd share for every 10 held,,INE379A01028,ITC Hotels Ltd,0.1,481.6,455.6,260.0,2025-01-29
+INE203G01027,Indraprastha Gas Ltd,Bonus,2025-01-31,Bonus 1:1,2.0,,,,,,,
+INE296A01032,Bajaj Finance Ltd,Split,2025-06-16,Split Rs 2 to Re 1,2.0,,,,,,,
+INE296A01032,Bajaj Finance Ltd,Bonus,2025-06-16,Bonus 4:1,5.0,,,,,,,
+INE208A01029,Ashok Leyland Ltd,Bonus,2025-07-16,Bonus 1:1,2.0,,,,,,,
+INE040A01034,HDFC Bank Ltd,Bonus,2025-08-26,Bonus 1:1,2.0,,,,,,,
+INE140A01024,Piramal Enterprises Ltd,Merger,2025-09-23,1 Piramal Finance share per share held,,INE202B01038,Piramal Finance Ltd,1.0,,,,2025-11-07
+INE508G01029,Time Technoplast Ltd,Bonus,2025-09-23,Bonus 1:1,2.0,,,,,,,
+INE155A01022,Tata Motors Ltd (now Tata Motors Passenger Vehicles),Demerger,2025-10-14,1 Tata Motors Ltd (commercial vehicles; formerly TML Commercial Vehicles) share per share held,,INE1TAE01010,Tata Motors Ltd (commercial vehicles; formerly TML Commercial Vehicles),1.0,660.75,400.0,260.75,2025-11-12
+INE258A01024,BEML Ltd,Split,2025-11-03,Split Rs 10 to Rs 5,2.0,,,,,,,
+INE030A01027,Hindustan Unilever Ltd,Demerger,2025-12-05,1 Kwality Wall's (India) Ltd share per share held,,INE2KCE01013,Kwality Wall's (India) Ltd,1.0,2462.2,2422.0,40.2,2026-02-16
+INE745G01043,Multi Commodity Exchange of India Ltd,Split,2026-01-02,Split Rs 10 to Rs 2,5.0,,,,,,,
+INE237A01036,Kotak Mahindra Bank Ltd,Split,2026-01-14,Split Rs 5 to Re 1,5.0,,,,,,,
+INE0J1Y01017,Life Insurance Corporation of India,Bonus,2026-05-29,Bonus 1:1,2.0,,,,,,,

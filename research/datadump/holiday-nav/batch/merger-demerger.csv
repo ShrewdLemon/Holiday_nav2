@@ -1,0 +1,108 @@
+old_isin,company,action,new_company,new_isin,effective,old_shares,new_shares,new_per_old
+INE889E01010,Pioneer Distilleries Ltd,Merger,United Spirits Ltd,INE854D01024,2022-12-30,47,10,0.2127659574468085
+INE890A01024,JMC Projects (India) Ltd,Merger,Kalpataru Power Transmission Ltd (now Kalpataru Projects International Ltd),INE220B01022,2023-01-04,4,1,0.25
+INE988K01017,Equitas Holdings Ltd,Merger,Equitas Small Finance Bank Ltd,INE063P01018,2023-02-02,100,231,2.31
+INE312H01016,INOX Leisure Ltd,Merger,PVR Ltd (now PVR INOX Ltd),INE191H01014,2023-02-06,10,3,0.3
+INE771A01026,Mirza International Ltd,Demerger,Redtape Ltd,INE0LXT01019,2023-02-25,1,1,1.0
+INE455T01018,Jindal Stainless (Hisar) Ltd,Merger,Jindal Stainless Ltd,INE220G01021,2023-03-02,100,195,1.95
+INE109A01011,Shipping Corporation of India Ltd,Demerger,Shipping Corporation of India Land and Assets Ltd,INE0PB301013,2023-03-14,1,1,1.0
+INE542A01039,Gujarat Sidhee Cement Ltd,Merger,Saurashtra Cement Ltd,INE626A01014,2023-03-30,100,62,0.62
+INE418H01029,Allcargo Logistics Ltd,Demerger,Allcargo Terminals Ltd,INE0NN701020,2023-04-01,1,1,1.0
+INE418H01029,Allcargo Logistics Ltd,Demerger,TransIndia Realty & Logistics Parks Ltd (now Transindia Real Estate Ltd),INE0O3901029,2023-04-01,1,1,1.0
+INE539A01019,GHCL Ltd,Demerger,GHCL Textiles Ltd,INE0PA801013,2023-04-01,1,1,1.0
+INE532F01054,Edelweiss Financial Services Ltd,Demerger,Nuvama Wealth Management Ltd,INE531F01015,2023-05-18,1,0.011164,0.011164
+INE161A01038,NIIT Ltd,Demerger,NIIT Learning Systems Ltd,INE342G01023,2023-05-24,1,1,1.0
+INE051B01021,Vakrangee Ltd,Demerger,VL E-Governance & IT Solutions Ltd,INE03HW01020,2023-05-26,10,1,0.1
+INE001A01036,Housing Development Finance Corporation Ltd,Merger,HDFC Bank Ltd,INE040A01034,2023-07-01,25,42,1.68
+INE002A01018,Reliance Industries Ltd,Demerger,Jio Financial Services Ltd (formerly Reliance Strategic Investments Ltd),INE758E01017,2023-07-01,1,1,1.0
+INE617A01013,Semac Consultants Ltd (formerly Revathi Equipment Ltd),Demerger,Revathi Equipment India Ltd (formerly Renaissance Corporate Consultants Ltd),INE0DAB01012,2023-07-10,1,1,1.0
+INE979A01025,Saregama India Ltd,Demerger,Digidrive Distributors Ltd,INE0PSC01024,2023-07-12,5,1,0.2
+INE743C01021,JSW Ispat Special Products Ltd,Merger,JSW Steel Ltd,INE019A01038,2023-07-31,21,1,0.047619047619047616
+INE154U01015,Max Ventures and Industries Ltd,Merger,Max Estates Ltd,INE03EI01018,2023-07-31,1,1,1.0
+INE105A01035,TVS Holdings Ltd (formerly Sundaram-Clayton Ltd),Demerger,Sundaram-Clayton Ltd (formerly Sundaram-Clayton DCD Ltd),INE0Q3R01026,2023-08-11,1,1,1.0
+INE544H01014,JHS Svendgaard Laboratories Ltd,Demerger,JHS Svendgaard Retail Ventures Ltd (formerly Pvt Ltd),INE03DD01011,2023-08-28,10,1,0.1
+INE193E01025,Bajaj Electricals Ltd,Demerger,Bajel Projects Ltd,INE0KQN01018,2023-09-01,1,1,1.0
+INE980A01023,Pressman Advertising Ltd,Merger,Signpost India Ltd,INE0KGZ01021,2023-09-09,1,1,1.0
+INE02CV01017,DRS Dilip Roadlines Ltd,Demerger,DRS Cargo Movers Ltd,INE0QZM01018,2023-11-15,2,1,0.5
+INE674A01014,Tata Steel Long Products Ltd,Merger,Tata Steel Ltd,INE081A01020,2023-11-15,10,67,6.7
+INE02PY01013,Borosil Ltd,Demerger,Borosil Scientific Ltd (formerly Klass Pack Ltd),INE02L001032,2023-12-02,4,3,0.75
+INE493A01027,Tata Coffee Ltd,Merger,Tata Consumer Products Ltd,INE192A01025,2024-01-01,10,3,0.3
+INE422C01014,The Tinplate Company of India Ltd,Merger,Tata Steel Ltd,INE081A01020,2024-01-15,10,33,3.3
+INE056C01010,Tata Metaliks Ltd,Merger,Tata Steel Ltd,INE081A01020,2024-02-01,10,79,7.9
+INE112D01035,Mahalaxmi Rubtech Ltd,Demerger,Mahalaxmi Fabric Mills Ltd,INE0US801024,2024-04-01,1,1,1.0
+INE112D01035,Mahalaxmi Rubtech Ltd,Demerger,Globale Tessile Ltd,INE0URU01010,2024-04-01,1,1,1.0
+INE334L01012,Ujjivan Financial Services Ltd,Merger,Ujjivan Small Finance Bank Ltd,INE551W01018,2024-04-30,10,116,11.6
+INE899L01030,Ujaas Energy Ltd,Demerger,Bluehope Solutions Ltd,,2024-05-22,,,
+INE899L01030,Ujaas Energy Ltd,Demerger,Globlegreen Power Ltd,,2024-05-22,,,
+INE058A01010,Sanofi India Ltd,Demerger,Sanofi Consumer Healthcare India Ltd,INE0UOS01011,2024-06-01,1,1,1.0
+INE301A01014,Raymond Ltd,Demerger,Raymond Lifestyle Ltd (formerly Raymond Consumer Care Ltd),INE02ID01020,2024-06-30,5,4,0.8
+INE321D01016,Oriental Carbon & Chemicals Ltd (now AG Ventures Ltd),Demerger,OCCL Ltd,INE0PK601023,2024-07-01,1,5,5.0
+INE732F01019,ISMT Ltd,Merger,Kirloskar Ferrous Industries Ltd,INE884B01025,2024-08-08,100,17,0.17
+IN9155A01020,Tata Motors Ltd. - DVR Ordinary,Merger,Tata Motor Passenger Vehicle,INE155A01022,2024-08-13,1,0.7,0.7
+INE847C01020,Rossell India Ltd,Demerger,Rossell Techsys Ltd,INE0OJW01016,2024-08-30,1,1,1.0
+INE778U01029,TCNS Clothing Co. Ltd,Merger,Aditya Birla Fashion and Retail Ltd,INE647O01011,2024-09-01,6,11,1.8333333333333333
+INE483S01020,Infibeam Avenues Ltd (now AvenuesAI Ltd),Demerger,Odigma Consultancy Solutions Ltd,INE054301028,2024-09-14,89,1,0.011235955056179775
+INE677H01012,Deep Energy Resources Ltd,Merger,Prabha Energy Ltd (formerly Prabha Energy Pvt Ltd),INE0I0M01023,2024-09-22,8,11,1.375
+INE688E01024,Hercules Hoists Ltd (now Hercules Investments Ltd),Demerger,Indef Manufacturing Ltd,INE0O9T01021,2024-09-30,1,1,1.0
+INE043D01016,IDFC Ltd,Merger,IDFC First Bank Ltd,INE092T01019,2024-10-01,100,155,1.55
+INE645L01011,Jubilant Industries Ltd,Merger,Jubilant Agri and Consumer Products Ltd,INE03CC01015,2024-10-03,1,1,1.0
+INE886H01027,TV18 Broadcast Ltd,Merger,Network18 Media & Investments Ltd,INE870H01013,2024-10-03,172,100,0.5813953488372093
+INE332S01011,Emkay Taps and Cutting Tools Ltd,Demerger,Emkay Tools Ltd,INE0PXC01024,2024-11-19,1,1,1.0
+INE939A01011,Strides Pharma Science Ltd,Demerger,OneSource Specialty Pharma Ltd,INE013P01021,2024-11-27,2,1,0.5
+INE154A01025,ITC Ltd,Demerger,ITC Hotels Ltd,INE379A01028,2025-01-01,10,1,0.1
+INE087A01019,Kesoram Industries Ltd,Demerger,UltraTech Cement Ltd,INE481G01011,2025-03-01,52,1,0.019230769230769232
+INE763G01038,ICICI Securities Ltd,Merger,ICICI Bank Ltd,INE090A01021,2025-03-11,100,67,0.67
+INE003A01024,Siemens Ltd,Demerger,Siemens Energy India Ltd,INE1NPP01017,2025-03-25,1,1,1.0
+INE615P01015,Quess Corp Ltd,Demerger,Digitide Solutions Ltd,INE0U4701011,2025-03-31,1,1,1.0
+INE615P01015,Quess Corp Ltd,Demerger,Bluspring Enterprises Ltd,INE0U4101014,2025-03-31,1,1,1.0
+INE089C01029,Sterlite Technologies Ltd,Demerger,STL Networks Ltd,INE1VXE01018,2025-03-31,1,1,1.0
+INE521J01018,CP Capital Ltd (formerly Career Point Ltd),Demerger,Career Point Edutech Ltd,INE0P6P01016,2025-04-01,1,1,1.0
+INE244J01017,Rane Brake Lining Ltd,Merger,Rane (Madras) Ltd,INE050H01012,2025-04-07,20,21,1.05
+INE222J01013,Rane Engine Valve Ltd,Merger,Rane (Madras) Ltd,INE050H01012,2025-04-07,20,9,0.45
+INE647O01011,Aditya Birla Fashion and Retail Ltd,Demerger,Aditya Birla Lifestyle Brands Ltd,INE14LE01019,2025-05-01,1,1,1.0
+INE834I01025,Khadim India Ltd,Demerger,KSR Footwear Ltd,INE1SPP01016,2025-05-01,1,1,1.0
+INE301A01014,Raymond Ltd,Demerger,Raymond Realty Ltd,INE1SY401010,2025-05-01,1,1,1.0
+INE995D01025,Chembond Material Technologies Ltd (formerly Chembond Chemicals Ltd),Demerger,Chembond Chemical Ltd (formerly Chembond Chemical Specialties Ltd),INE0TGX01019,2025-05-03,1,2,2.0
+INE955D01029,Genus Power Infrastructures Ltd,Demerger,Genus Prime Infra Ltd,,2025-06-07,6,1,0.16666666666666666
+INE0FLR01028,Inox Wind Energy Ltd,Merger,Inox Wind Ltd,INE066P01011,2025-06-13,10,632,63.2
+INE864B01027,Umang Dairies Ltd,Merger,Bengal & Assam Company Ltd,INE083K01017,2025-06-17,14652,1,6.825006825006825e-05
+INE864B01027,Umang Dairies Ltd,Merger,Bengal & Assam Company Ltd,INE083K01017,2025-06-17,92,1,0.010869565217391304
+INE879I01012,Valor Estate Ltd (formerly D B Realty),Demerger,Advent Hotels International Ltd,INE28GN01010,2025-07-01,10,1,0.1
+INE225C01029,Udaipur Cement Works Ltd,Merger,JK Lakshmi Cement Ltd,INE786A01032,2025-07-31,100,4,0.04
+INE788B01028,Ind-Swift Ltd,Merger,Ind-Swift Laboratories Ltd,INE915B01019,2025-08-08,655,100,0.15267175572519084
+INE274V01019,Shankara Building Products Ltd,Demerger,Shankara Buildpro Ltd,INE24OJ01011,2025-09-09,1,1,1.0
+INE140A01024,Piramal Enterprises Ltd,Merger,Piramal Finance Ltd (formerly Piramal Capital & Housing Finance Ltd),INE202B01038,2025-09-16,1,1,1.0
+INE640A01023,SKF India Ltd,Demerger,SKF India (Industrial) Ltd,INE2J8701016,2025-10-01,1,1,1.0
+INE155A01022,Tata Motors Ltd (now Tata Motors Passenger Vehicles Ltd),Demerger,TML Commercial Vehicles Ltd (renamed Tata Motors Ltd),INE1TAE01010,2025-10-01,1,1,1.0
+INE495A01022,Dalmia Bharat Sugar and Industries Ltd,Demerger,Dalmia Bharat Refractories Ltd,,2025-10-09,48.18,1,0.020755500207555
+INE274G01010,Dhani Services Ltd,Merger,"Yaari Digital Integrated Services Ltd (renamed Indiabulls Ltd, NSE: IBULLSLTD, from 10 Nov 2025)",INE126M01010,2025-10-14,100,294,2.94
+INE059901020,Indiabulls Enterprises Ltd,Merger,"Yaari Digital Integrated Services Ltd (renamed Indiabulls Ltd, NSE: IBULLSLTD)",INE126M01010,2025-10-14,100,110,1.1
+INE558B01017,Mangalore Chemicals & Fertilizers Ltd,Merger,Paradeep Phosphates Ltd,INE088F01024,2025-10-16,100,187,1.87
+INE152B01027,Allcargo Gati Ltd,Merger,Allcargo Logistics Ltd,INE418H01029,2025-11-01,10,63,6.3
+INE418H01029,Allcargo Logistics Ltd,Demerger,Allcargo Global Ltd (formerly Allcargo Worldwide Ltd),INE1YPB01014,2025-11-01,1,1,1.0
+INE030A01027,Hindustan Unilever Ltd,Demerger,Kwality Wall's (India) Ltd,INE2KCE01013,2025-12-01,1,1,1.0
+INE843D01027,DCM Shriram Industries Ltd,Demerger,DCM Shriram Fine Chemicals Ltd,INE0OFM01015,2025-12-17,1,1,1.0
+INE843D01027,DCM Shriram Industries Ltd,Demerger,DCM Shriram International Ltd,INE0OU201013,2025-12-17,1,1,1.0
+INE782L01012,Sanco Industries Ltd,Merger,"Carewell Exim Pvt Ltd (renamed Sanco Industries Ltd, converted to public company 2026-05-14)",,2025-12-18,,,
+IN9397D01014,Bharti Airtel Ltd. - Partly Paid-up Equity Shares (Rights Issue),Merger,Bharti Airtel Ltd.,INE397D01024,2026-02-06,1,1,1
+INE999B01013,Sanghi Industries Ltd,Merger,Ambuja Cements Ltd,INE079A01024,2026-03-12,100,12,0.12
+INE844O01030,Gujarat Energy Ltd (formerly Gujarat Gas Ltd),Demerger,GSPL Transmission Ltd,INE1TUG01013,2026-05-01,3,1,0.3333333333333333
+INE246F01010,Gujarat State Petronet Ltd,Merger,"Gujarat Gas Ltd (renamed Gujarat Energy Ltd, NSE: GUJENERGY)",INE844O01030,2026-05-01,13,10,0.7692307692307693
+INE205A01025,Vedanta Ltd,Demerger,Vedanta Aluminium Metal Ltd,INE1CDF01017,2026-05-01,1,1,1.0
+INE205A01025,Vedanta Ltd,Demerger,Vedanta Power Ltd (formerly Talwandi Sabo Power Ltd),INE694L01019,2026-05-01,1,1,1.0
+INE205A01025,Vedanta Ltd,Demerger,Vedanta Oil and Gas Ltd (formerly MALCO Energy Ltd),INE704J01044,2026-05-01,1,1,1.0
+INE205A01025,Vedanta Ltd,Demerger,Vedanta Iron and Steel Ltd,INE1CLE01013,2026-05-01,1,1,1.0
+INE675C01017,Cigniti Technologies Ltd,Merger,Coforge Ltd,INE591G01025,2026-05-04,1,1,1.0
+INE510W01014,Inox Green Energy Services Ltd,Demerger,Inox Renewable Solutions Ltd,,2026-05-04,1000,122,0.122
+INE256C01024,Triveni Engineering & Industries Ltd,Demerger,Triveni Power Transmission Ltd,INE2WKE01011,2026-05-19,3,1,0.3333333333333333
+INE015B01018,Wim Plast Ltd,Merger,Cello World Ltd,INE0LMW01024,2026-05-27,100,86,0.86
+INE572A01036,JB Chemicals & Pharmaceuticals Ltd,Merger,Torrent Pharmaceuticals Ltd,INE685A01028,2026-07-08,100,51,0.51
+INE0IQ001011,Veranda Learning Solutions Ltd,Demerger,J.K.Shah Commerce Education Ltd,INE2OD001016,2026-08-31,1,1,1.0
+INE545A01024,HEG Advanced Materials Ltd (formerly HEG Ltd),Demerger,HEG Graphite Ltd (proposed to be renamed HEG Ltd),INE0Y9J01020,2026-09-01,1,1,1.0
+INE560A01023,India Glycols Ltd,Demerger,Ennature Bio Pharma Ltd,INE2WCT01016,2026-09-01,3,1,0.3333333333333333
+INE560A01023,India Glycols Ltd,Demerger,IGL Spirits Ltd,INE2W6901017,2026-09-01,1,1,1.0
+INE157H01023,K.M. Sugar Mills Ltd,Demerger,KM Spirits and Allied Industries Ltd,,2026-10-01,5,1,0.2
+INE458B01036,Bhagyanagar India Ltd,Demerger,Tieramet Ltd,INE2S5801018,2026-10-08,1,1,1.0
+INE934C01018,Dr. Agarwal's Eye Hospital Ltd,Merger,Dr. Agarwal's Health Care Ltd,INE943P01029,2026-11-01,2,23,11.5
+INE05AN01011,Hindware Home Innovation Ltd,Demerger,HHIL Ltd,,2026-12-01,1,1,1.0
+INE05AN01011,Hindware Home Innovation Ltd,Merger,Hindware Ltd,,2026-12-01,1,1,1.0
