@@ -7,6 +7,9 @@ The holiday NAV method and its data, copied from `ShrewdLemon/arwl-workstation` 
 - `research/datadump/holiday-nav/`: its inputs: portfolios, prices, NAVs, flows, expense ratios, dividends, the merger list (`batch/merger-demerger.csv`) and NSE corporate actions (`batch/nse-price-actions.csv`).
 - `research/holiday-nav-draft-check/`: fills a draft workbook's Price sheet without carrying a price across a corporate action, then runs both funds on it. See its README.
 - `research/tests/`: tests for the engine (`python -m pytest research/tests`).
+- `inputs/`:
+  - The latest WhiteOak draft's Price, Dividend, Expense Ratio and merger demerger sheets, as values, in `WOC new draft (Nov end)/`.
+  - `merger demerger final.xlsx`, the merger list.
 - `outputs/`:
   - The filled Price sheets from the old and new WhiteOak drafts.
   - The results Excel on each of them.
