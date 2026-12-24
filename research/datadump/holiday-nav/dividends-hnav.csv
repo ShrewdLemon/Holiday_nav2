@@ -500,6 +500,7 @@ INE001E01012,2025-11-14,36.0,Premco Global Ltd.
 INE001E01012,2026-02-18,2.0,Premco Global Ltd.
 INE001E01012,2026-08-14,2.0,Premco Global Ltd.
 INE001E01012,2026-08-25,2.0,Premco Global Ltd.
+INE001E01012,2026-11-13,10.0,Premco Global Ltd.
 INE002A01018,2023-08-21,9.0,Reliance Industries Ltd.
 INE002A01018,2024-08-19,10.0,Reliance Industries Ltd.
 INE002A01018,2025-08-14,5.5,Reliance Industries Ltd.
@@ -538,6 +539,7 @@ INE006I01046,2024-11-14,1.5,Astral Ltd.
 INE006I01046,2025-08-14,2.25,Astral Ltd.
 INE006I01046,2025-11-11,1.5,Astral Ltd.
 INE006I01046,2026-08-14,2.5,Astral Ltd.
+INE006I01046,2026-11-13,1.5,Astral Ltd.
 INE007A01025,2023-03-31,23.0,CRISIL Ltd.
 INE007A01025,2023-05-04,7.0,CRISIL Ltd.
 INE007A01025,2023-08-02,8.0,CRISIL Ltd.
@@ -553,6 +555,7 @@ INE007A01025,2025-10-27,16.0,CRISIL Ltd.
 INE007A01025,2026-04-02,28.0,CRISIL Ltd.
 INE007A01025,2026-04-23,9.0,CRISIL Ltd.
 INE007A01025,2026-07-27,10.0,CRISIL Ltd.
+INE007A01025,2026-10-29,17.0,CRISIL Ltd.
 INE007B01023,2023-07-03,1.5,Geojit Financial Services Ltd.
 INE007B01023,2024-07-01,1.5,Geojit Financial Services Ltd.
 INE007B01023,2025-07-11,1.5,Geojit Financial Services Ltd.
@@ -568,6 +571,7 @@ INE009A01021,2024-10-29,21.0,Infosys Ltd.
 INE009A01021,2025-05-30,22.0,Infosys Ltd.
 INE009A01021,2025-10-27,23.0,Infosys Ltd.
 INE009A01021,2026-06-10,25.0,Infosys Ltd.
+INE009A01021,2026-11-03,26.0,Infosys Ltd.
 INE009C01019,2026-09-23,1.0,Sri KPR Industries Ltd.
 INE00E101023,2023-06-08,0.75,Bikaji Foods International Ltd.
 INE00E101023,2024-06-14,1.0,Bikaji Foods International Ltd.
@@ -601,6 +605,8 @@ INE00LO01017,2025-07-14,5.0,Craftsman Automation Ltd.
 INE00LO01017,2026-07-16,11.25,Craftsman Automation Ltd.
 INE00M901018,2025-09-15,12.5,Interarch Building Solutions Ltd.
 INE00M901018,2026-09-03,12.5,Interarch Building Solutions Ltd.
+INE00M901026,2025-09-15,12.5,Interarch Building Solutions Ltd.
+INE00M901026,2026-09-03,12.5,Interarch Building Solutions Ltd.
 INE00PV01013,2023-09-22,1.4,Ahlada Engineers Ltd.
 INE00PV01013,2024-09-20,1.6,Ahlada Engineers Ltd.
 INE00PV01013,2025-09-22,1.6,Ahlada Engineers Ltd.
@@ -613,6 +619,7 @@ INE00R701025,2024-10-25,4.0,Dalmia Bharat Ltd.
 INE00R701025,2025-06-23,5.0,Dalmia Bharat Ltd.
 INE00R701025,2025-10-24,4.0,Dalmia Bharat Ltd.
 INE00R701025,2026-06-23,5.0,Dalmia Bharat Ltd.
+INE00R701025,2026-10-30,4.0,Dalmia Bharat Ltd.
 INE00ST01011,2026-08-20,0.25,BR Goyal Infrastructure Ltd.
 INE00SW01015,2023-07-19,0.7,BCPL Railway Infrastructure Ltd.
 INE00SW01015,2024-09-19,0.7,BCPL Railway Infrastructure Ltd.
@@ -632,6 +639,7 @@ INE00VM01036,2026-09-11,0.8,Manorama Industries Ltd.
 INE00Y201027,2025-08-08,1.0,Flair Writing Industries Ltd.
 INE00Y201027,2026-02-04,0.5,Flair Writing Industries Ltd.
 INE00Y201027,2026-08-19,0.5,Flair Writing Industries Ltd.
+INE00Y201027,2026-11-06,0.5,Flair Writing Industries Ltd.
 INE00YB01025,2025-09-22,0.05,AB Infrabuild Ltd.
 INE00YB01025,2026-09-21,0.006,AB Infrabuild Ltd.
 INE00YJ01010,2026-01-16,2.0,Jaro Institute of Technology Management and Research Ltd.
@@ -651,6 +659,7 @@ INE010V01017,2024-10-25,17.0,L&T Technology Services Ltd.
 INE010V01017,2025-06-06,38.0,L&T Technology Services Ltd.
 INE010V01017,2025-10-27,18.0,L&T Technology Services Ltd.
 INE010V01017,2026-05-22,40.0,L&T Technology Services Ltd.
+INE010V01017,2026-10-27,20.0,L&T Technology Services Ltd.
 INE011D01013,2023-09-22,2.5,Shervani Industrial Syndicate Ltd.
 INE011D01013,2025-09-23,3.0,Shervani Industrial Syndicate Ltd.
 INE011D01013,2026-09-18,2.5,Shervani Industrial Syndicate Ltd.
@@ -697,6 +706,7 @@ INE016A01026,2024-11-08,2.75,Dabur India Ltd.
 INE016A01026,2025-07-18,5.25,Dabur India Ltd.
 INE016A01026,2025-11-07,2.75,Dabur India Ltd.
 INE016A01026,2026-07-17,5.5,Dabur India Ltd.
+INE016A01026,2026-11-09,3.5,Dabur India Ltd.
 INE016Q01014,2023-09-08,2.0,Ceinsys Tech Ltd.
 INE016Q01014,2024-09-13,2.5,Ceinsys Tech Ltd.
 INE016Q01014,2025-09-22,3.5,Ceinsys Tech Ltd.
@@ -716,6 +726,7 @@ INE017A01032,2025-11-13,7.2,The Great Eastern Shipping Company Ltd.
 INE017A01032,2026-02-04,9.0,The Great Eastern Shipping Company Ltd.
 INE017A01032,2026-05-20,11.7,The Great Eastern Shipping Company Ltd.
 INE017A01032,2026-08-07,14.4,The Great Eastern Shipping Company Ltd.
+INE017A01032,2026-11-13,14.4,The Great Eastern Shipping Company Ltd.
 INE017I01027,2024-09-23,0.1,Sera Investments & Finance India Ltd.
 INE017I01027,2026-09-23,0.1,Sera Investments & Finance India Ltd.
 INE017W01010,2023-08-09,1.0,Sarthak Metals Ltd.
@@ -785,6 +796,7 @@ INE020B01018,2026-02-06,4.6,REC Ltd.
 INE020B01018,2026-03-20,3.2,REC Ltd.
 INE020B01018,2026-07-31,4.25,REC Ltd.
 INE020B01018,2026-08-14,1.55,REC Ltd.
+INE020B01018,2026-10-30,3.5,REC Ltd.
 INE020D01022,2023-08-31,0.1,Baid Finserv Ltd.
 INE020D01022,2024-07-09,0.1,Baid Finserv Ltd.
 INE020D01022,2025-09-04,0.1,Baid Finserv Ltd.
@@ -796,6 +808,7 @@ INE021A01026,2024-11-19,4.25,Asian Paints Ltd.
 INE021A01026,2025-06-10,20.55,Asian Paints Ltd.
 INE021A01026,2025-11-18,4.5,Asian Paints Ltd.
 INE021A01026,2026-06-23,23.0,Asian Paints Ltd.
+INE021A01026,2026-11-04,5.75,Asian Paints Ltd.
 INE021O01019,2024-10-31,3.0,Dodla Dairy Ltd
 INE021O01019,2025-07-07,2.0,Dodla Dairy Ltd
 INE021O01019,2026-07-07,5.0,Dodla Dairy Ltd
@@ -820,6 +833,7 @@ INE024F01011,2026-07-31,12.5,Shilchar Technologies Ltd.
 INE024L01027,2023-09-04,4.35,Gravita India Ltd.
 INE024L01027,2024-05-14,5.2,Gravita India Ltd.
 INE024L01027,2025-05-08,6.35,Gravita India Ltd.
+INE024L01027,2026-11-03,7.7,Gravita India Ltd.
 INE025A01027,2025-07-24,1.13,Consolidated Finvest & Holdings Ltd.
 INE025A01027,2026-09-11,1.47,Consolidated Finvest & Holdings Ltd.
 INE025B01025,2023-02-22,2.0,Goldiam International Ltd.
@@ -828,6 +842,7 @@ INE025B01025,2024-08-22,1.0,Goldiam International Ltd.
 INE025B01025,2025-02-14,1.0,Goldiam International Ltd.
 INE025B01025,2025-09-19,1.0,Goldiam International Ltd.
 INE025B01025,2026-02-12,2.75,Goldiam International Ltd.
+INE025B01025,2026-11-13,2.0,Goldiam International Ltd.
 INE025R01021,2023-07-14,0.45,Artemis Medicare Services Ltd.
 INE025R01021,2024-07-05,0.45,Artemis Medicare Services Ltd.
 INE025R01021,2025-07-11,0.45,Artemis Medicare Services Ltd.
@@ -885,6 +900,7 @@ INE030A01027,2024-11-06,29.0,Hindustan Unilever Ltd.
 INE030A01027,2025-06-23,24.0,Hindustan Unilever Ltd.
 INE030A01027,2025-11-07,19.0,Hindustan Unilever Ltd.
 INE030A01027,2026-06-23,22.0,Hindustan Unilever Ltd.
+INE030A01027,2026-11-12,19.0,Hindustan Unilever Ltd.
 INE030C01015,2024-09-19,1.0,Ansal Buildwell Ltd.
 INE030C01015,2025-09-19,1.0,Ansal Buildwell Ltd.
 INE030P01017,2026-09-23,0.1,Alacrity Securities Ltd.
@@ -907,6 +923,7 @@ INE031A01017,2026-02-06,1.15,Housing & Urban Development Corporation Ltd.
 INE031A01017,2026-03-27,1.25,Housing & Urban Development Corporation Ltd.
 INE031A01017,2026-07-31,1.25,Housing & Urban Development Corporation Ltd.
 INE031A01017,2026-08-17,1.5,Housing & Urban Development Corporation Ltd.
+INE031A01017,2026-11-11,1.35,Housing & Urban Development Corporation Ltd.
 INE031B01049,2023-08-04,25.0,Ajanta Pharma Ltd.
 INE031B01049,2024-02-08,26.0,Ajanta Pharma Ltd.
 INE031B01049,2024-11-06,28.0,Ajanta Pharma Ltd.
@@ -972,6 +989,8 @@ INE039C01032,2024-11-28,1.0,Jamna Auto Industries Ltd.
 INE039C01032,2025-09-18,1.1,Jamna Auto Industries Ltd.
 INE039C01032,2025-11-19,1.0,Jamna Auto Industries Ltd.
 INE039C01032,2026-09-22,1.5,Jamna Auto Industries Ltd.
+INE039C01032,2026-11-20,1.0,Jamna Auto Industries Ltd.
+INE039D01014,2026-10-30,0.25,Hypersoft Technologies Ltd.
 INE039O01029,2023-09-22,4.0,Jash Engineering Ltd.
 INE039O01029,2024-09-19,7.2,Jash Engineering Ltd.
 INE039O01029,2025-03-10,0.8,Jash Engineering Ltd.
@@ -1009,6 +1028,7 @@ INE041025011,2025-11-07,1.97,Embassy Office Parks REIT
 INE041025011,2026-02-11,0.71,Embassy Office Parks REIT
 INE041025011,2026-04-30,1.39,Embassy Office Parks REIT
 INE041025011,2026-08-04,0.8,Embassy Office Parks REIT
+INE041025011,2026-10-30,0.86,Embassy Office Parks REIT
 INE041A01016,2023-04-18,6.0,Dhampur Sugar Mills Ltd.
 INE041A01016,2026-05-26,2.0,Dhampur Sugar Mills Ltd.
 INE042A01014,2023-06-30,7.0,Escorts Kubota Ltd.
@@ -1042,6 +1062,7 @@ INE045A01017,2023-08-02,17.5,Ador Welding Ltd.
 INE045A01017,2024-05-15,18.5,Ador Welding Ltd.
 INE045A01017,2025-07-08,20.0,Ador Welding Ltd.
 INE045A01017,2026-07-16,23.0,Ador Welding Ltd.
+INE045A01017,2026-10-30,7.5,Ador Welding Ltd.
 INE045B01015,2023-06-06,2.0,Nelco Ltd.
 INE045B01015,2024-06-10,2.2,Nelco Ltd.
 INE045B01015,2025-06-09,1.0,Nelco Ltd.
@@ -1072,6 +1093,7 @@ INE048G01026,2024-11-07,5.0,Navin Fluorine International Ltd.
 INE048G01026,2025-07-04,7.0,Navin Fluorine International Ltd.
 INE048G01026,2025-11-07,6.5,Navin Fluorine International Ltd.
 INE048G01026,2026-06-12,8.6,Navin Fluorine International Ltd.
+INE048G01026,2026-11-05,8.0,Navin Fluorine International Ltd.
 INE049A01027,2024-09-20,0.25,Himatsingka Seide Ltd.
 INE049A01027,2025-09-19,0.25,Himatsingka Seide Ltd.
 INE049A01027,2026-09-17,0.25,Himatsingka Seide Ltd.
@@ -1147,6 +1169,7 @@ INE053F01010,2024-11-12,0.8,Indian Railway Finance Corporation Ltd.
 INE053F01010,2025-03-21,0.8,Indian Railway Finance Corporation Ltd.
 INE053F01010,2025-10-24,1.05,Indian Railway Finance Corporation Ltd.
 INE053F01010,2026-03-13,1.05,Indian Railway Finance Corporation Ltd.
+INE053F01010,2026-10-23,1.15,Indian Railway Finance Corporation Ltd.
 INE054A01027,2023-02-02,2.0,VIP Industries Ltd.
 INE054A01027,2024-02-07,2.0,VIP Industries Ltd.
 INE055A01016,2023-07-17,5.0,Aditya Birla Real Estate Ltd.
@@ -1164,10 +1187,12 @@ INE058A01010,2024-05-03,117.0,Sanofi India Ltd.
 INE058A01010,2025-04-25,117.0,Sanofi India Ltd.
 INE058A01010,2025-11-07,75.0,Sanofi India Ltd.
 INE058A01010,2026-04-22,48.0,Sanofi India Ltd.
+INE058A01010,2026-11-05,75.0,Sanofi India Ltd.
 INE058F01019,2023-06-30,2.0,Alufluoride Ltd.
 INE058F01019,2024-09-06,3.0,Alufluoride Ltd.
 INE058F01019,2025-06-27,3.0,Alufluoride Ltd.
 INE058F01019,2026-07-03,4.0,Alufluoride Ltd.
+INE058F01019,2026-11-20,2.5,Alufluoride Ltd.
 INE059A01026,2023-07-21,8.5,Cipla Ltd.
 INE059A01026,2024-08-02,13.0,Cipla Ltd.
 INE059A01026,2025-06-27,16.0,Cipla Ltd.
@@ -1176,10 +1201,11 @@ INE059D01020,2023-09-21,3.0,La Opala RG Ltd.
 INE059D01020,2024-09-23,10.0,La Opala RG Ltd.
 INE059D01020,2025-08-07,7.5,La Opala RG Ltd.
 INE059D01020,2026-08-20,5.0,La Opala RG Ltd.
-INE05AN01011,2023-09-20,0.5,Hindware Home Innovation Ltd.
-INE05AN01011,2024-08-22,0.4,Hindware Home Innovation Ltd.
+INE05AN01011,2023-09-20,0.5,Hindware Home Innovation Ltd. - (Amalgamated)
+INE05AN01011,2024-08-22,0.4,Hindware Home Innovation Ltd. - (Amalgamated)
 INE05HV01027,2026-07-24,1.05,Central Mine Planning & Design Institute Ltd.
 INE05HV01027,2026-08-10,1.06,Central Mine Planning & Design Institute Ltd.
+INE05HV01027,2026-10-29,1.05,Central Mine Planning & Design Institute Ltd.
 INE05ST01028,2025-09-12,0.1,Suratwwala Business Group Ltd.
 INE05ST01028,2026-09-11,0.12,Suratwwala Business Group Ltd.
 INE05X901010,2023-09-28,0.5,Hindprakash Industries Ltd.
@@ -1192,6 +1218,7 @@ INE060A01024,2024-11-19,1.5,Navneet Education Ltd.
 INE060A01024,2025-09-22,1.5,Navneet Education Ltd.
 INE060A01024,2025-11-18,1.5,Navneet Education Ltd.
 INE060A01024,2026-06-03,1.5,Navneet Education Ltd.
+INE060A01024,2026-11-11,3.0,Navneet Education Ltd.
 INE060D01028,2025-05-16,0.1,Narmada Macplast Drip Irrigation Systems Ltd.
 INE060E01018,2023-09-07,12.0,Kemp & Company Ltd.
 INE060X01034,2023-09-22,0.25,Dev Information Technology Ltd.
@@ -1295,6 +1322,7 @@ INE070I01018,2023-02-24,3.0,Insecticides (India) Ltd.
 INE070I01018,2023-11-10,3.0,Insecticides (India) Ltd.
 INE070I01018,2024-08-23,2.0,Insecticides (India) Ltd.
 INE070I01018,2026-02-06,2.0,Insecticides (India) Ltd.
+INE070I01018,2026-11-12,5.0,Insecticides (India) Ltd.
 INE071D01033,2023-07-24,2.25,Menon Bearings Ltd.
 INE071D01033,2024-07-26,2.0,Menon Bearings Ltd.
 INE071D01033,2025-07-31,2.0,Menon Bearings Ltd.
@@ -1343,6 +1371,7 @@ INE075Z01011,2023-08-25,2.0,Cyber Media Research & Services Ltd.
 INE075Z01011,2024-08-16,2.0,Cyber Media Research & Services Ltd.
 INE075Z01011,2025-08-19,2.0,Cyber Media Research & Services Ltd.
 INE075Z01011,2026-08-19,2.0,Cyber Media Research & Services Ltd.
+INE075Z01011,2026-11-06,2.0,Cyber Media Research & Services Ltd.
 INE076B01028,2023-02-06,3.0,Siyaram Silk Mills Ltd.
 INE076B01028,2023-07-24,4.0,Siyaram Silk Mills Ltd.
 INE076B01028,2023-11-07,4.0,Siyaram Silk Mills Ltd.
@@ -1355,6 +1384,7 @@ INE076B01028,2025-11-11,4.0,Siyaram Silk Mills Ltd.
 INE076B01028,2026-02-02,3.0,Siyaram Silk Mills Ltd.
 INE076B01028,2026-05-25,4.0,Siyaram Silk Mills Ltd.
 INE076B01028,2026-07-24,5.0,Siyaram Silk Mills Ltd.
+INE076B01028,2026-10-30,4.0,Siyaram Silk Mills Ltd.
 INE077F01035,2023-09-14,10.0,GOCL Corporation Ltd.
 INE077F01035,2024-09-17,4.0,GOCL Corporation Ltd.
 INE077F01035,2025-07-25,10.0,GOCL Corporation Ltd.
@@ -1407,6 +1437,7 @@ INE07Z523018,2025-11-18,1.8389,Oriental InfraTrust
 INE07Z523018,2026-02-18,0.7192,Oriental InfraTrust
 INE07Z523018,2026-06-02,0.9735,Oriental InfraTrust
 INE07Z523018,2026-08-19,1.202,Oriental InfraTrust
+INE07Z523018,2026-11-17,1.2797,Oriental InfraTrust
 INE080A01014,2023-07-20,0.5,Weizmann Ltd.
 INE080A01014,2024-07-23,0.5,Weizmann Ltd.
 INE080A01014,2025-09-18,0.5,Weizmann Ltd.
@@ -1470,6 +1501,7 @@ INE085A01013,2024-11-19,5.0,Chambal Fertilisers and Chemicals Ltd.
 INE085A01013,2025-08-05,5.0,Chambal Fertilisers and Chemicals Ltd.
 INE085A01013,2025-11-11,5.0,Chambal Fertilisers and Chemicals Ltd.
 INE085A01013,2026-08-11,6.0,Chambal Fertilisers and Chemicals Ltd.
+INE085A01013,2026-11-11,5.0,Chambal Fertilisers and Chemicals Ltd.
 INE085D01033,2023-09-18,2.5,Metroglobal Ltd.
 INE085D01033,2024-09-20,2.0,Metroglobal Ltd.
 INE085D01033,2025-09-19,2.0,Metroglobal Ltd.
@@ -1530,6 +1562,7 @@ INE092T01019,2026-08-07,0.25,IDFC First Bank Ltd.
 INE093A01041,2025-04-15,5.75,Hexaware Technologies Ltd.
 INE093A01041,2025-10-10,5.75,Hexaware Technologies Ltd.
 INE093A01041,2026-05-05,8.5,Hexaware Technologies Ltd.
+INE093A01041,2026-10-26,9.5,Hexaware Technologies Ltd.
 INE093I01010,2023-06-21,4.0,Oberoi Realty Ltd.
 INE093I01010,2023-11-08,2.0,Oberoi Realty Ltd.
 INE093I01010,2024-02-02,2.0,Oberoi Realty Ltd.
@@ -1544,6 +1577,7 @@ INE093I01010,2025-10-20,2.0,Oberoi Realty Ltd.
 INE093I01010,2026-01-23,2.0,Oberoi Realty Ltd.
 INE093I01010,2026-05-14,2.0,Oberoi Realty Ltd.
 INE093I01010,2026-07-23,2.0,Oberoi Realty Ltd.
+INE093I01010,2026-10-23,2.0,Oberoi Realty Ltd.
 INE093R01011,2023-07-17,0.1,Lloyds Engineering Works Ltd.
 INE093R01011,2024-07-19,0.2,Lloyds Engineering Works Ltd.
 INE093R01011,2025-08-14,0.25,Lloyds Engineering Works Ltd.
@@ -1578,6 +1612,7 @@ INE095I01015,2024-11-19,1.0,PPAP Automotive Ltd.
 INE095I01015,2025-09-18,1.5,PPAP Automotive Ltd.
 INE095I01015,2025-11-19,1.0,PPAP Automotive Ltd.
 INE095I01015,2026-09-11,1.5,PPAP Automotive Ltd.
+INE095I01015,2026-11-13,1.5,PPAP Automotive Ltd.
 INE095N01031,2023-09-01,0.54,NBCC (India) Ltd.
 INE095N01031,2024-09-06,0.63,NBCC (India) Ltd.
 INE095N01031,2025-02-18,0.53,NBCC (India) Ltd.
@@ -1587,6 +1622,7 @@ INE095N01031,2025-11-19,0.21,NBCC (India) Ltd.
 INE095N01031,2026-02-25,0.12,NBCC (India) Ltd.
 INE095N01031,2026-08-17,0.15,NBCC (India) Ltd.
 INE095N01031,2026-08-28,0.46,NBCC (India) Ltd.
+INE095N01031,2026-11-11,0.25,NBCC (India) Ltd.
 INE096B01018,2023-07-07,10.0,Nucleus Software Exports Ltd.
 INE096B01018,2024-07-05,12.5,Nucleus Software Exports Ltd.
 INE096B01018,2025-07-11,12.5,Nucleus Software Exports Ltd.
@@ -1604,6 +1640,7 @@ INE098F01031,2025-09-16,2.6,Amrutanjan Health Care Ltd.
 INE098F01031,2025-11-18,1.0,Amrutanjan Health Care Ltd.
 INE098F01031,2026-02-06,1.0,Amrutanjan Health Care Ltd.
 INE098F01031,2026-09-11,2.9,Amrutanjan Health Care Ltd.
+INE098F01031,2026-11-06,1.0,Amrutanjan Health Care Ltd.
 INE099F01013,2026-02-13,1.0,Sreeleathers Ltd.
 INE099F01013,2026-09-21,1.0,Sreeleathers Ltd.
 INE099Z01011,2023-03-23,1.68,Mishra Dhatu Nigam Ltd.
@@ -1641,6 +1678,7 @@ INE0A1E01018,2024-07-05,3.3,Siddhika Coatings Ltd.
 INE0A1E01018,2025-06-27,3.3,Siddhika Coatings Ltd.
 INE0A1E01018,2026-07-03,4.0,Siddhika Coatings Ltd.
 INE0ABU01016,2026-09-18,1.0,PDP Shipping & Projects Ltd.
+INE0ABU01016,2026-11-20,1.5,PDP Shipping & Projects Ltd.
 INE0AG901020,2024-09-23,0.5,Ceigall India Ltd.
 INE0AG901020,2026-09-11,0.5,Ceigall India Ltd.
 INE0ALI01010,2024-09-23,1.5,Advait Energy Transitions Ltd.
@@ -1662,6 +1700,7 @@ INE0BS701011,2025-02-14,0.5,Premier Energies Ltd.
 INE0BS701011,2025-08-01,0.25,Premier Energies Ltd.
 INE0BS701011,2025-08-29,0.5,Premier Energies Ltd.
 INE0BS701011,2026-05-08,0.75,Premier Energies Ltd.
+INE0BS701011,2026-11-11,0.5,Premier Energies Ltd.
 INE0BV301023,2023-08-25,3.0,CE Info Systems Ltd.
 INE0BV301023,2024-08-02,3.5,CE Info Systems Ltd.
 INE0BV301023,2025-07-18,3.5,CE Info Systems Ltd.
@@ -1693,6 +1732,7 @@ INE0CCU25019,2025-11-07,3.02,Mindspace Business Parks REIT
 INE0CCU25019,2026-01-30,3.12,Mindspace Business Parks REIT
 INE0CCU25019,2026-05-05,3.35,Mindspace Business Parks REIT
 INE0CCU25019,2026-08-07,3.34,Mindspace Business Parks REIT
+INE0CCU25019,2026-11-05,4.17,Mindspace Business Parks REIT
 INE0CPR01018,2025-02-14,2.0,EKI Energy Services Ltd.
 INE0CQB01010,2026-09-22,1.0,Cospower Engineering Ltd.
 INE0CT101020,2023-06-20,1.4,Meghmani Organics Ltd.
@@ -1721,6 +1761,7 @@ INE0D6I01023,2025-07-25,1.0,KSolves India Ltd.
 INE0D6I01023,2025-10-23,5.0,KSolves India Ltd.
 INE0D6I01023,2026-01-27,5.0,KSolves India Ltd.
 INE0D6I01023,2026-07-21,4.0,KSolves India Ltd.
+INE0D6I01023,2026-10-29,1.0,KSolves India Ltd.
 INE0DD101019,2023-02-08,1.5,Railtel Corporation Of India Ltd.
 INE0DD101019,2023-08-24,1.05,Railtel Corporation Of India Ltd.
 INE0DD101019,2023-11-03,1.0,Railtel Corporation Of India Ltd.
@@ -1731,6 +1772,7 @@ INE0DD101019,2025-08-13,0.85,Railtel Corporation Of India Ltd.
 INE0DD101019,2025-11-04,1.0,Railtel Corporation Of India Ltd.
 INE0DD101019,2026-03-13,1.0,Railtel Corporation Of India Ltd.
 INE0DD101019,2026-08-13,1.25,Railtel Corporation Of India Ltd.
+INE0DD101019,2026-10-30,1.0,Railtel Corporation Of India Ltd.
 INE0DK501011,2024-07-12,0.11,Piramal Pharma Ltd.
 INE0DK501011,2025-07-16,0.14,Piramal Pharma Ltd.
 INE0DNW01011,2023-07-31,7.5,Fairchem Organics Ltd.
@@ -1751,6 +1793,7 @@ INE0DYJ01015,2024-09-10,1.5,Syrma SGS Technology Ltd.
 INE0DYJ01015,2025-09-19,1.5,Syrma SGS Technology Ltd.
 INE0DYJ01015,2026-08-18,1.5,Syrma SGS Technology Ltd.
 INE0E2801015,2023-11-20,0.5,GM Polyplast Ltd.
+INE0EAS01014,2026-11-18,0.5,Connplex Cinemas Ltd.
 INE0ECP01024,2023-09-15,3.0,HMA Agro Industries Ltd.
 INE0ECP01024,2024-09-20,0.3,HMA Agro Industries Ltd.
 INE0ECP01024,2025-08-22,0.3,HMA Agro Industries Ltd.
@@ -1758,6 +1801,7 @@ INE0EEJ01023,2023-09-22,0.5,Bodhi Tree Multimedia Ltd.
 INE0EEJ01023,2024-02-29,0.5,Bodhi Tree Multimedia Ltd.
 INE0EO401019,2025-11-14,0.5,Royal Arc Electrodes Ltd.
 INE0EO401019,2026-08-21,0.5,Royal Arc Electrodes Ltd.
+INE0EO401019,2026-11-18,0.5,Royal Arc Electrodes Ltd.
 INE0FDU25010,2023-02-15,0.1,Brookfield India Real Estate Trust REIT
 INE0FDU25010,2024-08-14,0.51,Brookfield India Real Estate Trust REIT
 INE0FDU25010,2024-11-08,0.51,Brookfield India Real Estate Trust REIT
@@ -1768,6 +1812,7 @@ INE0FDU25010,2025-11-07,0.83,Brookfield India Real Estate Trust REIT
 INE0FDU25010,2026-02-03,0.94,Brookfield India Real Estate Trust REIT
 INE0FDU25010,2026-05-14,0.88,Brookfield India Real Estate Trust REIT
 INE0FDU25010,2026-08-13,0.93,Brookfield India Real Estate Trust REIT
+INE0FDU25010,2026-11-05,1.54,Brookfield India Real Estate Trust REIT
 INE0FFK01017,2025-09-12,2.0,Network People Services Technologies Ltd.
 INE0FFK01017,2026-09-18,2.0,Network People Services Technologies Ltd.
 INE0FHS01024,2023-09-18,1.85,Deep Industries Ltd.
@@ -1795,6 +1840,7 @@ INE0GAO01018,2023-08-23,1.0,Prevest Denpro Ltd.
 INE0GAO01018,2024-08-30,1.0,Prevest Denpro Ltd.
 INE0GAO01018,2025-09-03,1.0,Prevest Denpro Ltd.
 INE0GAO01018,2026-09-04,1.0,Prevest Denpro Ltd.
+INE0GAO01018,2026-11-20,1.0,Prevest Denpro Ltd.
 INE0GEN01012,2025-09-23,0.5,New Swan Multitech Ltd.
 INE0GEN01012,2026-09-23,0.5,New Swan Multitech Ltd.
 INE0GGO01015,2023-07-14,0.16,Krishival Foods Ltd.
@@ -1811,6 +1857,7 @@ INE0GGX23010,2025-11-10,0.66,POWERGRID Infrastructure Investment Trust.
 INE0GGX23010,2026-02-12,0.64,POWERGRID Infrastructure Investment Trust.
 INE0GGX23010,2026-05-20,0.5,POWERGRID Infrastructure Investment Trust.
 INE0GGX23010,2026-07-31,0.62,POWERGRID Infrastructure Investment Trust.
+INE0GGX23010,2026-11-17,0.62,POWERGRID Infrastructure Investment Trust.
 INE0GK401011,2023-09-08,2.0,Tatva Chintan Pharma Chem Ltd.
 INE0GK401011,2024-09-06,2.0,Tatva Chintan Pharma Chem Ltd.
 INE0GK401011,2025-09-12,1.0,Tatva Chintan Pharma Chem Ltd.
@@ -1838,6 +1885,7 @@ INE0GTI23014,2026-02-10,1.109,Shrem InvIT
 INE0GTI23014,2026-03-27,3.6078,Shrem InvIT
 INE0GTI23014,2026-05-13,0.254,Shrem InvIT
 INE0GTI23014,2026-08-07,0.5469,Shrem InvIT
+INE0GTI23014,2026-11-06,0.4714,Shrem InvIT
 INE0GTX01019,2023-07-26,1.0,Pearl Green Clubs And Resorts Ltd.
 INE0H5O01029,2023-09-05,4.0,Windlas Biotech Ltd.
 INE0H5O01029,2024-09-17,5.5,Windlas Biotech Ltd.
@@ -1888,6 +1936,7 @@ INE0J5401028,2026-08-28,3.0,Honasa Consumer Ltd.
 INE0J5601015,2024-11-22,0.5,Krishna Defence and Allied Industries Ltd.
 INE0J5601015,2025-09-12,0.5,Krishna Defence and Allied Industries Ltd.
 INE0J5601015,2026-07-08,1.25,Krishna Defence and Allied Industries Ltd.
+INE0J5601015,2026-11-05,0.75,Krishna Defence and Allied Industries Ltd.
 INE0J5801029,2023-08-25,2.0,Jeena Sikho Lifecare Ltd.
 INE0J5801029,2024-08-20,4.18,Jeena Sikho Lifecare Ltd.
 INE0J5801029,2025-09-22,1.1,Jeena Sikho Lifecare Ltd.
@@ -1899,6 +1948,7 @@ INE0JA001018,2024-11-29,0.5,Venus Pipes & Tubes Ltd.
 INE0JA001018,2025-09-18,0.5,Venus Pipes & Tubes Ltd.
 INE0JA001018,2025-11-18,0.5,Venus Pipes & Tubes Ltd.
 INE0JA001018,2026-09-04,0.5,Venus Pipes & Tubes Ltd.
+INE0JA001018,2026-11-20,0.5,Venus Pipes & Tubes Ltd.
 INE0JJS01014,2024-06-06,0.5,Clara Industries Ltd.
 INE0JO301016,2026-08-14,0.5,Yatharth Hospital & Trauma Care Services Ltd.
 INE0JOO01021,2023-02-03,2.0,Varanium Cloud Ltd.
@@ -1915,6 +1965,7 @@ INE0JUS01029,2025-08-29,1.0,Harsha Engineers International Ltd.
 INE0JUS01029,2026-07-09,1.5,Harsha Engineers International Ltd.
 INE0JVH01012,2026-07-08,2.0,Hannah Joseph Hospital Ltd.
 INE0JVO01026,2025-02-17,0.025,Garuda Construction & Engineering Ltd.
+INE0JVO01026,2026-10-23,0.03,Garuda Construction & Engineering Ltd.
 INE0JW501011,2026-09-10,1.0,SP Refractories Ltd.
 INE0JYY01029,2023-06-30,1.0,Mangalam Worldwide Ltd.
 INE0JYY01029,2024-08-02,1.0,Mangalam Worldwide Ltd.
@@ -1943,6 +1994,7 @@ INE0KXY23015,2024-05-24,8.0575,Vertis Infrastructure Trust
 INE0KXY23015,2026-02-04,0.0991,Vertis Infrastructure Trust
 INE0KXY23015,2026-05-22,0.9862,Vertis Infrastructure Trust
 INE0KXY23015,2026-08-05,0.8706,Vertis Infrastructure Trust
+INE0KXY23015,2026-11-18,0.7735,Vertis Infrastructure Trust
 INE0KZA01016,2023-09-01,1.0,SKP Bearing Industries Ltd.
 INE0KZA01016,2024-08-23,1.1,SKP Bearing Industries Ltd.
 INE0KZA01016,2025-08-05,1.11,SKP Bearing Industries Ltd.
@@ -1956,6 +2008,7 @@ INE0L9R01028,2024-10-22,1.0,Gopal Snacks Ltd.
 INE0L9R01028,2025-11-17,0.25,Gopal Snacks Ltd.
 INE0L9R01028,2026-02-02,0.35,Gopal Snacks Ltd.
 INE0L9R01028,2026-05-15,0.4,Gopal Snacks Ltd.
+INE0L9R01028,2026-11-06,0.5,Gopal Snacks Ltd.
 INE0LA901015,2024-09-13,0.25,JFL Life Sciences Ltd.
 INE0LCG01010,2026-06-18,1.0,Monika Alcobev Ltd.
 INE0LEX01011,2025-06-27,1.0,Sahana System Ltd.
@@ -2001,10 +2054,13 @@ INE0MHO01029,2026-09-16,0.25,Regaal Resources Ltd.
 INE0MIS01010,2025-09-12,0.5,Pyramid Technoplast Ltd.
 INE0MIS01010,2026-09-11,0.5,Pyramid Technoplast Ltd.
 INE0MIZ23019,2026-08-07,0.2583,Anzen India Energy Yield Plus Trust.
+INE0MIZ23019,2026-11-04,0.4139,Anzen India Energy Yield Plus Trust.
+INE0MKA01014,2026-10-30,0.5,Trident Lifeline Ltd.
 INE0MNV01014,2023-06-27,1.0,Silicon Rental Solutions Ltd.
 INE0MNV01014,2024-09-23,1.0,Silicon Rental Solutions Ltd.
 INE0MNV01014,2025-09-11,1.0,Silicon Rental Solutions Ltd.
 INE0MNV01014,2026-09-21,1.0,Silicon Rental Solutions Ltd.
+INE0N2201019,2026-11-27,0.75,Fusion CX Ltd.
 INE0N2P01017,2026-07-24,2.0,Rishabh Instruments Ltd.
 INE0N4701016,2025-08-22,1.5,Naturewings Holidays Ltd.
 INE0N4701016,2026-08-24,1.6,Naturewings Holidays Ltd.
@@ -2020,6 +2076,7 @@ INE0NDH25011,2025-11-10,1.233,Nexus Select Trust
 INE0NDH25011,2026-02-05,1.574,Nexus Select Trust
 INE0NDH25011,2026-05-15,1.28,Nexus Select Trust
 INE0NDH25011,2026-08-06,0.861,Nexus Select Trust
+INE0NDH25011,2026-11-06,1.051,Nexus Select Trust
 INE0NHL23019,2024-05-31,2.5,Indus Infra Trust
 INE0NHL23019,2024-08-16,2.28,Indus Infra Trust
 INE0NHL23019,2024-11-08,0.3,Indus Infra Trust
@@ -2027,12 +2084,17 @@ INE0NHL23019,2025-02-03,0.24,Indus Infra Trust
 INE0NHL23019,2025-05-09,1.05,Indus Infra Trust
 INE0NHL23019,2025-08-04,0.04,Indus Infra Trust
 INE0NHL23019,2025-11-12,0.1,Indus Infra Trust
+INE0NHL23019,2026-11-06,1.05,Indus Infra Trust
 INE0NJ001013,2023-11-15,0.5,CFF Fluid Control Ltd.
 INE0NJ001013,2024-09-20,0.5,CFF Fluid Control Ltd.
 INE0NJ001013,2024-11-18,0.5,CFF Fluid Control Ltd.
 INE0NJ001013,2025-06-30,0.5,CFF Fluid Control Ltd.
 INE0NJ001013,2025-11-20,0.5,CFF Fluid Control Ltd.
 INE0NJ001013,2026-07-24,0.75,CFF Fluid Control Ltd.
+INE0NLJ01011,2026-11-09,1.0,Labelkraft Technologies Ltd.
+INE0NLT01028,2025-09-08,1.0,BLS E-Services Ltd.
+INE0NLT01028,2026-02-13,0.5,BLS E-Services Ltd.
+INE0NLT01028,2026-09-08,0.5,BLS E-Services Ltd.
 INE0NN701020,2023-09-08,0.5,Allcargo Terminals Ltd.
 INE0NQ801033,2024-08-09,2.0,RK Swamy Ltd.
 INE0NQ801033,2025-08-19,1.5,RK Swamy Ltd.
@@ -2045,6 +2107,7 @@ INE0NR623014,2025-11-04,0.54,Cube Highways Trust
 INE0NR623014,2026-02-04,1.33,Cube Highways Trust
 INE0NR623014,2026-05-27,0.27,Cube Highways Trust
 INE0NR623014,2026-08-19,1.08,Cube Highways Trust
+INE0NR623014,2026-10-30,0.32,Cube Highways Trust
 INE0NT901020,2024-08-09,2.0,Netweb Technologies India Ltd.
 INE0NT901020,2025-08-22,2.5,Netweb Technologies India Ltd.
 INE0NT901020,2026-08-07,3.0,Netweb Technologies India Ltd.
@@ -2066,6 +2129,7 @@ INE0O5T01011,2024-11-19,1.0,Remus Pharmaceuticals Ltd.
 INE0O5T01011,2025-09-18,0.5,Remus Pharmaceuticals Ltd.
 INE0O5T01011,2025-11-14,0.5,Remus Pharmaceuticals Ltd.
 INE0O5T01011,2026-09-22,0.5,Remus Pharmaceuticals Ltd.
+INE0O5T01011,2026-11-06,1.0,Remus Pharmaceuticals Ltd.
 INE0O6A01019,2025-09-18,0.15,ITCONS E-Solutions Ltd.
 INE0O6A01019,2026-09-21,0.15,ITCONS E-Solutions Ltd.
 INE0O7R01011,2026-05-21,7.0,Systango Technologies Ltd.
@@ -2105,9 +2169,11 @@ INE0OWC01011,2026-08-03,0.5,Khazanchi Jewellers Ltd.
 INE0OXV01027,2025-09-12,0.1,Tunwal E-Motors Ltd.
 INE0OXV01027,2026-09-22,0.1,Tunwal E-Motors Ltd.
 INE0P0001010,2025-11-07,0.1,Australian Premium Solar (India) Ltd.
+INE0P0001010,2026-11-16,0.15,Australian Premium Solar (India) Ltd.
 INE0P1Q01015,2023-11-20,0.5,Service Care Ltd.
 INE0P1Q01015,2024-06-07,0.5,Service Care Ltd.
 INE0P4701011,2025-02-21,1.0,Sahaj Solar Ltd.
+INE0P4P01011,2026-11-13,0.5,Techknowgreen Solutions Ltd.
 INE0P6P01016,2025-11-21,2.5,Career Point Edutech Ltd.
 INE0PA801013,2024-07-01,0.5,GHCL Textiles Ltd.
 INE0PA801013,2025-07-14,0.5,GHCL Textiles Ltd.
@@ -2119,6 +2185,7 @@ INE0PDJ01013,2026-09-23,1.0,Rox Hi-Tech Ltd.
 INE0PK601023,2025-07-21,1.5,OCCL Ltd.
 INE0PK601023,2025-11-07,1.0,OCCL Ltd.
 INE0PK601023,2026-08-20,1.8,OCCL Ltd.
+INE0PK601023,2026-11-13,2.0,OCCL Ltd.
 INE0PO601011,2024-08-20,12.5,National Peroxide Ltd.
 INE0PO601011,2026-09-22,7.0,National Peroxide Ltd.
 INE0POP01017,2025-03-21,0.8,Acceleratebs India Ltd.
@@ -2126,8 +2193,10 @@ INE0POP01017,2025-07-21,0.2,Acceleratebs India Ltd.
 INE0POP01017,2025-11-21,0.2,Acceleratebs India Ltd.
 INE0POP01017,2026-07-20,0.1,Acceleratebs India Ltd.
 INE0PPK01015,2024-11-22,1.8,Orient Technologies Ltd.
+INE0PPK01015,2026-11-13,2.0,Orient Technologies Ltd.
 INE0PPS01018,2023-12-22,1.0,Zeal Global Services Ltd.
 INE0PPS01018,2026-09-11,1.5,Zeal Global Services Ltd.
+INE0PPS01018,2026-11-20,2.0,Zeal Global Services Ltd.
 INE0PQ001012,2023-11-22,1.0,Vishnusurya Projects and Infra Ltd.
 INE0PQ001012,2024-09-24,1.0,Vishnusurya Projects and Infra Ltd.
 INE0PQ001012,2025-09-19,1.0,Vishnusurya Projects and Infra Ltd.
@@ -2137,6 +2206,7 @@ INE0PQ101010,2025-04-09,1.515,Saraswati Saree Depot Ltd.
 INE0PQ101010,2026-09-30,3.0,Saraswati Saree Depot Ltd.
 INE0PX301025,2026-09-23,0.65,Skyways Air Services Ltd.
 INE0PX301025,2026-10-09,0.25,Skyways Air Services Ltd.
+INE0PX301025,2026-11-20,0.4,Skyways Air Services Ltd.
 INE0PXC01024,2025-09-04,2.5,Emkay Tools Ltd.
 INE0PXC01024,2026-09-11,3.0,Emkay Tools Ltd.
 INE0Q3401017,2025-09-16,0.5,Sodhani Academy Of Fintech Enablers Ltd.
@@ -2152,8 +2222,10 @@ INE0Q6L01014,2025-03-13,1.4,Brisk Technovision Ltd.
 INE0Q6L01014,2025-09-17,1.6,Brisk Technovision Ltd.
 INE0Q6L01014,2026-02-18,1.4,Brisk Technovision Ltd.
 INE0Q6L01014,2026-07-17,2.0,Brisk Technovision Ltd.
+INE0Q6L01014,2026-11-09,2.0,Brisk Technovision Ltd.
 INE0Q7Q23015,2026-02-16,0.233,NDR INVIT Trust
 INE0Q7Q23015,2026-08-19,0.19,NDR INVIT Trust
+INE0Q7Q23015,2026-11-06,1.05,NDR INVIT Trust
 INE0Q8P01029,2024-07-26,0.15,Bondada Engineering Ltd.
 INE0Q8P01029,2025-09-22,0.1,Bondada Engineering Ltd.
 INE0Q8P01029,2026-08-14,0.28,Bondada Engineering Ltd.
@@ -2199,17 +2271,22 @@ INE0RGM01016,2025-09-15,0.3,Storage Technologies & Automation Ltd.
 INE0RH001011,2026-09-29,0.5,Leo Dryfruits & Spices Trading Ltd.
 INE0RHD01013,2025-09-04,1.0,Emerald Tyre Manufacturers Ltd.
 INE0RHD01013,2026-09-17,1.0,Emerald Tyre Manufacturers Ltd.
+INE0RJH01010,2026-11-13,0.5,Ramdevbaba Solvent Ltd.
+INE0RMF01018,2026-10-23,1.0,Osel Devices Ltd.
 INE0RTI01017,2026-09-22,1.0,Oval Projects Engineering Ltd.
 INE0RU901015,2025-09-08,0.5,Mangal Compusolution Ltd.
 INE0RU901015,2026-09-16,0.5,Mangal Compusolution Ltd.
 INE0RUJ01013,2024-09-23,0.5,GEM Enviro Management Ltd.
 INE0RUJ01013,2025-09-22,0.25,GEM Enviro Management Ltd.
 INE0RUJ01013,2026-09-21,0.25,GEM Enviro Management Ltd.
+INE0S2V01010,2026-11-25,0.6,Vraj Iron & Steel Ltd.
 INE0S3D01016,2026-09-18,1.0,Winsol Engineers Ltd.
 INE0S4R01014,2026-02-04,8.0,Crizac Ltd.
+INE0S4R01014,2026-11-06,4.0,Crizac Ltd.
 INE0S4Y01010,2026-09-23,0.25,Shree Karni Fabcom Ltd.
 INE0SAK01011,2025-09-15,0.5,Blue Pebble Ltd.
 INE0SCB01016,2024-09-06,0.5,Aztec Fluids & Machinery Ltd.
+INE0SF023016,2026-11-09,1.4766,Nxt-Infra Trust - (NXT-INFRA)
 INE0SH001010,2026-09-15,0.1,Mason Infratech Ltd.
 INE0SII01026,2025-09-18,1.0,Quality Power Electrical Equipments Ltd.
 INE0SII01026,2026-08-14,0.25,Quality Power Electrical Equipments Ltd.
@@ -2217,10 +2294,13 @@ INE0SII01026,2026-09-22,1.0,Quality Power Electrical Equipments Ltd.
 INE0SK801018,2024-09-02,2.75,Delaplex Ltd.
 INE0SMA01017,2025-07-30,0.5,Slone Infosystems Ltd.
 INE0SMA01017,2026-09-21,0.6,Slone Infosystems Ltd.
+INE0SUH01015,2026-11-20,1.0,Envirotech Systems Ltd.
 INE0SVY01018,2026-09-22,0.5,Kataria Industries Ltd.
 INE0SWN01019,2025-09-16,0.5,Trust Fintech Ltd.
+INE0TD301017,2026-11-20,0.1,Shanmuga Hospital Ltd.
 INE0TGX01019,2025-08-07,1.25,Chembond Chemicals Ltd.
 INE0TGX01019,2026-07-24,1.25,Chembond Chemicals Ltd.
+INE0TI501017,2026-11-04,1.0,Praruh Technologies Ltd.
 INE0TO601017,2026-09-15,0.5,Yash Optics & Lens Ltd.
 INE0TO701015,2025-09-12,0.5,Mamata Machinery Ltd.
 INE0TO701015,2026-07-31,0.5,Mamata Machinery Ltd.
@@ -2229,6 +2309,7 @@ INE0TT901016,2025-05-02,5.0,Forbes Precision Tools And Machine Parts Ltd.
 INE0TT901016,2026-08-18,5.0,Forbes Precision Tools And Machine Parts Ltd.
 INE0TVT01024,2026-08-03,0.1,Ganesh Infraworld Ltd.
 INE0U2L01017,2026-08-07,0.5,Amwill Health Care Ltd.
+INE0U2L01017,2026-10-30,0.5,Amwill Health Care Ltd.
 INE0U2N01013,2026-09-23,1.0,Sunlite Recycling Industries Ltd.
 INE0U9101019,2026-09-22,1.0,Effwa Infra & Research Ltd.
 INE0UOS01011,2025-04-17,55.0,Sanofi Consumer Healthcare India Ltd.
@@ -2249,6 +2330,7 @@ INE0VN801010,2026-09-18,1.0,Rajesh Power Services Ltd.
 INE0VRH01015,2025-11-21,1.0,Virtual Galaxy Infotech Ltd.
 INE0W2G01015,2025-11-12,0.05,Sagility Ltd.
 INE0W2G01015,2026-08-07,0.1,Sagility Ltd.
+INE0W2G01015,2026-10-30,0.15,Sagility Ltd.
 INE0WXM01011,2025-11-19,1.0,CapitalNumbers Infotech Ltd.
 INE0WXM01011,2026-09-22,1.0,CapitalNumbers Infotech Ltd.
 INE0XAY01012,2025-06-06,0.5,Toss the Coin Ltd.
@@ -2261,6 +2343,7 @@ INE0Z8Z23013,2025-11-19,0.71,Capital Infra Trust
 INE0Z8Z23013,2026-02-10,1.54,Capital Infra Trust
 INE0Z8Z23013,2026-05-22,0.63,Capital Infra Trust
 INE0Z8Z23013,2026-07-24,0.64,Capital Infra Trust
+INE0Z8Z23013,2026-11-18,0.7,Capital Infra Trust
 INE0ZK601013,2026-09-22,0.5,CSM Technologies Ltd.
 INE100A01010,2023-07-14,25.0,Atul Ltd.
 INE100A01010,2024-07-12,20.0,Atul Ltd.
@@ -2287,10 +2370,12 @@ INE102D01028,2025-11-07,5.0,Godrej Consumer Products Ltd.
 INE102D01028,2026-01-30,5.0,Godrej Consumer Products Ltd.
 INE102D01028,2026-05-12,5.0,Godrej Consumer Products Ltd.
 INE102D01028,2026-08-13,5.0,Godrej Consumer Products Ltd.
+INE102D01028,2026-11-04,5.0,Godrej Consumer Products Ltd.
 INE102F01015,2023-09-22,1.0,SP Capital Financing Ltd.
 INE102F01015,2024-09-04,1.0,SP Capital Financing Ltd.
 INE102F01015,2025-09-23,0.5,SP Capital Financing Ltd.
 INE102F01015,2026-02-13,0.5,SP Capital Financing Ltd.
+INE102F01015,2026-11-13,0.75,SP Capital Financing Ltd.
 INE102I01027,2023-08-10,1.25,Allied Digital Services Ltd.
 INE102I01027,2024-08-02,1.5,Allied Digital Services Ltd.
 INE102I01027,2025-09-04,1.5,Allied Digital Services Ltd.
@@ -2298,6 +2383,7 @@ INE102I01027,2026-08-28,1.5,Allied Digital Services Ltd.
 INE103A01014,2024-02-02,1.0,Mangalore Refinery And Petrochemicals Ltd.
 INE103A01014,2024-08-09,2.0,Mangalore Refinery And Petrochemicals Ltd.
 INE103A01014,2026-03-11,4.0,Mangalore Refinery And Petrochemicals Ltd.
+INE103A01014,2026-10-21,3.0,Mangalore Refinery And Petrochemicals Ltd.
 INE103C01036,2023-06-16,1.2,SMC Global Securities Ltd.
 INE103C01036,2024-02-13,1.2,SMC Global Securities Ltd.
 INE103C01036,2024-06-07,1.2,SMC Global Securities Ltd.
@@ -2349,6 +2435,7 @@ INE109A01011,2025-09-04,6.59,Shipping Corporation Of India Ltd.
 INE109A01011,2025-11-19,3.0,Shipping Corporation Of India Ltd.
 INE109A01011,2026-02-17,3.5,Shipping Corporation Of India Ltd.
 INE109A01011,2026-09-04,1.0,Shipping Corporation Of India Ltd.
+INE109A01011,2026-11-16,4.0,Shipping Corporation Of India Ltd.
 INE10XK01019,2026-09-22,1.0,Prodocs Solutions Ltd.
 INE110B01017,2023-08-04,1.0,Mindteck (India) Ltd.
 INE110B01017,2024-08-02,1.0,Mindteck (India) Ltd.
@@ -2369,6 +2456,7 @@ INE111A01025,2025-11-20,2.6,Container Corporation Of India Ltd.
 INE111A01025,2026-02-09,3.4,Container Corporation Of India Ltd.
 INE111A01025,2026-08-04,1.6,Container Corporation Of India Ltd.
 INE111A01025,2026-09-21,1.0,Container Corporation Of India Ltd.
+INE111A01025,2026-11-11,1.9,Container Corporation Of India Ltd.
 INE111B01023,2023-09-20,2.0,63 Moons Technologies Ltd.
 INE111B01023,2024-09-20,2.0,63 Moons Technologies Ltd.
 INE111B01023,2025-09-17,1.2,63 Moons Technologies Ltd.
@@ -2384,6 +2472,7 @@ INE111Q01021,2024-11-12,1.65,PDS Ltd.
 INE111Q01021,2025-07-17,1.7,PDS Ltd.
 INE111Q01021,2025-10-31,1.65,PDS Ltd.
 INE111Q01021,2026-07-24,1.65,PDS Ltd.
+INE111Q01021,2026-11-11,2.2,PDS Ltd.
 INE112F01022,2023-09-14,0.75,Lambodhara Textiles Ltd.
 INE112F01022,2024-09-09,0.5,Lambodhara Textiles Ltd.
 INE112F01022,2025-09-15,0.5,Lambodhara Textiles Ltd.
@@ -2392,6 +2481,7 @@ INE112L01020,2023-02-23,8.0,Metropolis Healthcare Ltd.
 INE112L01020,2023-11-17,4.0,Metropolis Healthcare Ltd.
 INE112L01020,2025-11-11,4.0,Metropolis Healthcare Ltd.
 INE112L01020,2026-05-19,1.0,Metropolis Healthcare Ltd.
+INE112L01020,2026-11-09,1.0,Metropolis Healthcare Ltd.
 INE113A01013,2023-09-18,30.0,Gujarat Narmada Valley Fertilizers & Chemicals Ltd
 INE113A01013,2024-09-06,16.5,Gujarat Narmada Valley Fertilizers & Chemicals Ltd
 INE113A01013,2025-09-02,18.0,Gujarat Narmada Valley Fertilizers & Chemicals Ltd
@@ -2451,6 +2541,7 @@ INE119A01028,2023-02-22,2.5,Balrampur Chini Mills Ltd.
 INE119A01028,2023-11-20,3.0,Balrampur Chini Mills Ltd.
 INE119A01028,2024-11-25,3.0,Balrampur Chini Mills Ltd.
 INE119A01028,2025-11-17,3.5,Balrampur Chini Mills Ltd.
+INE119A01028,2026-11-11,4.0,Balrampur Chini Mills Ltd.
 INE120A01034,2023-02-10,1.5,Carborundum Universal Ltd.
 INE120A01034,2023-07-25,2.0,Carborundum Universal Ltd.
 INE120A01034,2024-02-12,1.5,Carborundum Universal Ltd.
@@ -2502,6 +2593,7 @@ INE124E01038,2025-11-11,0.36,Steelcast Ltd.
 INE124E01038,2026-02-06,0.45,Steelcast Ltd.
 INE124E01038,2026-07-24,0.54,Steelcast Ltd.
 INE124E01038,2026-08-07,0.45,Steelcast Ltd.
+INE124E01038,2026-11-20,0.45,Steelcast Ltd.
 INE124G01033,2023-07-07,1.25,Delta Corp Ltd.
 INE124G01033,2024-07-19,1.25,Delta Corp Ltd.
 INE124G01033,2025-08-08,1.25,Delta Corp Ltd.
@@ -2510,6 +2602,7 @@ INE124Y01028,2023-09-22,0.75,Pashupati Cotspin Ltd.
 INE124Y01028,2024-09-23,0.75,Pashupati Cotspin Ltd.
 INE124Y01028,2025-09-23,0.5,Pashupati Cotspin Ltd.
 INE124Y01028,2026-09-23,0.05,Pashupati Cotspin Ltd.
+INE124Y01028,2026-11-23,0.02,Pashupati Cotspin Ltd.
 INE125D01011,2023-09-18,0.5,ABC India Ltd.
 INE125D01011,2024-09-19,0.5,ABC India Ltd.
 INE125D01011,2025-09-12,0.5,ABC India Ltd.
@@ -2565,6 +2658,7 @@ INE129A01019,2025-02-07,6.5,GAIL (India) Ltd.
 INE129A01019,2025-08-04,1.0,GAIL (India) Ltd.
 INE129A01019,2026-02-05,5.0,GAIL (India) Ltd.
 INE129A01019,2026-09-02,0.5,GAIL (India) Ltd.
+INE129A01019,2026-12-22,5.0,GAIL (India) Ltd.
 INE131A01031,2023-09-22,11.45,Gujarat Mineral Development Corporation Ltd.
 INE131A01031,2024-09-20,9.55,Gujarat Mineral Development Corporation Ltd.
 INE131A01031,2025-09-18,10.1,Gujarat Mineral Development Corporation Ltd.
@@ -2599,6 +2693,14 @@ INE133A01011,2024-11-19,70.0,JSW Dulux Ltd.
 INE133A01011,2025-07-25,30.0,JSW Dulux Ltd.
 INE133A01011,2025-08-11,156.0,JSW Dulux Ltd.
 INE133A01011,2026-07-03,50.0,JSW Dulux Ltd.
+INE133A01029,2023-02-21,25.0,JSW Dulux Ltd.
+INE133A01029,2023-07-27,40.0,JSW Dulux Ltd.
+INE133A01029,2024-02-16,50.0,JSW Dulux Ltd.
+INE133A01029,2024-07-25,25.0,JSW Dulux Ltd.
+INE133A01029,2024-11-19,70.0,JSW Dulux Ltd.
+INE133A01029,2025-07-25,30.0,JSW Dulux Ltd.
+INE133A01029,2025-08-11,156.0,JSW Dulux Ltd.
+INE133A01029,2026-07-03,50.0,JSW Dulux Ltd.
 INE133E01013,2023-09-21,0.25,Tilaknagar Industries Ltd.
 INE133E01013,2024-09-20,0.5,Tilaknagar Industries Ltd.
 INE133E01013,2025-09-23,1.0,Tilaknagar Industries Ltd.
@@ -2625,12 +2727,14 @@ INE134E01011,2026-02-20,4.0,Power Finance Corporation Ltd.
 INE134E01011,2026-03-23,3.25,Power Finance Corporation Ltd.
 INE134E01011,2026-07-31,3.95,Power Finance Corporation Ltd.
 INE134E01011,2026-08-27,3.9,Power Finance Corporation Ltd.
+INE134E01011,2026-11-17,4.1,Power Finance Corporation Ltd.
 INE136B01020,2023-06-12,16.0,Cyient Ltd.
 INE136B01020,2023-11-01,12.0,Cyient Ltd.
 INE136B01020,2024-06-21,18.0,Cyient Ltd.
 INE136B01020,2024-11-06,12.0,Cyient Ltd.
 INE136B01020,2025-07-04,14.0,Cyient Ltd.
 INE136B01020,2025-10-24,16.0,Cyient Ltd.
+INE136B01020,2026-10-28,12.0,Cyient Ltd.
 INE136C01044,2025-11-14,1.0,HCP Plastene Bulkpack Ltd.
 INE136S01016,2023-08-25,3.0,Neogen Chemicals Ltd.
 INE136S01016,2024-09-19,2.0,Neogen Chemicals Ltd.
@@ -2660,6 +2764,7 @@ INE139A01034,2025-11-14,4.0,National Aluminium Company Ltd.
 INE139A01034,2026-02-06,4.5,National Aluminium Company Ltd.
 INE139A01034,2026-05-08,2.0,National Aluminium Company Ltd.
 INE139A01034,2026-08-24,1.0,National Aluminium Company Ltd.
+INE139A01034,2026-11-06,4.5,National Aluminium Company Ltd.
 INE139B01016,2023-09-22,2.0,UCAL Ltd.
 INE139J01019,2023-09-22,4.5,Ventura Guaranty Ltd.
 INE139J01019,2024-09-20,4.5,Ventura Guaranty Ltd.
@@ -2668,6 +2773,7 @@ INE139J01019,2026-09-11,4.5,Ventura Guaranty Ltd.
 INE140A01024,2023-06-16,31.0,Piramal Enterprises Ltd. - (Amalgamated)
 INE140A01024,2024-07-05,10.0,Piramal Enterprises Ltd. - (Amalgamated)
 INE140A01024,2025-06-13,11.0,Piramal Enterprises Ltd. - (Amalgamated)
+INE142A01012,2026-11-09,0.5,Oswal Agro Mills Ltd.
 INE142E01022,2024-07-22,2.0,Bemco Hydraulics Ltd.
 INE142E01022,2025-07-25,2.0,Bemco Hydraulics Ltd.
 INE142E01022,2026-08-06,0.1,Bemco Hydraulics Ltd.
@@ -2815,9 +2921,9 @@ INE160A01022,2023-06-23,0.65,Punjab National Bank
 INE160A01022,2024-06-21,1.5,Punjab National Bank
 INE160A01022,2025-06-20,2.9,Punjab National Bank
 INE160A01022,2026-06-12,3.0,Punjab National Bank
-INE160F01013,2023-02-10,0.25,PH Capital Ltd.
-INE160F01013,2024-02-09,0.25,PH Capital Ltd.
-INE160F01013,2025-04-04,0.25,PH Capital Ltd.
+INE160F01013,2023-02-10,0.25,AHB Capital Ltd.
+INE160F01013,2024-02-09,0.25,AHB Capital Ltd.
+INE160F01013,2025-04-04,0.25,AHB Capital Ltd.
 INE161A01038,2023-11-10,0.5,NIIT Ltd.
 INE161A01038,2024-09-05,0.75,NIIT Ltd.
 INE161A01038,2025-09-04,1.0,NIIT Ltd.
@@ -2934,6 +3040,7 @@ INE177A01018,2024-11-27,55.0,Ingersoll-Rand (India) Ltd.
 INE177A01018,2025-07-08,25.0,Ingersoll-Rand (India) Ltd.
 INE177A01018,2025-11-25,55.0,Ingersoll-Rand (India) Ltd.
 INE177A01018,2026-07-13,20.0,Ingersoll-Rand (India) Ltd.
+INE177A01018,2026-11-19,20.0,Ingersoll-Rand (India) Ltd.
 INE177C01022,2024-08-06,0.5,Batliboi Ltd.
 INE177C01022,2025-08-01,0.6,Batliboi Ltd.
 INE177C01022,2026-07-31,0.6,Batliboi Ltd.
@@ -2950,6 +3057,7 @@ INE178A01016,2024-07-19,55.0,Chennai Petroleum Corporation Ltd.
 INE178A01016,2025-08-01,5.0,Chennai Petroleum Corporation Ltd.
 INE178A01016,2026-04-02,8.0,Chennai Petroleum Corporation Ltd.
 INE178A01016,2026-08-07,54.0,Chennai Petroleum Corporation Ltd.
+INE178A01016,2026-10-30,25.0,Chennai Petroleum Corporation Ltd.
 INE178C01020,2026-07-10,2.0,Smartlink Holdings Ltd.
 INE179A01014,2023-02-08,80.0,Procter & Gamble Hygiene and Health Care Ltd.
 INE179A01014,2023-11-17,105.0,Procter & Gamble Hygiene and Health Care Ltd.
@@ -3012,6 +3120,7 @@ INE187D01029,2024-11-29,0.2,Talbros Automotive Components Ltd.
 INE187D01029,2025-09-12,0.5,Talbros Automotive Components Ltd.
 INE187D01029,2025-11-20,0.2,Talbros Automotive Components Ltd.
 INE187D01029,2026-09-11,0.55,Talbros Automotive Components Ltd.
+INE187D01029,2026-11-20,0.3,Talbros Automotive Components Ltd.
 INE188A01015,2023-09-22,1.0,The Fertilisers And Chemicals Travancore Ltd.
 INE188A01015,2024-09-20,0.97,The Fertilisers And Chemicals Travancore Ltd.
 INE188A01015,2025-09-19,0.39,The Fertilisers And Chemicals Travancore Ltd.
@@ -3034,6 +3143,7 @@ INE189I01024,2024-07-18,0.4,Nelcast Ltd.
 INE189I01024,2025-07-25,0.5,Nelcast Ltd.
 INE189I01024,2026-07-20,0.7,Nelcast Ltd.
 INE18UN01038,2026-09-18,0.75,Gaja Alternative Asset Management Ltd.
+INE18UN01038,2026-11-12,0.5,Gaja Alternative Asset Management Ltd.
 INE190H01024,2023-09-22,0.05,Sakuma Exports Ltd.
 INE190H01024,2024-07-16,0.05,Sakuma Exports Ltd.
 INE191201016,2026-09-25,0.25,LGT Global Hospitality Ltd.
@@ -3043,6 +3153,7 @@ INE191B01025,2025-07-18,5.0,Welspun Corp Ltd.
 INE191B01025,2026-06-30,5.0,Welspun Corp Ltd.
 INE191C01023,2025-08-06,1.0,East India Drums And Barrels Manufacturing Ltd.
 INE191C01023,2025-11-18,0.5,East India Drums And Barrels Manufacturing Ltd.
+INE191C01023,2026-11-19,1.0,East India Drums And Barrels Manufacturing Ltd.
 INE192A01025,2023-05-19,8.45,Tata Consumer Products Ltd.
 INE192A01025,2024-05-24,7.75,Tata Consumer Products Ltd.
 INE192A01025,2025-05-29,8.25,Tata Consumer Products Ltd.
@@ -3070,6 +3181,7 @@ INE195A01028,2024-10-30,10.0,Supreme Industries Ltd.
 INE195A01028,2025-06-20,24.0,Supreme Industries Ltd.
 INE195A01028,2025-11-03,11.0,Supreme Industries Ltd.
 INE195A01028,2026-06-25,25.0,Supreme Industries Ltd.
+INE195A01028,2026-10-30,12.0,Supreme Industries Ltd.
 INE195E01020,2024-09-09,0.02,DhanSafal Finserve Ltd.
 INE195I01013,2023-09-04,2.0,Abirami Financial Services (India) Ltd.
 INE195I01013,2024-08-16,2.5,Abirami Financial Services (India) Ltd.
@@ -3136,11 +3248,13 @@ INE1JAR25012,2025-11-13,0.03,Knowledge Realty Trust
 INE1JAR25012,2026-02-10,1.081,Knowledge Realty Trust
 INE1JAR25012,2026-05-15,0.981,Knowledge Realty Trust
 INE1JAR25012,2026-07-31,0.92,Knowledge Realty Trust
+INE1JAR25012,2026-11-06,0.919,Knowledge Realty Trust
 INE1NPP01017,2026-01-30,4.0,Siemens Energy India Ltd.
 INE1SY401010,2026-07-03,2.0,Raymond Realty Ltd.
 INE1TAE01010,2026-06-12,4.0,Tata Motors Ltd.
 INE1UA823019,2026-05-22,2.0828,Anantam Highways Trust
 INE1UA823019,2026-08-14,0.0028,Anantam Highways Trust
+INE1UA823019,2026-10-27,0.3494,Anantam Highways Trust
 INE200A01026,2024-08-28,2.0,GE Vernova T&D India Ltd.
 INE200A01026,2025-08-22,5.0,GE Vernova T&D India Ltd.
 INE200A01026,2026-08-21,10.0,GE Vernova T&D India Ltd.
@@ -3154,6 +3268,7 @@ INE200M01039,2025-08-01,0.5,Varun Beverages Ltd.
 INE200M01039,2026-04-08,0.5,Varun Beverages Ltd.
 INE200M01039,2026-04-30,0.5,Varun Beverages Ltd.
 INE200M01039,2026-07-31,0.5,Varun Beverages Ltd.
+INE200M01039,2026-11-05,0.5,Varun Beverages Ltd.
 INE201A01024,2023-09-15,0.75,Manali Petrochemicals Ltd.
 INE201A01024,2024-09-10,0.75,Manali Petrochemicals Ltd.
 INE201A01024,2025-09-08,0.5,Manali Petrochemicals Ltd.
@@ -3201,10 +3316,12 @@ INE203G01027,2026-10-01,1.5,Indraprastha Gas Ltd.
 INE203N01015,2025-05-29,0.2,Shyamkamal Investments Ltd.
 INE203N01015,2025-11-26,0.1,Shyamkamal Investments Ltd.
 INE203Q01026,2026-09-25,0.05,Noble Polymers Ltd.
+INE203Q01034,2026-09-25,0.05,Noble Polymers Ltd.
 INE204A01010,2023-08-17,10.0,IG Petrochemicals Ltd.
 INE204A01010,2024-08-29,7.5,IG Petrochemicals Ltd.
 INE204A01010,2025-07-31,10.0,IG Petrochemicals Ltd.
 INE204A01010,2026-07-30,5.0,IG Petrochemicals Ltd.
+INE204A01010,2026-11-13,10.0,IG Petrochemicals Ltd.
 INE204C01024,2023-08-25,10.0,Shri Dinesh Mills Ltd.
 INE204C01024,2024-08-02,30.0,Shri Dinesh Mills Ltd.
 INE204C01024,2025-08-11,2.0,Shri Dinesh Mills Ltd.
@@ -3232,6 +3349,7 @@ INE205B01031,2024-10-28,0.5,Elecon Engineering Company Ltd.
 INE205B01031,2025-06-13,1.5,Elecon Engineering Company Ltd.
 INE205B01031,2025-10-16,0.5,Elecon Engineering Company Ltd.
 INE205B01031,2026-06-12,1.5,Elecon Engineering Company Ltd.
+INE205B01031,2026-10-21,0.5,Elecon Engineering Company Ltd.
 INE205C01021,2023-09-21,3.0,Poly Medicure Ltd.
 INE205C01021,2024-09-19,3.0,Poly Medicure Ltd.
 INE205C01021,2025-09-18,3.5,Poly Medicure Ltd.
@@ -3249,6 +3367,7 @@ INE208A01029,2024-11-19,2.0,Ashok Leyland Ltd.
 INE208A01029,2025-05-22,4.25,Ashok Leyland Ltd.
 INE208A01029,2025-11-18,1.0,Ashok Leyland Ltd.
 INE208A01029,2026-06-03,2.5,Ashok Leyland Ltd.
+INE208A01029,2026-11-20,1.0,Ashok Leyland Ltd.
 INE208C01025,2023-06-30,1.25,Aegis Logistics Ltd.
 INE208C01025,2023-08-03,2.5,Aegis Logistics Ltd.
 INE208C01025,2024-02-23,2.0,Aegis Logistics Ltd.
@@ -3283,6 +3402,9 @@ INE212H01026,2026-09-04,16.0,AIA Engineering Ltd.
 INE212I01016,2023-09-15,3.0,S.P. Apparels Ltd.
 INE212I01016,2025-08-25,2.0,S.P. Apparels Ltd.
 INE212I01016,2026-09-04,3.0,S.P. Apparels Ltd.
+INE212I01024,2023-09-15,3.0,S.P. Apparels Ltd.
+INE212I01024,2025-08-25,2.0,S.P. Apparels Ltd.
+INE212I01024,2026-09-04,3.0,S.P. Apparels Ltd.
 INE213A01029,2023-02-24,4.0,Oil & Natural Gas Corporation Ltd.
 INE213A01029,2023-08-18,0.5,Oil & Natural Gas Corporation Ltd.
 INE213A01029,2023-11-21,5.75,Oil & Natural Gas Corporation Ltd.
@@ -3294,6 +3416,7 @@ INE213A01029,2025-09-04,1.25,Oil & Natural Gas Corporation Ltd.
 INE213A01029,2025-11-14,6.0,Oil & Natural Gas Corporation Ltd.
 INE213A01029,2026-02-18,6.25,Oil & Natural Gas Corporation Ltd.
 INE213A01029,2026-09-04,1.0,Oil & Natural Gas Corporation Ltd.
+INE213A01029,2026-11-12,8.0,Oil & Natural Gas Corporation Ltd.
 INE213B01019,2025-05-21,1.0,Odyssey Technologies Ltd.
 INE213B01019,2026-05-06,1.0,Odyssey Technologies Ltd.
 INE213C01025,2023-02-24,8.0,Banco Products (India) Ltd.
@@ -3320,6 +3443,7 @@ INE214T01019,2024-10-25,20.0,LTM Ltd.
 INE214T01019,2025-05-23,45.0,LTM Ltd.
 INE214T01019,2025-10-24,22.0,LTM Ltd.
 INE214T01019,2026-05-25,53.0,LTM Ltd.
+INE214T01019,2026-10-23,25.0,LTM Ltd.
 INE215F01023,2023-09-22,1.0,The Western Indian Plywoods Ltd.
 INE215F01023,2024-09-17,1.2,The Western Indian Plywoods Ltd.
 INE215F01023,2025-09-18,1.2,The Western Indian Plywoods Ltd.
@@ -3341,6 +3465,7 @@ INE217B01036,2024-11-04,5.0,Kajaria Ceramics Ltd.
 INE217B01036,2025-09-12,4.0,Kajaria Ceramics Ltd.
 INE217B01036,2025-10-24,8.0,Kajaria Ceramics Ltd.
 INE217B01036,2026-09-21,6.0,Kajaria Ceramics Ltd.
+INE217B01036,2026-10-29,12.0,Kajaria Ceramics Ltd.
 INE218C01016,2023-09-22,0.5,Ausom Enterprise Ltd.
 INE218C01016,2024-09-20,1.0,Ausom Enterprise Ltd.
 INE218C01016,2025-09-19,1.0,Ausom Enterprise Ltd.
@@ -3394,6 +3519,7 @@ INE221B01012,2024-11-29,2.0,Dynamatic Technologies Ltd.
 INE221B01012,2026-02-13,5.0,Dynamatic Technologies Ltd.
 INE221B01012,2026-08-14,3.0,Dynamatic Technologies Ltd.
 INE221B01012,2026-08-28,5.0,Dynamatic Technologies Ltd.
+INE221B01012,2026-11-13,2.0,Dynamatic Technologies Ltd.
 INE221J01015,2023-02-07,3.0,Sharda Cropchem Ltd.
 INE221J01015,2023-08-01,3.0,Sharda Cropchem Ltd.
 INE221J01015,2024-08-02,3.0,Sharda Cropchem Ltd.
@@ -3428,6 +3554,7 @@ INE225D01027,2025-11-12,1.0,Symphony Ltd.
 INE225D01027,2026-02-03,2.0,Symphony Ltd.
 INE225D01027,2026-07-17,5.0,Symphony Ltd.
 INE225D01027,2026-08-11,1.0,Symphony Ltd.
+INE225D01027,2026-11-04,2.0,Symphony Ltd.
 INE226A01021,2023-06-09,4.25,Voltas Ltd.
 INE226A01021,2024-06-25,5.5,Voltas Ltd.
 INE226A01021,2025-06-20,7.0,Voltas Ltd.
@@ -3479,6 +3606,7 @@ INE231F01020,2024-11-05,12.0,Sasken Technologies Ltd.
 INE231F01020,2025-07-18,13.0,Sasken Technologies Ltd.
 INE231F01020,2025-11-13,12.0,Sasken Technologies Ltd.
 INE231F01020,2026-07-24,13.0,Sasken Technologies Ltd.
+INE231F01020,2026-11-03,12.0,Sasken Technologies Ltd.
 INE231G01010,2026-08-31,0.5,Orbit Exports Ltd.
 INE232A01011,2023-06-21,2.5,Shree Digvijay Cement Company Ltd.
 INE232A01011,2024-07-19,3.0,Shree Digvijay Cement Company Ltd.
@@ -3492,9 +3620,9 @@ INE233B01017,2023-07-19,30.0,Blue Dart Express Ltd.
 INE233B01017,2024-07-12,25.0,Blue Dart Express Ltd.
 INE233B01017,2025-08-06,25.0,Blue Dart Express Ltd.
 INE233B01017,2026-09-15,25.0,Blue Dart Express Ltd.
-INE234A01025,2023-07-20,47.5,Novartis India Ltd.
-INE234A01025,2024-07-23,25.0,Novartis India Ltd.
-INE234A01025,2025-07-23,25.0,Novartis India Ltd.
+INE234A01025,2023-07-20,47.5,Evonile Pharma Ltd.
+INE234A01025,2024-07-23,25.0,Evonile Pharma Ltd.
+INE234A01025,2025-07-23,25.0,Evonile Pharma Ltd.
 INE235A01022,2023-09-22,7.0,Finolex Cables Ltd.
 INE235A01022,2024-09-17,8.0,Finolex Cables Ltd.
 INE235A01022,2025-09-04,8.0,Finolex Cables Ltd.
@@ -3584,6 +3712,8 @@ INE249Z01020,2025-09-19,2.71,Mazagon Dock Shipbuilders Ltd.
 INE249Z01020,2025-11-04,6.0,Mazagon Dock Shipbuilders Ltd.
 INE249Z01020,2026-02-13,7.5,Mazagon Dock Shipbuilders Ltd.
 INE249Z01020,2026-08-20,4.62,Mazagon Dock Shipbuilders Ltd.
+INE249Z01020,2026-11-03,5.0,Mazagon Dock Shipbuilders Ltd.
+INE24OJ01029,2026-06-24,5.0,Shankara Buildpro Ltd.
 INE250A01039,2023-08-04,11.0,Kirloskar Industries Ltd.
 INE250A01039,2024-09-17,13.0,Kirloskar Industries Ltd.
 INE250A01039,2025-08-06,13.0,Kirloskar Industries Ltd.
@@ -3671,12 +3801,14 @@ INE259A01022,2024-11-04,24.0,Colgate-Palmolive (India) Ltd.
 INE259A01022,2025-05-28,27.0,Colgate-Palmolive (India) Ltd.
 INE259A01022,2025-11-03,24.0,Colgate-Palmolive (India) Ltd.
 INE259A01022,2026-06-01,24.0,Colgate-Palmolive (India) Ltd.
+INE259A01022,2026-11-02,24.0,Colgate-Palmolive (India) Ltd.
 INE260B01028,2023-08-11,44.0,Godfrey Phillips India Ltd.
 INE260B01028,2024-08-23,56.0,Godfrey Phillips India Ltd.
 INE260B01028,2024-11-29,35.0,Godfrey Phillips India Ltd.
 INE260B01028,2025-08-22,60.0,Godfrey Phillips India Ltd.
 INE260B01028,2025-11-10,17.0,Godfrey Phillips India Ltd.
 INE260B01028,2026-08-11,33.0,Godfrey Phillips India Ltd.
+INE260B01028,2026-11-12,10.0,Godfrey Phillips India Ltd.
 INE260D01016,2023-09-21,0.4,Olectra Greentech Ltd.
 INE260D01016,2024-09-19,0.4,Olectra Greentech Ltd.
 INE260D01016,2025-09-19,0.4,Olectra Greentech Ltd.
@@ -3753,6 +3885,7 @@ INE269A01021,2025-11-21,1.25,Sonata Software Ltd.
 INE269A01021,2026-02-13,1.25,Sonata Software Ltd.
 INE269A01021,2026-07-17,4.15,Sonata Software Ltd.
 INE269A01021,2026-08-14,1.25,Sonata Software Ltd.
+INE269A01021,2026-11-11,1.25,Sonata Software Ltd.
 INE269B01029,2023-07-24,98.5,LMW Ltd.
 INE269B01029,2024-07-24,75.0,LMW Ltd.
 INE269B01029,2025-07-10,30.0,LMW Ltd.
@@ -3761,6 +3894,7 @@ INE270B01035,2024-08-09,1.0,Mafatlal Industries Ltd.
 INE270B01035,2025-07-25,1.0,Mafatlal Industries Ltd.
 INE270B01035,2025-11-14,1.25,Mafatlal Industries Ltd.
 INE270B01035,2026-07-31,1.25,Mafatlal Industries Ltd.
+INE270B01035,2026-11-13,1.0,Mafatlal Industries Ltd.
 INE270I01022,2023-08-04,0.4,Vishnu Chemicals Ltd.
 INE270I01022,2024-09-20,0.3,Vishnu Chemicals Ltd.
 INE270I01022,2025-08-08,0.3,Vishnu Chemicals Ltd.
@@ -3797,6 +3931,7 @@ INE274J01014,2025-09-04,1.5,Oil India Ltd.
 INE274J01014,2025-11-21,3.5,Oil India Ltd.
 INE274J01014,2026-02-18,7.0,Oil India Ltd.
 INE274J01014,2026-09-04,1.0,Oil India Ltd.
+INE274J01014,2026-11-20,7.0,Oil India Ltd.
 INE274M01026,2024-08-16,0.1,Comfort Fincap Ltd.
 INE274M01026,2025-09-04,0.1,Comfort Fincap Ltd.
 INE274M01026,2026-09-11,0.1,Comfort Fincap Ltd.
@@ -3887,6 +4022,7 @@ INE284A01012,2025-08-07,42.0,Esab India Ltd.
 INE284A01012,2025-11-14,25.0,Esab India Ltd.
 INE284A01012,2026-02-13,25.0,Esab India Ltd.
 INE284A01012,2026-07-23,25.0,Esab India Ltd.
+INE284A01012,2026-11-09,20.0,Esab India Ltd.
 INE284B01028,2023-09-22,1.0,TGV SRACC Ltd.
 INE284B01028,2024-09-20,1.0,TGV SRACC Ltd.
 INE284B01028,2025-09-19,1.0,TGV SRACC Ltd.
@@ -3917,14 +4053,14 @@ INE287B01021,2023-08-22,1.0,Subros Ltd.
 INE287B01021,2024-09-11,1.8,Subros Ltd.
 INE287B01021,2025-09-11,2.6,Subros Ltd.
 INE287B01021,2026-09-11,3.0,Subros Ltd.
-INE288A01013,2023-06-30,60.0,Maharashtra Scooters Ltd.
-INE288A01013,2023-09-28,110.0,Maharashtra Scooters Ltd.
-INE288A01013,2024-06-28,60.0,Maharashtra Scooters Ltd.
-INE288A01013,2024-09-25,110.0,Maharashtra Scooters Ltd.
-INE288A01013,2025-06-27,60.0,Maharashtra Scooters Ltd.
-INE288A01013,2025-09-22,160.0,Maharashtra Scooters Ltd.
-INE288A01013,2026-06-30,60.0,Maharashtra Scooters Ltd.
-INE288A01013,2026-09-21,160.0,Maharashtra Scooters Ltd.
+INE288A01013,2023-06-30,60.0,Bajaj Nivesh Ltd.
+INE288A01013,2023-09-28,110.0,Bajaj Nivesh Ltd.
+INE288A01013,2024-06-28,60.0,Bajaj Nivesh Ltd.
+INE288A01013,2024-09-25,110.0,Bajaj Nivesh Ltd.
+INE288A01013,2025-06-27,60.0,Bajaj Nivesh Ltd.
+INE288A01013,2025-09-22,160.0,Bajaj Nivesh Ltd.
+INE288A01013,2026-06-30,60.0,Bajaj Nivesh Ltd.
+INE288A01013,2026-09-21,160.0,Bajaj Nivesh Ltd.
 INE288B01029,2023-07-27,7.5,Deepak Nitrite Ltd.
 INE288B01029,2024-07-29,7.5,Deepak Nitrite Ltd.
 INE288B01029,2025-08-04,7.5,Deepak Nitrite Ltd.
@@ -4022,6 +4158,7 @@ INE298J01013,2024-11-06,8.0,Nippon Life India Asset Management Ltd.
 INE298J01013,2025-07-04,10.0,Nippon Life India Asset Management Ltd.
 INE298J01013,2025-11-06,9.0,Nippon Life India Asset Management Ltd.
 INE298J01013,2026-06-25,12.5,Nippon Life India Asset Management Ltd.
+INE298J01013,2026-10-28,9.5,Nippon Life India Asset Management Ltd.
 INE298W01016,2023-09-05,2.0,Chemcrux Enterprises Ltd.
 INE298W01016,2024-09-06,1.0,Chemcrux Enterprises Ltd.
 INE298W01016,2025-09-17,1.0,Chemcrux Enterprises Ltd.
@@ -4039,6 +4176,8 @@ INE2FMX01012,2026-09-09,0.1,Aastha Spintex Ltd.
 INE2J8701016,2026-07-03,10.0,SKF India (Industrial) Ltd.
 INE2J8701016,2026-08-17,20.0,SKF India (Industrial) Ltd.
 INE2OVN25015,2026-08-14,0.1252,Bagmane Prime Office REIT
+INE2OVN25015,2026-11-05,1.22,Bagmane Prime Office REIT
+INE2Q7823014,2026-11-12,0.6943,Citius Transnet Investment Trust
 INE300A01016,2026-07-22,2.0,Goodricke Group Ltd.
 INE301A01014,2023-06-23,3.0,Raymond Ltd.
 INE301A01014,2024-06-13,10.0,Raymond Ltd.
@@ -4091,7 +4230,7 @@ INE308A01027,2023-09-08,1.5,Nahar Poly Films Ltd.
 INE308A01027,2024-09-06,1.0,Nahar Poly Films Ltd.
 INE308A01027,2025-09-04,1.0,Nahar Poly Films Ltd.
 INE308A01027,2026-09-04,1.5,Nahar Poly Films Ltd.
-INE309D01011,2026-09-21,1.0,Sugal & Damani Share Brokers Ltd.
+INE309D01011,2026-09-21,1.0,Sugal Earthen Spaces Ventures Ltd.
 INE309M01020,2023-09-11,0.5,Premier Polyfilm Ltd.
 INE309M01020,2024-09-09,0.75,Premier Polyfilm Ltd.
 INE309M01020,2025-09-17,0.15,Premier Polyfilm Ltd.
@@ -4104,12 +4243,17 @@ INE310C01029,2023-09-22,2.0,Hindustan Composites Ltd.
 INE310C01029,2024-09-20,2.0,Hindustan Composites Ltd.
 INE310C01029,2025-09-18,2.0,Hindustan Composites Ltd.
 INE310C01029,2026-09-22,2.0,Hindustan Composites Ltd.
+INE310C01029,2026-10-16,21.0,Hindustan Composites Ltd.
 INE311M01018,2024-10-09,0.2,Shraddha Prime Projects Ltd.
 INE311M01018,2025-09-24,0.2,Shraddha Prime Projects Ltd.
+INE312B01027,2026-10-30,0.05,SJ Corporation Ltd.
 INE312C01025,2026-09-23,0.1,Syncom Formulations (India) Ltd.
 INE312M01024,2024-10-17,0.05,JOJO Ltd.
 INE312M01024,2025-09-22,0.05,JOJO Ltd.
 INE312M01024,2026-09-22,0.025,JOJO Ltd.
+INE312M01032,2024-10-17,0.05,JOJO Ltd.
+INE312M01032,2025-09-22,0.05,JOJO Ltd.
+INE312M01032,2026-09-22,0.025,JOJO Ltd.
 INE313G01016,2024-09-20,1.5,Dhoot Industrial Finance Ltd.
 INE313G01016,2025-09-18,1.5,Dhoot Industrial Finance Ltd.
 INE313G01016,2026-09-03,1.5,Dhoot Industrial Finance Ltd.
@@ -4135,6 +4279,7 @@ INE316G01019,2025-11-21,0.8,Panchsheel Organics Ltd.
 INE316G01019,2026-02-20,0.8,Panchsheel Organics Ltd.
 INE316G01019,2026-06-12,0.8,Panchsheel Organics Ltd.
 INE316G01019,2026-08-21,0.8,Panchsheel Organics Ltd.
+INE316G01019,2026-11-19,0.8,Panchsheel Organics Ltd.
 INE317F01035,2023-07-28,4.5,Nesco Ltd.
 INE317F01035,2024-07-26,6.0,Nesco Ltd.
 INE317F01035,2025-07-23,6.5,Nesco Ltd.
@@ -4180,6 +4325,7 @@ INE320J01015,2025-11-14,2.0,Rites Ltd.
 INE320J01015,2026-02-10,1.9,Rites Ltd.
 INE320J01015,2026-08-10,1.4,Rites Ltd.
 INE320J01015,2026-09-18,2.75,Rites Ltd.
+INE320J01015,2026-11-11,1.9,Rites Ltd.
 INE320L01011,2023-09-14,2.5,Dhunseri Investments Ltd.
 INE320L01011,2024-08-14,2.5,Dhunseri Investments Ltd.
 INE320L01011,2025-08-07,3.0,Dhunseri Investments Ltd.
@@ -4252,7 +4398,7 @@ INE331A01037,2024-08-09,2.5,The Ramco Cements Ltd.
 INE331A01037,2025-08-06,2.0,The Ramco Cements Ltd.
 INE331A01037,2026-08-13,2.5,The Ramco Cements Ltd.
 INE332A01027,2023-08-10,0.4,Thomas Cook (India) Ltd.
-INE332A01027,2024-08-16,0.6,Thomas Cook (India) Ltd.
+INE332A01027,2024-08-16,0.6000000000000001,Thomas Cook (India) Ltd.
 INE332A01027,2025-08-21,0.45,Thomas Cook (India) Ltd.
 INE332A01027,2026-08-27,0.5,Thomas Cook (India) Ltd.
 INE332H01014,2026-09-16,10.0,Indo Tech Transformers Ltd.
@@ -4338,6 +4484,7 @@ INE341Z01025,2025-11-21,0.01,Bhatia Communications & Retail (India) Ltd.
 INE341Z01025,2026-02-20,0.01,Bhatia Communications & Retail (India) Ltd.
 INE341Z01025,2026-07-17,0.01,Bhatia Communications & Retail (India) Ltd.
 INE341Z01025,2026-08-21,0.01,Bhatia Communications & Retail (India) Ltd.
+INE341Z01025,2026-11-13,0.01,Bhatia Communications & Retail (India) Ltd.
 INE342D01012,2023-09-18,5.0,India Gelatine & Chemicals Ltd.
 INE342D01012,2024-03-15,10.0,India Gelatine & Chemicals Ltd.
 INE342D01012,2024-09-19,1.0,India Gelatine & Chemicals Ltd.
@@ -4377,6 +4524,7 @@ INE345H01024,2024-09-20,0.1,Capital India Finance Ltd.
 INE345H01024,2025-09-19,0.02,Capital India Finance Ltd.
 INE346A01027,2026-01-21,14.85,ICICI Prudential Asset Management Company Ltd.
 INE346A01027,2026-06-12,12.4,ICICI Prudential Asset Management Company Ltd.
+INE346A01027,2026-10-21,30.0,ICICI Prudential Asset Management Company Ltd.
 INE346W01013,2023-09-22,2.5,Apex Frozen Foods Ltd.
 INE346W01013,2024-09-20,2.0,Apex Frozen Foods Ltd.
 INE346W01013,2025-09-19,2.0,Apex Frozen Foods Ltd.
@@ -4392,6 +4540,7 @@ INE347G01014,2024-11-08,7.0,Petronet LNG Ltd.
 INE347G01014,2025-07-04,3.0,Petronet LNG Ltd.
 INE347G01014,2025-11-14,7.0,Petronet LNG Ltd.
 INE347G01014,2026-06-12,3.0,Petronet LNG Ltd.
+INE347G01014,2026-11-06,7.0,Petronet LNG Ltd.
 INE347W01011,2023-07-13,7.0,Magadh Sugar & Energy Ltd.
 INE347W01011,2024-07-25,15.0,Magadh Sugar & Energy Ltd.
 INE347W01011,2025-07-18,12.5,Magadh Sugar & Energy Ltd.
@@ -4417,6 +4566,7 @@ INE349A01021,2025-09-04,4.3,NRB Bearings Ltd.
 INE349A01021,2025-10-31,2.5,NRB Bearings Ltd.
 INE349A01021,2026-02-13,3.2,NRB Bearings Ltd.
 INE349A01021,2026-05-13,2.25,NRB Bearings Ltd.
+INE349A01021,2026-11-11,2.5,NRB Bearings Ltd.
 INE349W01017,2023-07-12,10.0,Avadh Sugar & Energy Ltd.
 INE349W01017,2024-07-24,10.0,Avadh Sugar & Energy Ltd.
 INE349W01017,2025-07-16,10.0,Avadh Sugar & Energy Ltd.
@@ -4447,6 +4597,7 @@ INE355A01028,2024-08-05,3.0,Somany Ceramics Ltd.
 INE355A01028,2025-09-11,3.0,Somany Ceramics Ltd.
 INE355A01028,2026-05-08,4.0,Somany Ceramics Ltd.
 INE355A01028,2026-08-05,2.0,Somany Ceramics Ltd.
+INE355A01028,2026-11-13,6.0,Somany Ceramics Ltd.
 INE356A01018,2023-07-05,50.0,Mphasis Ltd.
 INE356A01018,2024-07-10,55.0,Mphasis Ltd.
 INE356A01018,2025-07-09,57.0,Mphasis Ltd.
@@ -4546,6 +4697,7 @@ INE372C01037,2025-07-25,0.5,Precision Wires India Ltd.
 INE372C01037,2025-11-18,0.35,Precision Wires India Ltd.
 INE372C01037,2026-02-18,0.35,Precision Wires India Ltd.
 INE372C01037,2026-07-31,0.55,Precision Wires India Ltd.
+INE372C01037,2026-11-13,0.35,Precision Wires India Ltd.
 INE372D01019,2023-09-08,1.0,Gujarat Craft Industries Ltd.
 INE372D01019,2024-09-17,1.0,Gujarat Craft Industries Ltd.
 INE372D01019,2025-09-22,1.0,Gujarat Craft Industries Ltd.
@@ -4554,6 +4706,7 @@ INE372E01025,2024-02-29,0.05,Birla Precision Technologies Ltd.
 INE372E01025,2024-08-30,0.05,Birla Precision Technologies Ltd.
 INE372E01025,2025-09-12,0.05,Birla Precision Technologies Ltd.
 INE372E01025,2026-09-03,0.05,Birla Precision Technologies Ltd.
+INE372M01010,2026-11-18,1.0,ARCL Organics Ltd.
 INE373A01013,2023-07-21,8.0,BASF India Ltd.
 INE373A01013,2024-07-26,15.0,BASF India Ltd.
 INE373A01013,2025-07-30,20.0,BASF India Ltd.
@@ -4630,6 +4783,7 @@ INE386D01027,2025-02-20,1.2,Shivalik Bimetal Controls Ltd.
 INE386D01027,2025-09-08,1.5,Shivalik Bimetal Controls Ltd.
 INE386D01027,2026-02-13,2.0,Shivalik Bimetal Controls Ltd.
 INE386D01027,2026-08-25,2.0,Shivalik Bimetal Controls Ltd.
+INE386D01027,2026-11-13,2.0,Shivalik Bimetal Controls Ltd.
 INE387A01021,2023-05-16,3.06,Sundram Fasteners Ltd.
 INE387A01021,2023-11-16,2.68,Sundram Fasteners Ltd.
 INE387A01021,2024-06-03,4.17,Sundram Fasteners Ltd.
@@ -4637,6 +4791,7 @@ INE387A01021,2024-11-18,3.0,Sundram Fasteners Ltd.
 INE387A01021,2025-05-07,4.2,Sundram Fasteners Ltd.
 INE387A01021,2025-11-04,3.75,Sundram Fasteners Ltd.
 INE387A01021,2026-05-08,4.25,Sundram Fasteners Ltd.
+INE387A01021,2026-11-06,4.05,Sundram Fasteners Ltd.
 INE389C01015,2023-09-04,3.0,Mallcom (India) Ltd
 INE389C01015,2024-09-12,3.0,Mallcom (India) Ltd
 INE389C01015,2025-08-22,3.0,Mallcom (India) Ltd
@@ -4657,6 +4812,7 @@ INE390G01014,2025-07-31,1.0,GPT Infraprojects Ltd.
 INE390G01014,2025-08-11,1.0,GPT Infraprojects Ltd.
 INE390G01014,2026-02-03,0.75,GPT Infraprojects Ltd.
 INE390G01014,2026-05-26,1.0,GPT Infraprojects Ltd.
+INE390G01014,2026-11-11,1.0,GPT Infraprojects Ltd.
 INE390H01020,2023-08-14,1.5,Kamdhenu Ltd.
 INE390H01020,2024-07-31,2.0,Kamdhenu Ltd.
 INE390H01020,2025-09-18,0.25,Kamdhenu Ltd.
@@ -4694,6 +4850,7 @@ INE395H01011,2025-12-11,1.0,Steel City Securities Ltd.
 INE395H01011,2026-03-06,1.0,Steel City Securities Ltd.
 INE395H01011,2026-06-16,1.0,Steel City Securities Ltd.
 INE395H01011,2026-09-11,1.0,Steel City Securities Ltd.
+INE395H01011,2026-12-09,1.0,Steel City Securities Ltd.
 INE397D01024,2023-08-11,4.0,Bharti Airtel Ltd.
 INE397D01024,2024-08-07,8.0,Bharti Airtel Ltd.
 INE397D01024,2025-07-18,16.0,Bharti Airtel Ltd.
@@ -4723,6 +4880,7 @@ INE399G01023,2024-05-10,1.0,Ramkrishna Forgings Ltd.
 INE399G01023,2024-10-31,1.0,Ramkrishna Forgings Ltd.
 INE399G01023,2025-06-06,1.0,Ramkrishna Forgings Ltd.
 INE399G01023,2026-05-08,1.0,Ramkrishna Forgings Ltd.
+INE399G01023,2026-11-06,2.0,Ramkrishna Forgings Ltd.
 INE399L01023,2023-07-07,0.25,Adani Total Gas Ltd.
 INE399L01023,2024-06-14,0.25,Adani Total Gas Ltd.
 INE399L01023,2025-06-13,0.25,Adani Total Gas Ltd.
@@ -4732,8 +4890,10 @@ INE401H01017,2024-02-02,2.0,Kewal Kiran Clothing Ltd.
 INE401H01017,2025-05-16,2.0,Kewal Kiran Clothing Ltd.
 INE401H01017,2026-02-16,2.0,Kewal Kiran Clothing Ltd.
 INE401H01017,2026-05-14,2.0,Kewal Kiran Clothing Ltd.
+INE401H01017,2026-11-06,2.0,Kewal Kiran Clothing Ltd.
 INE402Y01028,2023-08-07,0.2,Shreeji Translogistics Ltd.
 INE402Y01028,2024-09-23,0.1,Shreeji Translogistics Ltd.
+INE402Y01028,2026-11-06,0.05,Shreeji Translogistics Ltd.
 INE403C01014,2023-08-23,3.0,International Combustion (India) Ltd.
 INE403C01014,2024-08-28,5.0,International Combustion (India) Ltd.
 INE403C01014,2025-09-03,4.0,International Combustion (India) Ltd.
@@ -4767,6 +4927,7 @@ INE406A01037,2023-02-17,3.0,Aurobindo Pharma Ltd.
 INE406A01037,2023-11-20,3.0,Aurobindo Pharma Ltd.
 INE406A01037,2024-02-20,1.5,Aurobindo Pharma Ltd.
 INE406A01037,2025-08-08,4.0,Aurobindo Pharma Ltd.
+INE406A01037,2026-11-11,7.0,Aurobindo Pharma Ltd.
 INE406F01010,2023-08-22,2.0,Vasundhara Rasayans Ltd.
 INE406F01010,2024-09-23,2.0,Vasundhara Rasayans Ltd.
 INE406F01010,2025-09-19,2.0,Vasundhara Rasayans Ltd.
@@ -4850,6 +5011,7 @@ INE415A01038,2024-09-11,6.0,AGI Greenpac Ltd.
 INE415A01038,2025-08-22,7.0,AGI Greenpac Ltd.
 INE415A01038,2026-09-15,7.0,AGI Greenpac Ltd.
 INE415B01044,2025-12-03,0.05,Marsons Ltd.
+INE415B01044,2026-11-20,0.05,Marsons Ltd.
 INE415D01024,2023-07-11,1.4,Bharat Seats Ltd.
 INE415D01024,2024-07-11,1.6,Bharat Seats Ltd.
 INE415D01024,2025-07-02,1.1,Bharat Seats Ltd.
@@ -4905,6 +5067,7 @@ INE419M01035,2024-11-11,0.6,TD Power Systems Ltd.
 INE419M01035,2025-07-30,0.65,TD Power Systems Ltd.
 INE419M01035,2025-11-06,1.0,TD Power Systems Ltd.
 INE419M01035,2026-08-05,1.1,TD Power Systems Ltd.
+INE419M01035,2026-11-18,0.65,TD Power Systems Ltd.
 INE419U01012,2023-07-07,3.4,Happiest Minds Technologies Ltd.
 INE419U01012,2023-10-30,2.5,Happiest Minds Technologies Ltd.
 INE419U01012,2024-06-14,3.25,Happiest Minds Technologies Ltd.
@@ -4912,6 +5075,7 @@ INE419U01012,2024-11-27,2.5,Happiest Minds Technologies Ltd.
 INE419U01012,2025-07-18,3.5,Happiest Minds Technologies Ltd.
 INE419U01012,2025-11-04,2.75,Happiest Minds Technologies Ltd.
 INE419U01012,2026-07-17,3.65,Happiest Minds Technologies Ltd.
+INE419U01012,2026-11-06,3.05,Happiest Minds Technologies Ltd.
 INE420B01036,2023-07-28,0.4,Arihant Capital Markets Ltd.
 INE420B01036,2024-09-20,0.5,Arihant Capital Markets Ltd.
 INE420B01036,2025-09-19,0.5,Arihant Capital Markets Ltd.
@@ -4953,6 +5117,7 @@ INE424H01027,2025-11-20,3.75,Sun TV Network Ltd.
 INE424H01027,2026-02-12,2.5,Sun TV Network Ltd.
 INE424H01027,2026-03-12,1.25,Sun TV Network Ltd.
 INE424H01027,2026-08-18,5.0,Sun TV Network Ltd.
+INE424H01027,2026-11-05,3.75,Sun TV Network Ltd.
 INE425B01027,2023-09-29,0.1,Brightcom Group Ltd.
 INE425C01017,2023-03-20,0.1,SRU Steels Ltd.
 INE426A01027,2023-08-03,2.2,Alembic Ltd.
@@ -4978,6 +5143,7 @@ INE429E01023,2024-11-19,1.5,Safari Industries (India) Ltd.
 INE429E01023,2025-07-18,1.5,Safari Industries (India) Ltd.
 INE429E01023,2025-11-14,2.0,Safari Industries (India) Ltd.
 INE429E01023,2026-07-17,2.0,Safari Industries (India) Ltd.
+INE429E01023,2026-11-12,2.0,Safari Industries (India) Ltd.
 INE430N01022,2023-02-21,0.1,Vishwaraj Sugar Industries Ltd.
 INE430N01022,2024-09-20,0.2,Vishwaraj Sugar Industries Ltd.
 INE430R01023,2025-03-03,0.01,Aayush Wellness Ltd.
@@ -5070,6 +5236,7 @@ INE445C01015,2026-07-13,2.0,Xpro India Ltd.
 INE445D01013,2023-11-17,3.0,Nile Ltd.
 INE445D01013,2024-11-22,4.0,Nile Ltd.
 INE445D01013,2025-11-28,5.0,Nile Ltd.
+INE445D01013,2026-11-17,3.0,Nile Ltd.
 INE448D01025,2024-11-27,1.0,Padam Cotton Yarns Ltd.
 INE448D01025,2025-09-23,0.1,Padam Cotton Yarns Ltd.
 INE448G01010,2023-07-04,2.0,Nath Bio-Genes (India) Ltd.
@@ -5086,6 +5253,7 @@ INE450D01021,2023-08-11,1.2,Pitti Engineering Ltd.
 INE450D01021,2024-09-13,1.5,Pitti Engineering Ltd.
 INE450D01021,2025-09-19,1.5,Pitti Engineering Ltd.
 INE450D01021,2026-09-11,2.5,Pitti Engineering Ltd.
+INE450D01021,2026-11-02,2.0,Pitti Engineering Ltd.
 INE450E01029,2024-01-15,8.0,Sukhjit Starch & Chemicals Ltd.
 INE450E01029,2025-08-20,1.0,Sukhjit Starch & Chemicals Ltd.
 INE450E01029,2026-08-20,1.0,Sukhjit Starch & Chemicals Ltd.
@@ -5104,6 +5272,7 @@ INE450U01017,2025-11-10,3.0,Route Mobile Ltd.
 INE450U01017,2026-02-13,3.0,Route Mobile Ltd.
 INE450U01017,2026-07-29,4.0,Route Mobile Ltd.
 INE450U01017,2026-08-18,2.0,Route Mobile Ltd.
+INE450U01017,2026-11-02,4.0,Route Mobile Ltd.
 INE451A01017,2023-09-21,10.0,Force Motors Ltd.
 INE451A01017,2024-08-28,20.0,Force Motors Ltd.
 INE451A01017,2025-09-10,40.0,Force Motors Ltd.
@@ -5136,6 +5305,7 @@ INE454P01035,2026-09-11,2.0,Transrail Lighting Ltd.
 INE455I01029,2023-11-20,5.0,Kaveri Seed Company Ltd.
 INE455I01029,2024-11-26,5.0,Kaveri Seed Company Ltd.
 INE455I01029,2025-11-12,5.0,Kaveri Seed Company Ltd.
+INE455I01029,2026-11-06,5.0,Kaveri Seed Company Ltd.
 INE455K01017,2023-06-21,20.0,Polycab India Ltd.
 INE455K01017,2024-07-09,30.0,Polycab India Ltd.
 INE455K01017,2025-06-24,35.0,Polycab India Ltd.
@@ -5189,6 +5359,7 @@ INE460D01038,2025-09-17,0.05,Super Tannery Ltd.
 INE460D01038,2026-09-15,0.05,Super Tannery Ltd.
 INE460H01021,2025-08-14,1.0,Star Cement Ltd.
 INE460H01021,2026-02-12,1.0,Star Cement Ltd.
+INE460H01021,2026-11-13,1.0,Star Cement Ltd.
 INE461C01038,2023-08-18,0.5,Greenply Industries Ltd.
 INE461C01038,2024-08-05,0.5,Greenply Industries Ltd.
 INE461C01038,2025-08-04,0.5,Greenply Industries Ltd.
@@ -5204,6 +5375,7 @@ INE462A01022,2024-11-28,90.0,Bayer CropScience Ltd.
 INE462A01022,2025-08-07,35.0,Bayer CropScience Ltd.
 INE462A01022,2025-11-14,90.0,Bayer CropScience Ltd.
 INE462A01022,2026-08-05,60.0,Bayer CropScience Ltd.
+INE462A01022,2026-11-12,90.0,Bayer CropScience Ltd.
 INE463A01038,2023-08-04,3.2,Berger Paints India Ltd.
 INE463A01038,2024-08-05,3.5,Berger Paints India Ltd.
 INE463A01038,2025-08-05,3.8,Berger Paints India Ltd.
@@ -5237,6 +5409,7 @@ INE466L01038,2024-08-07,2.5,360 One Wam Ltd.
 INE466L01038,2025-04-29,6.0,360 One Wam Ltd.
 INE466L01038,2025-10-27,6.0,360 One Wam Ltd.
 INE466L01038,2026-04-27,6.0,360 One Wam Ltd.
+INE466L01038,2026-10-23,7.5,360 One Wam Ltd.
 INE467B01029,2023-01-16,67.0,Tata Consultancy Services Ltd.
 INE467B01029,2023-06-15,24.0,Tata Consultancy Services Ltd.
 INE467B01029,2023-07-20,9.0,Tata Consultancy Services Ltd.
@@ -5377,8 +5550,11 @@ INE483C01032,2025-01-27,6.0,Tanla Platforms Ltd.
 INE483C01032,2025-04-30,6.0,Tanla Platforms Ltd.
 INE483C01032,2025-10-27,6.0,Tanla Platforms Ltd.
 INE483C01032,2026-04-30,6.0,Tanla Platforms Ltd.
+INE483C01032,2026-11-02,6.0,Tanla Platforms Ltd.
 INE483S01020,2023-09-18,0.05,AvenuesAI Ltd.
 INE483S01020,2024-08-07,0.05,AvenuesAI Ltd.
+INE483S01038,2023-09-18,0.05,AvenuesAI Ltd.
+INE483S01038,2024-08-07,0.05,AvenuesAI Ltd.
 INE484C01030,2023-02-22,10.0,Veedol Corporation Ltd.
 INE484C01030,2023-07-04,15.0,Veedol Corporation Ltd.
 INE484C01030,2023-11-21,20.0,Veedol Corporation Ltd.
@@ -5425,6 +5601,7 @@ INE486R01017,2024-11-28,1.0,GPT Healthcare Ltd.
 INE486R01017,2025-07-29,1.5,GPT Healthcare Ltd.
 INE486R01017,2025-11-14,1.0,GPT Healthcare Ltd.
 INE486R01017,2026-07-30,1.5,GPT Healthcare Ltd.
+INE486R01017,2026-11-12,1.0,GPT Healthcare Ltd.
 INE486Y01013,2023-09-22,0.35,Touchwood Entertainment Ltd.
 INE486Y01013,2024-09-20,0.4,Touchwood Entertainment Ltd.
 INE488B01017,2023-07-14,2.0,Tasty Bite Eatables Ltd.
@@ -5461,6 +5638,7 @@ INE490G01020,2025-02-14,4.0199,MOIL Ltd.
 INE490G01020,2025-09-19,1.61,MOIL Ltd.
 INE490G01020,2025-11-14,1.8,MOIL Ltd.
 INE490G01020,2026-02-05,3.53,MOIL Ltd.
+INE490G01020,2026-11-06,2.2,MOIL Ltd.
 INE491A01021,2023-08-11,1.0,City Union Bank Ltd.
 INE491A01021,2024-08-09,1.5,City Union Bank Ltd.
 INE491A01021,2025-08-01,2.0,City Union Bank Ltd.
@@ -5524,6 +5702,7 @@ INE499A01024,2025-08-05,3.4,DCM Shriram Ltd.
 INE499A01024,2025-11-03,3.6,DCM Shriram Ltd.
 INE499A01024,2026-01-23,3.6,DCM Shriram Ltd.
 INE499A01024,2026-07-31,4.0,DCM Shriram Ltd.
+INE499A01024,2026-10-30,4.0,DCM Shriram Ltd.
 INE500A01029,2023-02-17,0.2,DCW Ltd.
 INE500A01029,2023-09-22,0.3,DCW Ltd.
 INE500A01029,2025-09-22,0.1,DCW Ltd.
@@ -5571,6 +5750,7 @@ INE510A01028,2025-08-29,2.0,Engineers India Ltd.
 INE510A01028,2025-12-04,1.0,Engineers India Ltd.
 INE510A01028,2026-03-06,1.5,Engineers India Ltd.
 INE510A01028,2026-09-24,2.5,Engineers India Ltd.
+INE510A01028,2026-11-05,1.5,Engineers India Ltd.
 INE510U01018,2026-09-03,1.0,Pune E - Stock Broking Ltd.
 INE511C01022,2023-07-18,2.0,Poonawalla Fincorp Ltd.
 INE511C01022,2024-01-31,2.0,Poonawalla Fincorp Ltd.
@@ -5604,6 +5784,7 @@ INE517F01014,2024-11-19,4.0,Gujarat Pipavav Port Ltd.
 INE517F01014,2025-08-28,4.2,Gujarat Pipavav Port Ltd.
 INE517F01014,2025-11-12,5.4,Gujarat Pipavav Port Ltd.
 INE517F01014,2026-09-02,5.0,Gujarat Pipavav Port Ltd.
+INE517F01014,2026-11-12,3.0,Gujarat Pipavav Port Ltd.
 INE519A01011,2023-05-17,40.0,Foseco India Ltd.
 INE519A01011,2024-06-04,25.0,Foseco India Ltd.
 INE519A01011,2025-05-14,25.0,Foseco India Ltd.
@@ -5648,6 +5829,7 @@ INE522D01027,2025-11-07,0.5,Manappuram Finance Ltd.
 INE522D01027,2026-02-06,0.5,Manappuram Finance Ltd.
 INE522D01027,2026-05-11,0.5,Manappuram Finance Ltd.
 INE522D01027,2026-08-17,1.0,Manappuram Finance Ltd.
+INE522D01027,2026-11-18,1.0,Manappuram Finance Ltd.
 INE522F01014,2023-02-08,5.25,Coal India Ltd.
 INE522F01014,2023-08-18,4.0,Coal India Ltd.
 INE522F01014,2023-11-21,15.25,Coal India Ltd.
@@ -5661,6 +5843,7 @@ INE522F01014,2025-11-04,10.25,Coal India Ltd.
 INE522F01014,2026-02-18,5.5,Coal India Ltd.
 INE522F01014,2026-07-31,5.5,Coal India Ltd.
 INE522F01014,2026-09-04,5.25,Coal India Ltd.
+INE522F01014,2026-11-04,10.25,Coal India Ltd.
 INE524A01029,2023-08-07,1.65,Gabriel India Ltd.
 INE524A01029,2023-11-17,1.5,Gabriel India Ltd.
 INE524A01029,2024-08-07,2.5,Gabriel India Ltd.
@@ -5668,6 +5851,7 @@ INE524A01029,2024-10-30,1.75,Gabriel India Ltd.
 INE524A01029,2025-09-02,2.95,Gabriel India Ltd.
 INE524A01029,2025-11-21,1.9,Gabriel India Ltd.
 INE524A01029,2026-08-12,3.1,Gabriel India Ltd.
+INE524A01029,2026-11-06,2.15,Gabriel India Ltd.
 INE524B01027,2023-07-28,12.0,Gandhi Special Tubes Ltd.
 INE524B01027,2024-08-05,13.0,Gandhi Special Tubes Ltd.
 INE524B01027,2025-08-04,15.0,Gandhi Special Tubes Ltd.
@@ -5675,6 +5859,7 @@ INE524B01027,2026-08-05,15.0,Gandhi Special Tubes Ltd.
 INE524T01029,2024-08-23,25.0,TAAL Tech Ltd.
 INE524T01029,2025-06-06,30.0,TAAL Tech Ltd.
 INE524T01029,2026-01-16,35.0,TAAL Tech Ltd.
+INE524T01029,2026-11-13,5.0,TAAL Tech Ltd.
 INE525F01025,2023-09-20,33.0,Balmer Lawrie Investments Ltd.
 INE525F01025,2024-09-19,3.8,Balmer Lawrie Investments Ltd.
 INE525F01025,2025-09-16,4.3,Balmer Lawrie Investments Ltd.
@@ -5691,6 +5876,7 @@ INE526E01018,2026-07-20,5.0,SPR Auto Technologies Ltd.
 INE526R01028,2023-08-03,0.05,Star Housing Finance Ltd.
 INE526R01028,2024-09-09,0.075,Star Housing Finance Ltd.
 INE526R01028,2025-09-19,0.1,Star Housing Finance Ltd.
+INE528L01027,2026-11-17,7.0,EAAA India Alternatives Ltd.
 INE529A01010,2026-09-04,94.0,Federal-Mogul Goetze (India) Ltd.
 INE529D01014,2023-09-01,0.1,Patel Integrated Logistics Ltd.
 INE529D01014,2024-08-13,0.1,Patel Integrated Logistics Ltd.
@@ -5722,6 +5908,7 @@ INE531F01023,2025-06-03,69.0,Nuvama Wealth Management Ltd.
 INE531F01023,2025-11-11,70.0,Nuvama Wealth Management Ltd.
 INE531F01023,2026-05-15,14.0,Nuvama Wealth Management Ltd.
 INE532B01020,2025-08-22,0.1,iStreet Network Ltd.
+INE532B01020,2026-11-13,0.05,iStreet Network Ltd.
 INE532F01054,2023-04-13,0.25,Edelweiss Financial Services Ltd.
 INE532F01054,2023-09-18,1.25,Edelweiss Financial Services Ltd.
 INE532F01054,2024-09-17,1.5,Edelweiss Financial Services Ltd.
@@ -5851,6 +6038,7 @@ INE548C01032,2025-02-04,4.0,Emami Ltd.
 INE548C01032,2025-05-22,2.0,Emami Ltd.
 INE548C01032,2025-11-14,4.0,Emami Ltd.
 INE548C01032,2026-02-10,6.0,Emami Ltd.
+INE548C01032,2026-11-13,5.0,Emami Ltd.
 INE548Z01017,2024-07-09,0.5,Lagnam Spintex Ltd.
 INE549D01012,2024-09-13,1.0,WSFX Global Pay Ltd.
 INE549D01012,2025-09-17,1.5,WSFX Global Pay Ltd.
@@ -5863,10 +6051,10 @@ INE550F01049,2023-08-25,3.0,Hazoor Multi Projects Ltd.
 INE550F01049,2024-08-28,2.0,Hazoor Multi Projects Ltd.
 INE550F01049,2025-09-22,0.2,Hazoor Multi Projects Ltd.
 INE551B01012,2026-09-21,0.5,Uday Jewellery Industries Ltd.
-INE551C01044,2023-09-15,0.5,Shukra Pharmaceuticals Ltd.
-INE551C01044,2024-09-23,1.0,Shukra Pharmaceuticals Ltd.
-INE551C01044,2025-09-18,0.01,Shukra Pharmaceuticals Ltd.
-INE551C01044,2026-09-21,0.01,Shukra Pharmaceuticals Ltd.
+INE551C01044,2023-09-15,0.5,Shukra Medtech Ltd.
+INE551C01044,2024-09-23,1.0,Shukra Medtech Ltd.
+INE551C01044,2025-09-18,0.01,Shukra Medtech Ltd.
+INE551C01044,2026-09-21,0.01,Shukra Medtech Ltd.
 INE551D01018,2023-09-22,2.4,Pakka Ltd.
 INE551W01018,2023-03-01,0.75,Ujjivan Small Finance Bank Ltd.
 INE551W01018,2023-07-14,0.5,Ujjivan Small Finance Bank Ltd.
@@ -5938,6 +6126,7 @@ INE568F01017,2023-09-01,6.5,SNL Bearings Ltd.
 INE568F01017,2024-09-11,7.0,SNL Bearings Ltd.
 INE568F01017,2025-09-04,8.0,SNL Bearings Ltd.
 INE568F01017,2026-05-08,15.0,SNL Bearings Ltd.
+INE568F01017,2026-11-11,6.0,SNL Bearings Ltd.
 INE569C01020,2023-09-18,0.25,Orient Ceratech Ltd.
 INE569C01020,2024-09-23,0.25,Orient Ceratech Ltd.
 INE569C01020,2025-09-16,0.25,Orient Ceratech Ltd.
@@ -6076,6 +6265,7 @@ INE586V01016,2025-07-16,2.0,TCI Express Ltd.
 INE586V01016,2026-02-06,7.0,TCI Express Ltd.
 INE588G01021,2023-11-29,2.5,Milkfood Ltd.
 INE588G01021,2024-07-05,2.5,Milkfood Ltd.
+INE588G01021,2026-12-11,1.25,Milkfood Ltd.
 INE589A01014,2023-02-24,1.5,NLC India Ltd.
 INE589A01014,2023-09-18,2.0,NLC India Ltd.
 INE589A01014,2024-02-16,1.5,NLC India Ltd.
@@ -6084,6 +6274,7 @@ INE589A01014,2025-02-07,1.5,NLC India Ltd.
 INE589A01014,2025-09-19,1.5,NLC India Ltd.
 INE589A01014,2026-01-20,3.6,NLC India Ltd.
 INE589A01014,2026-09-22,0.25,NLC India Ltd.
+INE589A01014,2026-11-12,1.5,NLC India Ltd.
 INE589J01015,2023-09-15,1.0,Sanrhea Technical Textiles Ltd.
 INE589J01015,2024-09-20,1.5,Sanrhea Technical Textiles Ltd.
 INE589J01015,2025-09-12,1.5,Sanrhea Technical Textiles Ltd.
@@ -6140,6 +6331,7 @@ INE596I01020,2025-11-07,14.0,Computer Age Management Services Ltd.
 INE596I01020,2026-01-30,3.5,Computer Age Management Services Ltd.
 INE596I01020,2026-07-10,4.0,Computer Age Management Services Ltd.
 INE596I01020,2026-08-12,2.5,Computer Age Management Services Ltd.
+INE596I01020,2026-11-13,3.25,Computer Age Management Services Ltd.
 INE597I01028,2023-09-18,17.27,Sharda Motor Industries Ltd.
 INE597I01028,2024-09-19,9.92,Sharda Motor Industries Ltd.
 INE597I01028,2025-06-13,32.5,Sharda Motor Industries Ltd.
@@ -6164,6 +6356,7 @@ INE600K01018,2024-07-26,22.0,Galaxy Surfactants Ltd.
 INE600K01018,2025-03-20,18.0,Galaxy Surfactants Ltd.
 INE600K01018,2025-08-01,4.0,Galaxy Surfactants Ltd.
 INE600K01018,2026-07-31,22.0,Galaxy Surfactants Ltd.
+INE600K01018,2026-11-11,18.0,Galaxy Surfactants Ltd.
 INE600L01024,2023-08-11,12.0,Dr. Lal Pathlabs Ltd.
 INE600L01024,2024-02-13,12.0,Dr. Lal Pathlabs Ltd.
 INE600L01024,2024-06-10,6.0,Dr. Lal Pathlabs Ltd.
@@ -6176,6 +6369,7 @@ INE600L01024,2025-11-07,7.0,Dr. Lal Pathlabs Ltd.
 INE600L01024,2026-02-05,3.5,Dr. Lal Pathlabs Ltd.
 INE600L01024,2026-06-25,4.0,Dr. Lal Pathlabs Ltd.
 INE600L01024,2026-07-30,5.0,Dr. Lal Pathlabs Ltd.
+INE600L01024,2026-11-11,5.0,Dr. Lal Pathlabs Ltd.
 INE600Y01019,2023-08-02,0.5,Dynamic Cables Ltd.
 INE600Y01019,2024-07-24,0.5,Dynamic Cables Ltd.
 INE600Y01019,2025-06-23,0.5,Dynamic Cables Ltd.
@@ -6237,6 +6431,7 @@ INE612J01015,2025-08-14,4.0,Repco Home Finance Ltd.
 INE612J01015,2025-08-25,2.5,Repco Home Finance Ltd.
 INE612J01015,2026-02-12,2.0,Repco Home Finance Ltd.
 INE612J01015,2026-09-22,3.0,Repco Home Finance Ltd.
+INE612J01015,2026-11-13,5.0,Repco Home Finance Ltd.
 INE613A01020,2023-05-30,2.5,Rallis India Ltd.
 INE613A01020,2024-06-03,2.5,Rallis India Ltd.
 INE613A01020,2025-06-05,2.5,Rallis India Ltd.
@@ -6260,6 +6455,7 @@ INE614R01014,2024-11-29,25.0,Taparia Tools Ltd.
 INE614R01014,2025-07-29,25.0,Taparia Tools Ltd.
 INE614R01014,2025-11-19,32.5,Taparia Tools Ltd.
 INE614R01014,2026-07-22,35.0,Taparia Tools Ltd.
+INE614R01014,2026-11-12,40.0,Taparia Tools Ltd.
 INE615H01020,2023-09-22,0.5,Titagarh Rail Systems Ltd.
 INE615H01020,2024-08-20,0.8,Titagarh Rail Systems Ltd.
 INE615H01020,2025-09-08,1.0,Titagarh Rail Systems Ltd.
@@ -6275,6 +6471,7 @@ INE615P01015,2025-08-08,6.0,Quess Corp Ltd.
 INE615P01015,2026-02-06,5.0,Quess Corp Ltd.
 INE615P01015,2026-05-08,3.0,Quess Corp Ltd.
 INE615P01015,2026-08-07,3.0,Quess Corp Ltd.
+INE615P01015,2026-11-06,5.0,Quess Corp Ltd.
 INE615R01029,2023-09-18,0.01,TruCap Finance Ltd.
 INE615R01029,2024-09-19,0.01,TruCap Finance Ltd.
 INE616N01034,2025-06-04,2.0,Inox India Ltd.
@@ -6291,6 +6488,7 @@ INE619A01035,2025-09-03,2.0,Patanjali Foods Ltd.
 INE619A01035,2025-11-13,1.75,Patanjali Foods Ltd.
 INE619A01035,2026-04-24,1.75,Patanjali Foods Ltd.
 INE619A01035,2026-08-21,2.3,Patanjali Foods Ltd.
+INE619A01035,2026-12-11,1.25,Patanjali Foods Ltd.
 INE619B01017,2023-06-20,5.0,Newgen Software Technologies Ltd.
 INE619B01017,2024-07-18,4.0,Newgen Software Technologies Ltd.
 INE619B01017,2025-07-18,5.0,Newgen Software Technologies Ltd.
@@ -6317,6 +6515,7 @@ INE621L01012,2026-09-11,0.75,Texmaco Rail & Engineering Ltd.
 INE622Q01027,2025-11-21,0.5,Mobavenue Ai Tech Ltd.
 INE622Q01027,2026-02-20,0.5,Mobavenue Ai Tech Ltd.
 INE622Q01027,2026-08-25,0.5,Mobavenue Ai Tech Ltd.
+INE622Q01027,2026-11-13,0.1,Mobavenue Ai Tech Ltd.
 INE622W01025,2025-05-02,0.2,Acme Solar Holdings Ltd.
 INE622W01025,2026-02-06,0.2,Acme Solar Holdings Ltd.
 INE625D01028,2024-05-13,0.01,Standard Capital Markets Ltd.
@@ -6327,6 +6526,7 @@ INE625G01013,2026-07-03,3.0,Welspun Enterprises Ltd.
 INE625X01026,2024-09-05,0.5,Silver Touch Technologies Ltd.
 INE625X01026,2025-08-19,0.5,Silver Touch Technologies Ltd.
 INE625X01026,2026-08-17,0.1,Silver Touch Technologies Ltd.
+INE625X01026,2026-11-04,0.1,Silver Touch Technologies Ltd.
 INE626A01014,2024-02-23,1.0,Saurashtra Cement Ltd.
 INE626A01014,2024-08-14,1.0,Saurashtra Cement Ltd.
 INE628A01036,2023-08-03,10.0,UPL Ltd.
@@ -6371,6 +6571,7 @@ INE633B01018,2024-11-26,9.0,Polyplex Corporation Ltd.
 INE633B01018,2025-09-15,4.5,Polyplex Corporation Ltd.
 INE633B01018,2025-11-21,2.0,Polyplex Corporation Ltd.
 INE633B01018,2026-09-08,1.0,Polyplex Corporation Ltd.
+INE633B01018,2026-11-20,12.0,Polyplex Corporation Ltd.
 INE634A01018,2023-08-03,16.5,Honda India Power Products Ltd.
 INE634A01018,2024-08-29,17.5,Honda India Power Products Ltd.
 INE634A01018,2025-02-18,10.0,Honda India Power Products Ltd.
@@ -6471,6 +6672,7 @@ INE650G01029,2025-07-22,1.0,Menon Pistons Ltd.
 INE650G01029,2026-07-28,1.0,Menon Pistons Ltd.
 INE652V01016,2025-11-14,2.5,Ganesh Consumer Products Ltd.
 INE652V01016,2026-08-14,2.5,Ganesh Consumer Products Ltd.
+INE652V01016,2026-11-09,3.7,Ganesh Consumer Products Ltd.
 INE653C01022,2023-02-24,0.25,Nicco Parks & Resorts Ltd.
 INE653C01022,2023-08-25,0.5,Nicco Parks & Resorts Ltd.
 INE653C01022,2023-11-24,0.3,Nicco Parks & Resorts Ltd.
@@ -6518,6 +6720,7 @@ INE663A01033,2024-10-31,2.5,Supreme Petrochem Ltd.
 INE663A01033,2025-07-04,7.5,Supreme Petrochem Ltd.
 INE663A01033,2025-10-31,2.5,Supreme Petrochem Ltd.
 INE663A01033,2026-07-14,8.0,Supreme Petrochem Ltd.
+INE663A01033,2026-10-30,2.5,Supreme Petrochem Ltd.
 INE663B01015,2023-02-03,4.0,Control Print Ltd.
 INE663B01015,2023-07-14,5.0,Control Print Ltd.
 INE663B01015,2024-02-02,4.0,Control Print Ltd.
@@ -6534,6 +6737,7 @@ INE663F01032,2025-07-25,3.6,Info Edge (India) Ltd.
 INE663F01032,2025-11-21,2.4,Info Edge (India) Ltd.
 INE663F01032,2026-02-20,2.4,Info Edge (India) Ltd.
 INE663F01032,2026-07-24,3.6,Info Edge (India) Ltd.
+INE663F01032,2026-11-06,3.0,Info Edge (India) Ltd.
 INE664D01019,2023-08-17,20.0,Benares Hotels Ltd.
 INE664D01019,2024-08-22,25.0,Benares Hotels Ltd.
 INE664D01019,2025-08-05,25.0,Benares Hotels Ltd.
@@ -6557,6 +6761,7 @@ INE667G01023,2024-11-19,0.4,Saksoft Ltd.
 INE667G01023,2025-08-01,0.4,Saksoft Ltd.
 INE667G01023,2025-11-14,0.45,Saksoft Ltd.
 INE667G01023,2026-07-31,0.55,Saksoft Ltd.
+INE667G01023,2026-11-09,0.5,Saksoft Ltd.
 INE668A01016,2023-02-24,5.0,Tamilnad Mercantile Bank Ltd.
 INE668A01016,2023-08-29,5.0,Tamilnad Mercantile Bank Ltd.
 INE668A01016,2024-09-20,10.0,Tamilnad Mercantile Bank Ltd.
@@ -6581,6 +6786,7 @@ INE669C01036,2024-10-31,15.0,Tech Mahindra Ltd.
 INE669C01036,2025-07-04,30.0,Tech Mahindra Ltd.
 INE669C01036,2025-10-20,15.0,Tech Mahindra Ltd.
 INE669C01036,2026-07-03,36.0,Tech Mahindra Ltd.
+INE669C01036,2026-10-23,15.0,Tech Mahindra Ltd.
 INE669R01026,2025-11-12,0.05,Elitecon International Ltd.
 INE669X01032,2023-09-18,2.7,Geekay Wires Ltd.
 INE669X01032,2024-09-05,0.6,Geekay Wires Ltd.
@@ -6789,6 +6995,7 @@ INE701G01012,2025-11-27,16.0,AK Capital Services Ltd.
 INE701G01012,2026-02-24,22.0,AK Capital Services Ltd.
 INE701G01012,2026-08-21,22.0,AK Capital Services Ltd.
 INE701G01012,2026-09-01,12.0,AK Capital Services Ltd.
+INE701G01012,2026-11-18,18.0,AK Capital Services Ltd.
 INE702C01027,2023-09-01,5.0,APL Apollo Tubes Ltd.
 INE702C01027,2024-09-19,5.5,APL Apollo Tubes Ltd.
 INE702C01027,2025-08-22,5.75,APL Apollo Tubes Ltd.
@@ -6817,6 +7024,7 @@ INE704P01025,2025-09-12,2.25,Cochin Shipyard Ltd.
 INE704P01025,2025-11-18,4.0,Cochin Shipyard Ltd.
 INE704P01025,2026-02-03,3.5,Cochin Shipyard Ltd.
 INE704P01025,2026-09-18,1.5,Cochin Shipyard Ltd.
+INE704P01025,2026-11-16,3.0,Cochin Shipyard Ltd.
 INE705C01020,2025-08-14,0.6,Shiva Texyarn Ltd.
 INE705C01020,2026-08-20,0.6,Shiva Texyarn Ltd.
 INE705G01021,2023-09-22,0.4,Him Teknoforge Ltd.
@@ -6899,6 +7107,7 @@ INE716B01029,2025-01-28,3.0,Tips Music Ltd.
 INE716B01029,2025-08-05,4.0,Tips Music Ltd.
 INE716B01029,2025-10-20,4.0,Tips Music Ltd.
 INE716B01029,2026-01-23,5.0,Tips Music Ltd.
+INE716B01029,2026-10-22,6.5,Tips Music Ltd.
 INE717A01029,2023-05-25,20.0,Kennametal India Ltd.
 INE717A01029,2024-05-22,30.0,Kennametal India Ltd.
 INE717A01029,2025-05-28,40.0,Kennametal India Ltd.
@@ -6937,6 +7146,7 @@ INE721A01047,2025-01-31,2.5,Shriram Finance Ltd.
 INE721A01047,2025-07-11,3.0,Shriram Finance Ltd.
 INE721A01047,2025-11-07,4.8,Shriram Finance Ltd.
 INE721A01047,2026-07-03,6.0,Shriram Finance Ltd.
+INE721A01047,2026-10-29,6.5,Shriram Finance Ltd.
 INE721Z01010,2023-08-28,1.0,Aaron Industries Ltd.
 INE721Z01010,2024-09-17,1.0,Aaron Industries Ltd.
 INE721Z01010,2025-08-08,1.2,Aaron Industries Ltd.
@@ -7008,6 +7218,7 @@ INE732I01021,2025-05-30,26.0,Angel One Ltd.
 INE732I01021,2026-01-21,23.0,Angel One Ltd.
 INE732I01021,2026-03-27,1.75,Angel One Ltd.
 INE732I01021,2026-07-21,1.0,Angel One Ltd.
+INE732I01021,2026-10-22,1.4,Angel One Ltd.
 INE733A01018,2023-09-15,5.0,Star Paper Mills Ltd.
 INE733A01018,2024-09-17,4.0,Star Paper Mills Ltd.
 INE733A01018,2025-09-18,3.5,Star Paper Mills Ltd.
@@ -7023,6 +7234,7 @@ INE733E01010,2025-09-04,3.35,NTPC Ltd.
 INE733E01010,2025-11-07,2.75,NTPC Ltd.
 INE733E01010,2026-02-06,2.75,NTPC Ltd.
 INE733E01010,2026-09-02,3.5,NTPC Ltd.
+INE733E01010,2026-11-06,3.0,NTPC Ltd.
 INE734N01019,2023-08-11,1.0,Snowman Logistics Ltd.
 INE734N01019,2024-08-21,1.0,Snowman Logistics Ltd.
 INE734N01019,2026-02-12,0.5,Snowman Logistics Ltd.
@@ -7038,6 +7250,7 @@ INE737D01021,2025-02-21,1.5,Modison Ltd.
 INE737D01021,2025-09-02,2.0,Modison Ltd.
 INE737D01021,2025-12-08,2.5,Modison Ltd.
 INE737D01021,2026-07-14,3.0,Modison Ltd.
+INE737D01021,2026-10-23,4.0,Modison Ltd.
 INE737H01014,2023-07-21,30.0,Fiem Industries Ltd.
 INE737H01014,2024-07-24,20.0,Fiem Industries Ltd.
 INE737H01014,2025-07-24,30.0,Fiem Industries Ltd.
@@ -7122,6 +7335,7 @@ INE752E01010,2025-08-19,1.25,Power Grid Corporation Of India Ltd.
 INE752E01010,2025-11-10,4.5,Power Grid Corporation Of India Ltd.
 INE752E01010,2026-02-09,3.25,Power Grid Corporation Of India Ltd.
 INE752E01010,2026-08-13,1.25,Power Grid Corporation Of India Ltd.
+INE752E01010,2026-11-06,3.0,Power Grid Corporation Of India Ltd.
 INE752H01013,2023-02-10,10.0,Care Ratings Ltd.
 INE752H01013,2023-07-07,15.0,Care Ratings Ltd.
 INE752H01013,2023-11-10,7.0,Care Ratings Ltd.
@@ -7130,6 +7344,7 @@ INE752H01013,2024-11-05,7.0,Care Ratings Ltd.
 INE752H01013,2025-06-27,11.0,Care Ratings Ltd.
 INE752H01013,2025-11-19,8.0,Care Ratings Ltd.
 INE752H01013,2026-06-25,14.0,Care Ratings Ltd.
+INE752H01013,2026-11-06,10.0,Care Ratings Ltd.
 INE753K01015,2023-08-04,0.3,Emmbi Industries Ltd.
 INE753K01015,2024-09-13,0.3,Emmbi Industries Ltd.
 INE753K01015,2025-09-12,0.3,Emmbi Industries Ltd.
@@ -7153,15 +7368,18 @@ INE756C01015,2025-08-07,2.5,Naga Dhunseri Group Ltd.
 INE756C01015,2026-08-13,2.5,Naga Dhunseri Group Ltd.
 INE756I01012,2025-10-24,2.0,HDB Financial Services Ltd.
 INE756I01012,2026-06-18,2.0,HDB Financial Services Ltd.
+INE756I01012,2026-10-23,2.0,HDB Financial Services Ltd.
 INE757A01017,2023-07-28,5.0,Cosmo First Ltd.
 INE757A01017,2024-07-26,3.0,Cosmo First Ltd.
 INE757A01017,2025-07-28,4.0,Cosmo First Ltd.
 INE757A01017,2026-07-22,4.0,Cosmo First Ltd.
 INE757B01015,2023-09-07,1.5,Transworld Shipping Lines Ltd.
 INE757B01015,2025-07-25,1.5,Transworld Shipping Lines Ltd.
+INE757B01015,2026-11-13,11.0,Transworld Shipping Lines Ltd.
 INE757C01021,2023-09-22,1.25,Addi Industries Ltd.
 INE757C01021,2024-09-23,1.25,Addi Industries Ltd.
 INE757T01025,2025-02-17,0.005,Artemis Electricals And Projects Ltd.
+INE757T01025,2026-10-23,0.006,Artemis Electricals And Projects Ltd.
 INE758C01029,2023-09-22,0.4,Ahluwalia Contracts (India) Ltd.
 INE758C01029,2024-09-20,0.5,Ahluwalia Contracts (India) Ltd.
 INE758C01029,2025-09-22,0.6,Ahluwalia Contracts (India) Ltd.
@@ -7216,10 +7434,12 @@ INE761H01022,2025-11-19,125.0,Page Industries Ltd.
 INE761H01022,2026-02-11,125.0,Page Industries Ltd.
 INE761H01022,2026-05-27,150.0,Page Industries Ltd.
 INE761H01022,2026-08-19,200.0,Page Industries Ltd.
+INE761H01022,2026-11-18,150.0,Page Industries Ltd.
 INE761Q01015,2024-02-26,1.25,Vibrant Global Capital Ltd.
 INE761Q01015,2024-09-13,0.75,Vibrant Global Capital Ltd.
 INE761Q01015,2026-02-17,0.65,Vibrant Global Capital Ltd.
 INE761Q01015,2026-08-14,2.0,Vibrant Global Capital Ltd.
+INE761Q01015,2026-11-19,1.0,Vibrant Global Capital Ltd.
 INE761Y01019,2025-09-12,0.75,Zodiac Energy Ltd.
 INE761Y01019,2026-09-16,0.75,Zodiac Energy Ltd.
 INE762D01011,2024-09-23,0.5,Vishvprabha Ventures Ltd.
@@ -7250,6 +7470,7 @@ INE765G01017,2024-10-28,5.5,ICICI Lombard General Insurance Company Ltd.
 INE765G01017,2025-06-06,7.0,ICICI Lombard General Insurance Company Ltd.
 INE765G01017,2025-10-23,6.5,ICICI Lombard General Insurance Company Ltd.
 INE765G01017,2026-05-29,7.0,ICICI Lombard General Insurance Company Ltd.
+INE765G01017,2026-10-23,7.0,ICICI Lombard General Insurance Company Ltd.
 INE766A01026,2026-05-11,0.2,Aurique Ltd.
 INE766P01016,2023-07-14,2.5,Mahindra Logistics Ltd.
 INE766P01016,2024-07-12,2.5,Mahindra Logistics Ltd.
@@ -7305,6 +7526,7 @@ INE777K01022,2024-10-31,2.5,RR Kabel Ltd.
 INE777K01022,2025-07-14,3.5,RR Kabel Ltd.
 INE777K01022,2025-11-07,4.0,RR Kabel Ltd.
 INE777K01022,2026-06-16,5.5,RR Kabel Ltd.
+INE777K01022,2026-11-03,6.5,RR Kabel Ltd.
 INE778B01029,2023-09-20,0.5,Ester Industries Ltd.
 INE778B01029,2025-09-19,0.6,Ester Industries Ltd.
 INE778B01029,2026-09-17,0.25,Ester Industries Ltd.
@@ -7313,6 +7535,7 @@ INE780C01023,2024-06-07,2.0,JM Financial Ltd.
 INE780C01023,2025-06-13,2.7,JM Financial Ltd.
 INE780C01023,2025-11-14,1.5,JM Financial Ltd.
 INE780C01023,2026-06-12,1.75,JM Financial Ltd.
+INE780C01023,2026-11-11,1.65,JM Financial Ltd.
 INE781A01025,2023-09-22,0.5,Intense Technologies Ltd.
 INE781A01025,2024-09-23,1.0,Intense Technologies Ltd.
 INE781A01025,2025-09-23,1.0,Intense Technologies Ltd.
@@ -7373,6 +7596,7 @@ INE787D01026,2025-11-07,4.0,Balkrishna Industries Ltd.
 INE787D01026,2026-02-02,4.0,Balkrishna Industries Ltd.
 INE787D01026,2026-07-17,4.0,Balkrishna Industries Ltd.
 INE787D01026,2026-08-04,4.0,Balkrishna Industries Ltd.
+INE787D01026,2026-11-11,4.0,Balkrishna Industries Ltd.
 INE788J01021,2023-09-22,0.5,Shivalik Rasayan Ltd.
 INE788J01021,2024-09-20,0.5,Shivalik Rasayan Ltd.
 INE788J01021,2025-09-19,0.5,Shivalik Rasayan Ltd.
@@ -7399,6 +7623,7 @@ INE790Z23019,2025-11-14,0.62,Interise Trust
 INE790Z23019,2026-02-17,0.98,Interise Trust
 INE790Z23019,2026-04-30,0.57,Interise Trust
 INE790Z23019,2026-08-14,0.4,Interise Trust
+INE790Z23019,2026-11-09,0.19,Interise Trust
 INE791I01019,2023-07-31,2.0,Brigade Enterprises Ltd.
 INE791I01019,2024-07-30,2.0,Brigade Enterprises Ltd.
 INE791I01019,2025-08-13,2.5,Brigade Enterprises Ltd.
@@ -7459,6 +7684,7 @@ INE802C01033,2023-08-14,1.0,Steel Strips Wheels Ltd.
 INE802C01033,2024-09-23,1.0,Steel Strips Wheels Ltd.
 INE802C01033,2025-09-23,1.25,Steel Strips Wheels Ltd.
 INE802C01033,2026-09-23,1.5,Steel Strips Wheels Ltd.
+INE802C01033,2026-10-30,1.5,Steel Strips Wheels Ltd.
 INE802D01023,2023-07-27,1.5,Indag Rubber Ltd.
 INE802D01023,2023-11-24,0.9,Indag Rubber Ltd.
 INE802D01023,2024-08-09,2.1,Indag Rubber Ltd.
@@ -7466,6 +7692,7 @@ INE802D01023,2024-11-28,0.9,Indag Rubber Ltd.
 INE802D01023,2025-08-05,1.5,Indag Rubber Ltd.
 INE802D01023,2025-11-14,0.9,Indag Rubber Ltd.
 INE802D01023,2026-08-05,1.5,Indag Rubber Ltd.
+INE802D01023,2026-11-16,0.9,Indag Rubber Ltd.
 INE803B01017,2023-09-18,0.2,Lohia Securities Ltd.
 INE803D01021,2023-08-11,1.0,Indo Borax & Chemicals Ltd.
 INE803D01021,2024-08-20,1.0,Indo Borax & Chemicals Ltd.
@@ -7496,6 +7723,7 @@ INE809A01032,2023-08-10,1.0,Rama Phosphates Ltd.
 INE809A01032,2025-07-31,0.25,Rama Phosphates Ltd.
 INE809A01032,2025-10-20,0.5,Rama Phosphates Ltd.
 INE809A01032,2026-07-31,0.25,Rama Phosphates Ltd.
+INE809A01032,2026-11-20,0.5,Rama Phosphates Ltd.
 INE809B01014,2023-09-21,1.0,Polymechplast Machines Ltd.
 INE809B01014,2024-09-13,1.0,Polymechplast Machines Ltd.
 INE809B01014,2025-09-12,1.0,Polymechplast Machines Ltd.
@@ -7577,6 +7805,7 @@ INE821I01022,2025-11-18,0.07,IRB Infrastructure Developers Ltd.
 INE821I01022,2026-02-18,0.07,IRB Infrastructure Developers Ltd.
 INE821I01022,2026-05-26,0.05,IRB Infrastructure Developers Ltd.
 INE821I01022,2026-08-05,0.05,IRB Infrastructure Developers Ltd.
+INE821I01022,2026-11-12,0.05,IRB Infrastructure Developers Ltd.
 INE822C01015,2023-07-28,20.0,TCPL Packaging Ltd.
 INE822C01015,2024-07-23,22.0,TCPL Packaging Ltd.
 INE822C01015,2025-07-24,30.0,TCPL Packaging Ltd.
@@ -7606,6 +7835,7 @@ INE825V01034,2026-09-21,7.75,Vedant Fashions Ltd.
 INE826B01026,2023-11-15,4.5,Indian Toners & Developers Ltd.
 INE826B01026,2025-02-10,4.5,Indian Toners & Developers Ltd.
 INE826B01026,2025-11-14,6.0,Indian Toners & Developers Ltd.
+INE826B01026,2026-11-05,1.2,Indian Toners & Developers Ltd.
 INE826C01016,2023-09-22,2.0,Gujarat Apollo Industries Ltd.
 INE826C01016,2024-09-23,2.0,Gujarat Apollo Industries Ltd.
 INE826C01016,2025-09-23,2.0,Gujarat Apollo Industries Ltd.
@@ -7653,6 +7883,7 @@ INE836A01035,2024-10-31,2.5,Birlasoft Ltd.
 INE836A01035,2025-07-18,4.0,Birlasoft Ltd.
 INE836A01035,2025-11-14,2.5,Birlasoft Ltd.
 INE836A01035,2026-07-10,4.0,Birlasoft Ltd.
+INE836A01035,2026-11-05,3.0,Birlasoft Ltd.
 INE837C01013,2023-02-09,0.1,Qgo Finance Ltd.
 INE837C01013,2023-06-08,0.1,Qgo Finance Ltd.
 INE837C01013,2023-08-18,0.1,Qgo Finance Ltd.
@@ -7668,6 +7899,7 @@ INE837C01013,2025-11-21,0.15,Qgo Finance Ltd.
 INE837C01013,2026-02-20,0.15,Qgo Finance Ltd.
 INE837C01013,2026-06-05,0.15,Qgo Finance Ltd.
 INE837C01013,2026-08-21,0.15,Qgo Finance Ltd.
+INE837C01013,2026-11-06,0.15,Qgo Finance Ltd.
 INE837H01020,2023-05-19,4.0,Advanced Enzyme Technologies Ltd.
 INE837H01020,2023-08-04,1.0,Advanced Enzyme Technologies Ltd.
 INE837H01020,2024-05-17,4.0,Advanced Enzyme Technologies Ltd.
@@ -7756,6 +7988,7 @@ INE852O01025,2024-11-14,2.0,Aptus Value Housing Finance India Ltd.
 INE852O01025,2025-05-16,2.5,Aptus Value Housing Finance India Ltd.
 INE852O01025,2025-11-07,2.0,Aptus Value Housing Finance India Ltd.
 INE852O01025,2026-05-15,2.5,Aptus Value Housing Finance India Ltd.
+INE852O01025,2026-11-13,2.0,Aptus Value Housing Finance India Ltd.
 INE853A01022,2023-08-04,5.0,Ador Fontech Ltd. - (Amalgamated)
 INE853A01022,2024-05-17,6.0,Ador Fontech Ltd. - (Amalgamated)
 INE854D01024,2023-11-17,4.0,United Spirits Ltd.
@@ -7769,6 +8002,7 @@ INE855B01025,2023-05-19,1.0,Rain Industries Ltd.
 INE855B01025,2024-08-20,1.0,Rain Industries Ltd.
 INE855B01025,2025-08-13,1.0,Rain Industries Ltd.
 INE855B01025,2026-08-14,1.0,Rain Industries Ltd.
+INE855B01025,2026-11-13,0.5,Rain Industries Ltd.
 INE855C01023,2026-09-15,0.25,Websol Energy System Ltd.
 INE855R01021,2023-02-08,1.0,Radiant Cash Management Services Ltd.
 INE855R01021,2023-09-04,2.0,Radiant Cash Management Services Ltd.
@@ -7805,6 +8039,7 @@ INE860A01027,2025-10-17,12.0,HCL Technologies Ltd.
 INE860A01027,2026-01-16,12.0,HCL Technologies Ltd.
 INE860A01027,2026-04-24,24.0,HCL Technologies Ltd.
 INE860A01027,2026-07-17,12.0,HCL Technologies Ltd.
+INE860A01027,2026-10-16,12.0,HCL Technologies Ltd.
 INE860D01013,2025-09-19,0.5,Sanjivani Paranteral Ltd.
 INE860Y01019,2025-09-04,1.0,LEX Nimble Solutions Ltd.
 INE861D01011,2023-09-22,1.0,Shalibhadra Finance Ltd.
@@ -7846,6 +8081,7 @@ INE867C01010,2025-11-14,1.0,ASM Technologies Ltd.
 INE867C01010,2026-02-11,2.5,ASM Technologies Ltd.
 INE867C01010,2026-07-29,12.0,ASM Technologies Ltd.
 INE867C01010,2026-08-12,6.0,ASM Technologies Ltd.
+INE867C01010,2026-11-16,6.0,ASM Technologies Ltd.
 INE867D01018,2025-09-04,0.5,Indsil Hydro Power and Manganese Ltd.
 INE867D01018,2026-09-10,0.6,Indsil Hydro Power and Manganese Ltd.
 INE868B01028,2023-08-25,2.2,NCC Ltd.
@@ -7928,6 +8164,7 @@ INE878B01027,2025-01-27,4.0,KEI Industries Ltd.
 INE878B01027,2026-01-28,4.5,KEI Industries Ltd.
 INE878E01021,2026-06-02,13.0,Setco Automotive Ltd.
 INE878K01010,2026-07-03,10.0,BF Investment Ltd.
+INE878K01010,2026-11-20,20.0,BF Investment Ltd.
 INE880J01026,2024-07-19,0.55,JSW Infrastructure Ltd.
 INE880J01026,2025-07-01,0.8,JSW Infrastructure Ltd.
 INE880J01026,2026-06-18,0.9,JSW Infrastructure Ltd.
@@ -7960,6 +8197,7 @@ INE883A01011,2025-07-18,229.0,MRF Ltd.
 INE883A01011,2025-11-21,3.0,MRF Ltd.
 INE883A01011,2026-02-13,3.0,MRF Ltd.
 INE883A01011,2026-07-17,229.0,MRF Ltd.
+INE883A01011,2026-11-17,3.0,MRF Ltd.
 INE883N01014,2024-09-04,0.5,Parag Milk Foods Ltd.
 INE883N01014,2025-09-22,1.0,Parag Milk Foods Ltd.
 INE883N01014,2026-09-22,1.1,Parag Milk Foods Ltd.
@@ -7978,6 +8216,7 @@ INE884A01027,2025-11-06,1.5,Vaibhav Global Ltd.
 INE884A01027,2026-02-03,1.5,Vaibhav Global Ltd.
 INE884A01027,2026-06-25,1.5,Vaibhav Global Ltd.
 INE884A01027,2026-08-12,1.5,Vaibhav Global Ltd.
+INE884A01027,2026-11-04,1.5,Vaibhav Global Ltd.
 INE884B01025,2023-02-17,2.5,Kirloskar Ferrous Industries Ltd.
 INE884B01025,2023-07-14,3.0,Kirloskar Ferrous Industries Ltd.
 INE884B01025,2024-03-15,3.0,Kirloskar Ferrous Industries Ltd.
@@ -7993,6 +8232,7 @@ INE885A01032,2024-11-14,5.3,Amara Raja Energy & Mobility Ltd.
 INE885A01032,2025-08-01,5.2,Amara Raja Energy & Mobility Ltd.
 INE885A01032,2025-11-13,5.4,Amara Raja Energy & Mobility Ltd.
 INE885A01032,2026-07-27,5.2,Amara Raja Energy & Mobility Ltd.
+INE885A01032,2026-11-06,4.3,Amara Raja Energy & Mobility Ltd.
 INE885B01014,2025-09-12,0.5,Artefact Projects Ltd.
 INE885E01042,2023-09-07,14.0,Mazda Ltd.
 INE885E01042,2024-08-22,16.0,Mazda Ltd.
@@ -8158,9 +8398,11 @@ INE919H01018,2025-02-05,5.0,Indian Metals & Ferro Alloys Ltd.
 INE919H01018,2025-07-25,5.0,Indian Metals & Ferro Alloys Ltd.
 INE919H01018,2025-11-11,5.0,Indian Metals & Ferro Alloys Ltd.
 INE919H01018,2026-07-31,7.5,Indian Metals & Ferro Alloys Ltd.
+INE919H01018,2026-11-12,5.0,Indian Metals & Ferro Alloys Ltd.
 INE921D01013,2023-09-22,1.6,Bambino Agro Industries Ltd.
 INE921D01013,2024-12-19,1.6,Bambino Agro Industries Ltd.
 INE921D01013,2025-09-23,1.6,Bambino Agro Industries Ltd.
+INE921D01013,2026-12-23,1.6,Bambino Agro Industries Ltd.
 INE922A01025,2023-06-09,15.0,Bhansali Engineering Polymers Ltd.
 INE922A01025,2023-07-25,1.0,Bhansali Engineering Polymers Ltd.
 INE922A01025,2023-11-02,1.0,Bhansali Engineering Polymers Ltd.
@@ -8175,6 +8417,7 @@ INE922A01025,2025-11-04,1.0,Bhansali Engineering Polymers Ltd.
 INE922A01025,2026-02-18,1.0,Bhansali Engineering Polymers Ltd.
 INE922A01025,2026-07-13,1.0,Bhansali Engineering Polymers Ltd.
 INE922A01025,2026-07-23,1.0,Bhansali Engineering Polymers Ltd.
+INE922A01025,2026-10-23,1.0,Bhansali Engineering Polymers Ltd.
 INE922K01024,2025-07-04,5.0,India Shelter Finance Corporation Ltd.
 INE922K01024,2026-06-19,10.0,India Shelter Finance Corporation Ltd.
 INE923A01015,2023-08-18,2.5,SIL Investments Ltd.
@@ -8241,19 +8484,20 @@ INE932X01026,2025-11-06,0.4,Share India Securities Ltd.
 INE932X01026,2026-02-02,0.4,Share India Securities Ltd.
 INE932X01026,2026-07-30,0.5,Share India Securities Ltd.
 INE932X01026,2026-09-09,0.5,Share India Securities Ltd.
+INE932X01026,2026-11-05,0.4,Share India Securities Ltd.
 INE933K01021,2023-08-02,5.0,Bajaj Consumer Care Ltd.
 INE933K01021,2024-02-16,3.0,Bajaj Consumer Care Ltd.
 INE933S01016,2023-05-11,20.0,Indiamart Intermesh Ltd.
 INE933S01016,2024-06-07,20.0,Indiamart Intermesh Ltd.
 INE933S01016,2025-06-06,50.0,Indiamart Intermesh Ltd.
 INE933S01016,2026-06-19,60.0,Indiamart Intermesh Ltd.
-INE934C01018,2023-09-14,3.0,Dr Agarwals Eye Hospital Ltd.
-INE934C01018,2023-10-31,2.5,Dr Agarwals Eye Hospital Ltd.
-INE934C01018,2024-08-19,2.5,Dr Agarwals Eye Hospital Ltd.
-INE934C01018,2024-11-08,2.5,Dr Agarwals Eye Hospital Ltd.
-INE934C01018,2025-09-18,3.5,Dr Agarwals Eye Hospital Ltd.
-INE934C01018,2025-11-07,3.0,Dr Agarwals Eye Hospital Ltd.
-INE934C01018,2026-09-02,4.0,Dr Agarwals Eye Hospital Ltd.
+INE934C01018,2023-09-14,3.0,Dr Agarwals Eye Hospital Ltd. - (Amalgamated)
+INE934C01018,2023-10-31,2.5,Dr Agarwals Eye Hospital Ltd. - (Amalgamated)
+INE934C01018,2024-08-19,2.5,Dr Agarwals Eye Hospital Ltd. - (Amalgamated)
+INE934C01018,2024-11-08,2.5,Dr Agarwals Eye Hospital Ltd. - (Amalgamated)
+INE934C01018,2025-09-18,3.5,Dr Agarwals Eye Hospital Ltd. - (Amalgamated)
+INE934C01018,2025-11-07,3.0,Dr Agarwals Eye Hospital Ltd. - (Amalgamated)
+INE934C01018,2026-09-02,4.0,Dr Agarwals Eye Hospital Ltd. - (Amalgamated)
 INE934S01014,2023-09-01,6.0,GNA Axles Ltd.
 INE934S01014,2024-09-06,2.0,GNA Axles Ltd.
 INE934S01014,2025-06-23,3.0,GNA Axles Ltd.
@@ -8284,6 +8528,7 @@ INE939X01013,2025-11-21,0.5,Manba Finance Ltd.
 INE939X01013,2026-02-06,0.25,Manba Finance Ltd.
 INE939X01013,2026-08-07,0.25,Manba Finance Ltd.
 INE939X01013,2026-09-18,0.25,Manba Finance Ltd.
+INE939X01013,2026-11-06,0.25,Manba Finance Ltd.
 INE940C01015,2023-06-23,1.4,Dutron Polymers Ltd.
 INE940C01015,2024-07-05,1.5,Dutron Polymers Ltd.
 INE940C01015,2025-09-12,1.5,Dutron Polymers Ltd.
@@ -8295,6 +8540,7 @@ INE940H01022,2024-11-27,5.0,Pearl Global Industries Ltd.
 INE940H01022,2025-05-26,6.5,Pearl Global Industries Ltd.
 INE940H01022,2025-11-17,6.0,Pearl Global Industries Ltd.
 INE940H01022,2026-05-21,8.5,Pearl Global Industries Ltd.
+INE940H01022,2026-11-13,5.0,Pearl Global Industries Ltd.
 INE942C01045,2023-09-01,1.0,Gujarat Themis Biosyn Ltd.
 INE942C01045,2024-02-22,0.75,Gujarat Themis Biosyn Ltd.
 INE942C01045,2024-07-15,0.25,Gujarat Themis Biosyn Ltd.
@@ -8328,6 +8574,7 @@ INE947Q01028,2024-11-06,0.4,Laurus Labs Ltd.
 INE947Q01028,2025-05-09,0.8,Laurus Labs Ltd.
 INE947Q01028,2025-10-31,0.8,Laurus Labs Ltd.
 INE947Q01028,2026-05-08,1.2,Laurus Labs Ltd.
+INE947Q01028,2026-11-06,1.0,Laurus Labs Ltd.
 INE947T01022,2023-09-22,0.25,Globe International Carriers Ltd.
 INE949H01023,2023-05-19,0.36,Man InfraConstruction Ltd.
 INE949H01023,2023-08-10,0.36,Man InfraConstruction Ltd.
@@ -8389,6 +8636,7 @@ INE956G01038,2026-07-17,5.0,VA Tech Wabag Ltd.
 INE959A01019,2024-07-24,2.0,Privi Speciality Chemicals Ltd.
 INE959A01019,2025-07-24,5.0,Privi Speciality Chemicals Ltd.
 INE959A01019,2026-07-31,10.0,Privi Speciality Chemicals Ltd.
+INE959A01019,2026-11-04,5.0,Privi Speciality Chemicals Ltd.
 INE959C01023,2023-08-03,0.5,Oriental Aromatics Ltd.
 INE959C01023,2024-08-06,0.5,Oriental Aromatics Ltd.
 INE959C01023,2025-08-08,0.5,Oriental Aromatics Ltd.
@@ -8424,6 +8672,7 @@ INE962Y01021,2025-09-11,1.0,Ircon International Ltd.
 INE962Y01021,2026-02-17,1.2,Ircon International Ltd.
 INE962Y01021,2026-09-17,0.7,Ircon International Ltd.
 INE965W01036,2026-02-10,1.5,BMW Ventures Ltd.
+INE965W01036,2026-11-13,1.5,BMW Ventures Ltd.
 INE966A01022,2023-11-20,0.15,Dolat Algotech Ltd.
 INE966A01022,2024-02-09,0.1,Dolat Algotech Ltd.
 INE966A01022,2024-11-26,0.25,Dolat Algotech Ltd.
@@ -8504,6 +8753,7 @@ INE982B01027,2024-11-06,0.6,ADF Foods Ltd.
 INE982B01027,2025-08-06,0.6,ADF Foods Ltd.
 INE982B01027,2025-11-13,0.6,ADF Foods Ltd.
 INE982B01027,2026-08-05,0.6,ADF Foods Ltd.
+INE982B01027,2026-11-11,0.6,ADF Foods Ltd.
 INE983C01015,2023-09-04,1.5,Ludlow Jute & Specialities Ltd.
 INE985A01022,2023-07-07,1.5,Sinclairs Hotels Ltd.
 INE985A01022,2024-07-11,1.0,Sinclairs Hotels Ltd.
@@ -8524,6 +8774,7 @@ INE987B01026,2025-08-19,2.0,Natco Pharma Ltd.
 INE987B01026,2025-11-20,1.5,Natco Pharma Ltd.
 INE987B01026,2026-02-18,1.5,Natco Pharma Ltd.
 INE987B01026,2026-08-20,1.5,Natco Pharma Ltd.
+INE987B01026,2026-11-19,1.25,Natco Pharma Ltd.
 INE988S01028,2025-09-19,0.5,Apeejay Surrendra Park Hotels Ltd.
 INE988S01028,2026-09-18,0.75,Apeejay Surrendra Park Hotels Ltd.
 INE989A01032,2023-08-04,4.0,Sanghvi Movers Ltd.
@@ -8840,6 +9091,7 @@ KR7000660001,2025-11-27,22.7365,SK Hynix Inc
 KR7000660001,2026-02-26,119.5105,SK Hynix Inc
 KR7000660001,2026-05-28,23.9625,SK Hynix Inc
 KR7000660001,2026-08-28,25.9346,SK Hynix Inc
+KR7000660001,2026-11-27,1393.4161,SK Hynix Inc
 KR7005380001,2023-06-29,93.9945,Hyundai Motor (South Korea)
 KR7005380001,2023-09-26,93.0498,Hyundai Motor (South Korea)
 KR7005380001,2024-02-28,523.1792,Hyundai Motor (South Korea)
@@ -8853,6 +9105,7 @@ KR7005380001,2025-11-27,151.5769,Hyundai Motor (South Korea)
 KR7005380001,2026-02-26,159.3473,Hyundai Motor (South Korea)
 KR7005380001,2026-05-28,159.7503,Hyundai Motor (South Korea)
 KR7005380001,2026-08-28,172.8973,Hyundai Motor (South Korea)
+KR7005380001,2026-11-27,174.177,Hyundai Motor (South Korea)
 KR7005930003,2023-03-30,22.7171,Samsung Electronics
 KR7005930003,2023-06-29,22.6213,Samsung Electronics
 KR7005930003,2023-09-26,22.394,Samsung Electronics
@@ -9592,6 +9845,7 @@ US0378331005,2025-11-10,23.0511,Apple Inc Com
 US0378331005,2026-02-09,23.5529,Apple Inc Com
 US0378331005,2026-05-11,25.4948,Apple Inc Com
 US0378331005,2026-08-10,25.7068,Apple Inc Com
+US0378331005,2026-11-12,25.3923,Apple Inc Com
 US0382221051,2023-02-22,21.5439,Applied Material (US)
 US0382221051,2023-05-24,26.525,Applied Material (US)
 US0382221051,2023-08-23,26.5835,Applied Material (US)
@@ -10372,6 +10626,7 @@ US1924461023,2025-11-18,27.4771,Cognizant Technology Solutions Corporation
 US1924461023,2026-02-18,29.9066,Cognizant Technology Solutions Corporation
 US1924461023,2026-05-18,31.6702,Cognizant Technology Solutions Corporation
 US1924461023,2026-08-18,31.5791,Cognizant Technology Solutions Corporation
+US1924461023,2026-11-13,31.1002,Cognizant Technology Solutions Corporation
 US1941621039,2023-01-20,38.1827,Colgate-Palmolive Co - (Overseas)
 US1941621039,2023-04-20,39.5232,Colgate-Palmolive Co - (Overseas)
 US1941621039,2023-07-20,39.3896,Colgate-Palmolive Co - (Overseas)
@@ -11361,6 +11616,7 @@ US35671D8570,2025-10-15,13.3174,Freeport Mcmoran Copper & Gold Inc
 US35671D8570,2026-01-15,13.5275,Freeport Mcmoran Copper & Gold Inc
 US35671D8570,2026-04-15,13.9748,Freeport Mcmoran Copper & Gold Inc
 US35671D8570,2026-07-15,14.4638,Freeport Mcmoran Copper & Gold Inc
+US35671D8570,2026-10-15,14.2587,Freeport Mcmoran Copper & Gold Inc
 US36266G1076,2023-05-22,2.4871,GE Healthcare Technologies Inc.
 US36266G1076,2023-07-20,2.4619,GE Healthcare Technologies Inc.
 US36266G1076,2023-10-19,2.4981,GE Healthcare Technologies Inc.
@@ -12126,6 +12382,7 @@ US4824801009,2025-11-17,168.4958,KLA-Tencor Corporation
 US4824801009,2026-02-17,172.4877,KLA-Tencor Corporation
 US4824801009,2026-05-18,220.7317,KLA-Tencor Corporation
 US4824801009,2026-08-17,21.9536,KLA-Tencor Corporation
+US4824801009,2026-11-16,21.6034,KLA-Tencor Corporation
 US48251W1045,2023-02-16,12.8243,KKR & Co Inc
 US48251W1045,2023-05-19,13.6496,KKR & Co Inc
 US48251W1045,2023-08-16,13.727,KKR & Co Inc
@@ -12682,6 +12939,7 @@ US5949181045,2025-11-20,80.5234,Microsoft Corp
 US5949181045,2026-02-19,82.6221,Microsoft Corp
 US5949181045,2026-05-21,87.8408,Microsoft Corp
 US5949181045,2026-08-20,86.9014,Microsoft Corp
+US5949181045,2026-11-19,91.4292,Microsoft Corp
 US5950171042,2023-02-17,29.6049,Microchip Technology Inc
 US5950171042,2023-05-19,31.6837,Microchip Technology Inc
 US5950171042,2023-08-21,34.0986,Microchip Technology Inc
@@ -13290,6 +13548,7 @@ US7010941042,2025-11-07,159.6114,Parker-Hannifin Corp
 US7010941042,2026-02-06,162.5666,Parker-Hannifin Corp
 US7010941042,2026-05-08,188.506,Parker-Hannifin Corp
 US7010941042,2026-08-31,190.7606,Parker-Hannifin Corp
+US7010941042,2026-11-13,188.4862,Parker-Hannifin Corp
 US7043261079,2023-02-08,65.3661,Paychex Inc.
 US7043261079,2023-05-10,73.0735,Paychex Inc.
 US7043261079,2023-08-09,73.7321,Paychex Inc.
@@ -14158,6 +14417,7 @@ US8725401090,2025-11-13,37.6525,TJX ORD
 US8725401090,2026-02-12,38.5627,TJX ORD
 US8725401090,2026-05-14,45.934,TJX ORD
 US8725401090,2026-08-13,45.7653,TJX ORD
+US8725401090,2026-11-12,45.1418,TJX ORD
 US87256C1018,2023-03-14,9.8901,TKO Group Holdings
 US87256C1018,2023-06-14,9.8748,TKO Group Holdings
 US87256C1018,2023-09-21,320.7158,TKO Group Holdings
@@ -14959,3 +15219,4 @@ USN070592100,2025-10-29,164.4523,ASML Holding NV
 USN070592100,2026-02-10,171.0193,ASML Holding NV
 USN070592100,2026-04-27,299.4332,ASML Holding NV
 USN070592100,2026-07-28,204.765,ASML Holding NV
+USN070592100,2026-10-27,199.3804,ASML Holding NV

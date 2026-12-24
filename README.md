@@ -10,10 +10,11 @@ The holiday NAV method and its data, copied from `ShrewdLemon/arwl-workstation` 
 - `inputs/`:
   - The latest WhiteOak draft's Price, Dividend, Expense Ratio, merger demerger, Portfolio and Flows sheets, as values, in `WOC new draft (Nov end)/`.
   - `merger demerger final.xlsx`, the merger list.
+  - The draft's sheets are loaded into the engine's inputs by `research/holiday-nav-draft-check/load_inputs.py`, which says what each one replaces. Most overseas prices still end on 1-Oct-2026.
 - `outputs/`:
   - The filled Price sheets from the old and new WhiteOak drafts.
   - The results Excel on each of them.
 
-Mergers and demergers come only from the merger list. This includes Tata Motors DVR → Tata Motors (0.7, 13-Aug-2024) and Bharti Airtel partly paid → Bharti Airtel (1:1, 6-Feb-2026).
+Mergers and demergers come only from the merger list. This includes Tata Motors DVR → Tata Motors (0.7, 13-Aug-2024) Bharti Airtel partly paid → Bharti Airtel (1:1, 6-Feb-2026) and Sobha partly paid → Sobha (1:1, 6-Dec-2024; the draft's sheet says 1-Oct-2024, before the share stopped trading).
 
 The draft workbooks themselves (.xlsb, 110 MB and 137 MB) are not included because they are over GitHub's 100 MB file limit.
